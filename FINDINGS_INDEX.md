@@ -31,6 +31,9 @@ Machine-readable register: `reports/findings.json`. Generated view; do not edit 
 | NASA-HIS-002 | CONFIRMED | MEDIUM | D | Two legacy NASA URLs redirect to non-equivalent pages (Earth Observatory deep link to index; MODIS NRT to a VIIRS flood page) | <https://earthobservatory.nasa.gov/global-maps/MY1DMM_CHLORA/MOD_LSTAD_M> |
 | NASA-HIS-003 | NO ISSUE FOUND | MEDIUM | D | Dataset retirements observed are announced in dated notices with named successors | <https://www.earthdata.nasa.gov/centers/ghrc-daac/retired-datasets> |
 | NASA-HIS-004 | NO ISSUE FOUND | MEDIUM | D | SEDAC data moved to Harvard Dataverse after the CIESIN management contract ended (2025) | <https://csde.washington.edu/news-events/new-finding-nasas-data-from-socioeconomic-data-and-applications-center-sedac-moved-to-harvard/> |
-| NASA-PUB-011 | UNRESOLVED | LOW | A2 | J. Chem. Phys. 1987/1989: same title and authors as a second pair, but different reference counts (50 vs 28) | <https://api.crossref.org/works/10.1063/1.452347> |
+| NASA-PUB-011 | DISPROVEN | MEDIUM | A2 | J. Chem. Phys. 1987/1989: same title and authors, but different studies — not a duplicate publication | <https://api.crossref.org/works/10.1063/1.452347> |
+| NASA-PUB-012 | SUPPORTED | MEDIUM | E2 | Retraction Watch database adds one NASA-affiliated retraction the OpenAlex union missed: 10.1021/jp0740346 (NASA Kennedy Space Center co-author), retracted 2012-08-20 | <https://pubs.acs.org/doi/10.1021/jp306088h> |
+| NASA-PUB-013 | CONFIRMED | HIGH | E2 | Two independent retraction indices disagree: Retraction Watch covers 11 of the 15 OpenAlex records and misses the JFM retraction; naive NASA string matching over-counts by ~50 % | <https://gitlab.com/crossref/retraction-watch-data> |
+| NASA-PUB-014 | UNRESOLVED | LOW | E2 | No adjudicated NASA research-misconduct case located; NASA's own handbook promises an annual public summary of complaint counts and outcomes that could not be found | <https://nodis3.gsfc.nasa.gov/displayDir.cfm?t=NPD&c=1920&s=1> |
 
-**Totals:** CONFIRMED 10, DISPROVEN 5, NO ISSUE FOUND 7, SUPPORTED 4, UNRESOLVED 2 — 28 findings.
+**Totals:** CONFIRMED 11, DISPROVEN 6, NO ISSUE FOUND 7, SUPPORTED 5, UNRESOLVED 2 — 31 findings.
