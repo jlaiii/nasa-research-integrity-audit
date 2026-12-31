@@ -34,7 +34,8 @@ What the evidence does support:
 - **A 1990 J. Chem. Phys. pair with identical titles, authors, affiliations and reference count (32)**
   in two issues of the same volume, with no correction, erratum or explanation in the record [S9]
   (NASA-PUB-008, SUPPORTED). A second, 1987/1989 pair with the same title but different reference
-  counts (50 vs 28) is a weaker anomaly (NASA-PUB-011, UNRESOLVED).
+  counts (50 vs 28) were later refuted as a duplicate from the deposited abstracts (NASA-PUB-011,
+  DISPROVEN).
 - **Image reuse is real and disclosed**: the 2002 Blue Marble's cloned clouds were admitted by NASA in
   2011 [S16]; the Pluto and Apollo claims fail against NASA's own captions [S17].
 - **Dataset revision is real, documented, and does not flatter the trend**: 876 of 1,685 GISTEMP
@@ -156,7 +157,7 @@ recorded in `team-work/team-e/report.md`:
 |---|---|---|
 | NASA-PUB-001 counts 1 vs 15 | PARTIAL → corrected | both counts reproduce; 14 of 15 have a verifiable NASA affiliation, the 15th ("NASA, California, CA, USA", also the sole ROR hit) is an affiliation-matching artefact. Register corrected to "14 verifiable + 1 ambiguous" |
 | NASA-PUB-005 JFM retraction | CONFIRMED | notice re-read; NASA Langley confirmed in Crossref affiliations, OpenAlex and the © line (2 of 6 authors) |
-| NASA-PUB-008 Langhoff pair | PARTIAL → split | reference counts are 32 and 32 for the 1990 C₂ pair (consistent with one manuscript) but 50 vs 28 for the 1987/1989 OH pair (different texts). The 1990 pair stays SUPPORTED; the OH pair was moved to UNRESOLVED/LOW (NASA-PUB-011) |
+| NASA-PUB-008 Langhoff pair | PARTIAL → split | reference counts are 32 and 32 for the 1990 C₂ pair (consistent with one manuscript) but 50 vs 28 for the 1987/1989 OH pair (different texts). The 1990 pair stays SUPPORTED; the OH pair was later refuted as a duplicate from the deposited abstracts (NASA-PUB-011, DISPROVEN/MEDIUM) |
 | NASA-IMG-001 no unexplained duplication | CONFIRMED, confidence lowered | an independent 256-bit aHash + RGB-histogram recomputation of the same 706 thumbnails gives 31 pairs at ≤8/256 bits, 93 at ≤16, 296 at matched selectivity; 18 of 19 audit pairs recovered; every new pair inspected was a layout or dark-frame collision. The count "19" is threshold-dependent, so the finding's confidence was lowered to MEDIUM |
 | NASA-NUM-001 GISTEMP consistency | CONFIRMED | 133 years exact, 11 at 0.005 °C, 2 at 0.006 °C, none above 0.01 across 146 complete years |
 | NASA-NUM-002 revision | CONFIRMED numbers / PARTIAL framing | 876/1,685, 637↓ 239↑, max 0.050 °C all reproduce; the 2020 snapshot refetches byte-identical (sha256 f66217f0…08b14e); trend 0.07450 → 0.07510 °C/decade; but the dated update log lists station exclusions, not a systematic 1880s downward shift → confidence lowered to MEDIUM |

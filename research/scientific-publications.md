@@ -57,7 +57,9 @@ a 1-page discussion/closure, an erratum pair, and ". II" sequels. Two pairs rema
 **not equally strong**: the 1990 C₂ pair has identical reference counts (32 and 32), consistent with one
 manuscript typeset twice; the 1987/1989 OH pair has 50 vs 28 references, which means the texts differ.
 Team E's re-check (and the lead's own Crossref check) produced this distinction, and the register now
-splits them: NASA-PUB-008 (SUPPORTED) and NASA-PUB-011 (UNRESOLVED, LOW).
+splits them: NASA-PUB-008 (SUPPORTED) and NASA-PUB-011, which Team E2's comparison of the
+deposited abstracts later refuted as a duplicate (DISPROVEN, MEDIUM: different basis sets, different
+correlation treatment, different empirical comparisons).
 
 | Pair | Title | Authors (identical order) | Venue / dates |
 |---|---|---|---|
