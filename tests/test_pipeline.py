@@ -114,12 +114,11 @@ class TestDashboard(unittest.TestCase):
         if not f.exists():
             self.skipTest("dashboard not built yet")
         html = f.read_text()
-        for bad in ("http://", "https://", "<link rel=\"stylesheet\"", "fonts.googleapis"):
-            # only hyperlinks to sources are allowed; assets (src=, href= to css/js) are not
-            pass
         import re
-        assets = re.findall(r'(?:src|href)=\"(https?://[^\"]+)\"', html)
-        self.assertEqual(assets, [], f"external assets embedded: {assets[:5]}")
+        # <img src=...>, <script src=...>, <link href=...> would be external assets; plain <a href> are fine
+        srcs = re.findall(r'\bsrc=\"(https?://[^\"]+)\"', html)
+        links = re.findall(r'<link[^>]+href=\"(https?://[^\"]+)\"', html)
+        self.assertEqual(srcs + links, [], f"external assets embedded: {(srcs + links)[:5]}")
 
 
 if __name__ == "__main__":

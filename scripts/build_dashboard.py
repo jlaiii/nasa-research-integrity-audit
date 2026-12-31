@@ -331,14 +331,15 @@ HTML = """<!doctype html>
   <section id="files">
     <h2>Where everything lives</h2>
     <div class="links">
-      <a class="linkcard" href="report.md"><b>The full report</b><span>15 sections: what was examined, counts, findings, limits, how to re-run</span></a>
-      <a class="linkcard" href="PLAIN_SUMMARY.md"><b>The one-page summary</b><span>The same story as this page, in print</span></a>
-      <a class="linkcard" href="reports/findings.json"><b>The findings register</b><span>Machine-readable list of all {n_findings} findings, schema-tested</span></a>
-      <a class="linkcard" href="SOURCES.md"><b>Sources ({n_sources})</b><span>Every primary source with a date and a verification status</span></a>
-      <a class="linkcard" href="METHODOLOGY.md"><b>Methodology</b><span>How sampling, grading and image/number tests work</span></a>
-      <a class="linkcard" href="CHANGELOG.md"><b>What changed after re-checking</b><span>Findings that were downgraded or refuted, and why</span></a>
-      <a class="linkcard" href="research/"><b>Per-team chapters</b><span>Papers, images, numbers, history, and the pass/fail lists</span></a>
-      <a class="linkcard" href="scripts/"><b>The scripts</b><span>Re-run the image scan, the temperature check, the retraction count</span></a>
+      <a class="linkcard" href="{repo}/blob/main/report.md"><b>The full report</b><span>15 sections: what was examined, counts, findings, limits, how to re-run</span></a>
+      <a class="linkcard" href="{repo}/blob/main/PLAIN_SUMMARY.md"><b>The one-page summary</b><span>The same story as this page, in print</span></a>
+      <a class="linkcard" href="{repo}/blob/main/reports/findings.json"><b>The findings register</b><span>Machine-readable list of all {n_findings} findings, schema-tested</span></a>
+      <a class="linkcard" href="{repo}/blob/main/SOURCES.md"><b>Sources ({n_sources})</b><span>Every primary source with a date and a verification status</span></a>
+      <a class="linkcard" href="{repo}/blob/main/METHODOLOGY.md"><b>Methodology</b><span>How sampling, grading and image/number tests work</span></a>
+      <a class="linkcard" href="{repo}/blob/main/CHANGELOG.md"><b>What changed after re-checking</b><span>Findings that were downgraded or refuted, and why</span></a>
+      <a class="linkcard" href="{repo}/tree/main/research"><b>Per-team chapters</b><span>Papers, images, numbers, history, and the pass/fail lists</span></a>
+      <a class="linkcard" href="{repo}/tree/main/scripts"><b>The scripts</b><span>Re-run the image scan, the temperature check, the retraction count</span></a>
+      <a class="linkcard" href="{repo}"><b>The repository on GitHub</b><span>Issues welcome: a correction with a source, or a reproduction report</span></a>
     </div>
   </section>
 
@@ -404,6 +405,7 @@ def main() -> None:
             .replace("{n_pubs}", "1,440").replace("{n_images}", "826")
             .replace("{n_datasets}", "600").replace("{n_links}", "320")
             .replace("{n_retracted}", "16")
+            .replace("{repo}", "https://github.com/jlaiii/nasa-research-integrity-audit")
             .replace("{date}", datetime.now(timezone.utc).strftime("%-d %B %Y")))
     OUT.write_text(html, encoding="utf-8")
     print(f"wrote {OUT} ({len(html):,} bytes) with {len(findings)} findings, {len(sources)} sources")
