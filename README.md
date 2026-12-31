@@ -5,6 +5,22 @@ publicly available NASA scientific research and datasets.
 
 **Status:** in progress. Started 2026-12-31. Findings are graded, dated, and reversible.
 
+**Findings at a glance (v0.1, 2026-12-31):** 31 registered findings — 11 CONFIRMED, 5 SUPPORTED,
+2 UNRESOLVED, 6 DISPROVEN, 7 NO ISSUE FOUND. 826 images hashed, ~256,000 pairs compared, 0 unexplained;
+1,440 publication records screened; 600 catalogue datasets and 320 links checked; 16 retracted works
+with a NASA-centre affiliation across two independent indices. No confirmed fabrication.
+Start with [`report.md`](report.md), then [`research/executive-summary.md`](research/executive-summary.md)
+and [`CHANGELOG.md`](CHANGELOG.md). Status of the pipeline is in [`PROJECT_STATUS.md`](PROJECT_STATUS.md).
+
+| Where | What |
+|---|---|
+| [`report.md`](report.md) | the full audit report, 15 sections |
+| [`reports/findings.json`](reports/findings.json) | machine-readable register (schema-tested) |
+| [`research/`](research/) | per-team chapters and the CONFIRMED/SUPPORTED/DISPROVEN/pass lists |
+| [`analysis/`](analysis/) | image hashes, duplicate candidates, GISTEMP checks, DOI validation, retraction scan |
+| [`team-work/`](team-work/) | raw per-team evidence and the adversarial verification lanes |
+| [`SOURCES.md`](SOURCES.md) | 40 primary sources with verification status, plus blocked sources |
+
 ## What this is
 
 An evidence-based audit of *publicly available* NASA research outputs: journal publications,

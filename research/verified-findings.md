@@ -164,7 +164,7 @@ indicators, some uncertainty remains. Nothing here is an allegation of misconduc
 
 - **Status:** CONFIRMED · **Confidence:** MEDIUM · **Class:** catalogue maintenance
 - **Team:** C · **Investigated:** 2026-12-31
-- **Description:** HEAD/GET checks with 20 s timeout and 1 req/s pacing: 237 HTTP 200, 43 HTTP 401/403 (access-restricted, re-tested with a browser user agent), 14 timeouts, 8 HTTP 404/410, 6 ftp/ftps not checked, 5 connection/TLS errors, 3 HTTP 5xx, 4 HTTP 444. A 404 today does not prove a deletion: it records a URL that did not resolve from one host at one instant.
+- **Description:** HEAD/GET checks with 20 s timeout and 1 req/s pacing on all 320 resource URLs: 237 HTTP 200, 43 HTTP 401/403, 14 timeouts (all on podaac.jpl.nasa.gov, which fails plain TCP connect from this host), 8 HTTP 404/410 across 5 distinct URLs, 6 ftp/ftps not checked, 5 connection/TLS errors, 3 HTTP 5xx, 4 HTTP 444. Of the 43 access-restricted, 20 were re-tested with a browser user agent and 18 then resolved (14x202, 4x200) - so most 403s are bot filtering, not deleted files. Two hostnames in the sample no longer resolve in DNS (aquarius.nasa.gov, airmoss.ornl.gov). A 404 today does not prove a deletion: it records a URL that did not resolve from one host at one instant.
 - **Primary source:** https://data.nasa.gov/api/3/action/package_search?rows=200&sort=title%20asc
 - **Identifier:** data.nasa.gov CKAN sample
 - **Reproduction:** python3 team-work/team-c/link_check.py; results in team-work/team-c/link_results.csv
