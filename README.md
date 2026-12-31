@@ -44,7 +44,7 @@ uses text symbols because it is plain Markdown.
 
 | Folder / file | What it holds |
 |---|---|
-| [`index.html`](index.html) | the visual dashboard, generated from the register |
+| [`index.html`](index.html) | the visual dashboard, generated from the register plus [`dashboard.json`](dashboard.json) (all its wording) |
 | [`PLAIN_SUMMARY.md`](PLAIN_SUMMARY.md) | the one-page plain-language summary |
 | [`report.md`](report.md) | the full report, 15 sections |
 | [`research/`](research/) | per-team chapters plus the verified, unresolved and no-issue lists |
@@ -83,7 +83,7 @@ python3 scripts/scan_retractions.py          # the 1-vs-15 retraction count, eve
 python3 scripts/validate_dois.py --infile reports/source-index.csv
 python3 scripts/verify_hashes.py             # re-verify every recorded SHA256
 python3 scripts/render_register.py           # regenerate the verified / unresolved / pass-check lists
-python3 scripts/build_dashboard.py           # regenerate index.html from the register
+python3 scripts/make_dashboard.py           # regenerate index.html from the register
 python3 -m unittest discover -s tests -v     # 6 tests, stdlib only
 ```
 

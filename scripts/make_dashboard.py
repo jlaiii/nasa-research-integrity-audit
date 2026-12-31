@@ -1,25 +1,33 @@
 #!/usr/bin/env python3
 """
-build_dashboard.py — generate index.html, the plain-language, mobile-first front page.
+make_dashboard.py — build the plain-language, mobile-first front page (index.html) for ANY
+investigation from its findings register. Subject-agnostic: wording comes from dashboard.json.
 
-Inputs (never edited here):
-  reports/findings.json   the register of record (31 findings; plain_title / plain_meaning fields
-                          fall back to title / description when absent)
-  reports/source-index.csv the source list (count shown on the page)
+Inputs
+  reports/findings.json     the register of record. Required per finding: id, status, confidence,
+                            title, description, source_url. Recommended: plain_title, plain_meaning,
+                            alternative_explanations, reproduction, team.
+  dashboard.json            per-project wording: title, headline, lede, verdict, tiles, sections,
+                            teams, files, glossary, repo, optional flow_svg. Run --init for a starter.
+  reports/source-index.csv  optional; only its row count is shown.
 
-Output: index.html at the repository root, fully self-contained (no external CSS/JS/fonts/images),
-so it renders identically from file://, from GitHub, and on GitHub Pages.
+Output
+  index.html                self-contained (inline CSS/JS/data), no external assets, no tracking.
+                            Renders from file://, from a private-repo clone, and on GitHub Pages.
 
-Design rules baked in:
-  * mobile-first: single column, tested at 390 px; cards stack, no horizontal scroll
-  * no emoji: every status marker is a CSS-drawn shape plus a text label (colour is never the only cue)
-  * colour-blind safe: the five statuses differ in shape AND word
-  * zero dependencies, one file
+Design rules
+  * mobile-first, single column, tested at 390 px; two columns of cards from 760 px up
+  * no emoji: each status has a CSS-drawn SHAPE plus its word, so colour is never the only cue
+  * dark-mode aware, keyboard-reachable buttons, aria labels on the controls
 
-Usage: python3 scripts/build_dashboard.py
+Usage
+  python3 scripts/make_dashboard.py                  # reads ./dashboard.json
+  python3 scripts/make_dashboard.py --config x.json --out index.html
+  python3 scripts/make_dashboard.py --init           # write a starter dashboard.json and exit
 """
 from __future__ import annotations
 
+import argparse
 import csv
 import json
 from collections import Counter
@@ -40,38 +48,36 @@ STATUS = {
     "NO ISSUE FOUND": {"shape": "check", "cls": "s-clean",     "label": "NO ISSUE FOUND", "short": "We looked and found nothing wrong"},
 }
 
-SECTIONS = {
-    "PUB": {"label": "Papers & retractions", "short": "papers"},
-    "IMG": {"label": "Images", "short": "images"},
-    "NUM": {"label": "Data & numbers", "short": "data"},
-    "HIS": {"label": "History & old links", "short": "history"},
-}
+SECTIONS: dict = {}     # from dashboard.json: {"PUB": {"label": ..., "short": ...}}
+TEAM_LABEL: dict = {}   # from dashboard.json: {"A": "Team A · papers"}
 
-TEAM_LABEL = {
-    "A": "Team A · papers", "A2": "Team A2 · duplicate papers", "B": "Team B · images",
-    "C": "Team C · data catalogue", "D": "Team D · history", "E": "Team E · re-check",
-    "E2": "Team E2 · outside record", "F": "Team F · context", "lead": "Lead pipeline",
-    "lead+B": "Lead + Team B", "G": "Team G · repository QA",
-}
+GLOSSARY: list = []   # from dashboard.json: [[term, definition], ...]
 
-GLOSSARY = [
-    ("DOI", "A permanent ID number for a paper or dataset, like 10.1016/j.ympev.2007.02.010. Every DOI resolves to the same page forever."),
-    ("Retraction", "The publisher withdraws a published paper. The paper stays online, marked 'Retracted'."),
-    ("Expression of concern", "A warning note from the publisher that a paper is under review — not yet a retraction."),
-    ("Preprint, journal, record", "A record is the entry in a database (title, authors, date, links). We check the record, not the paper's full text, unless we say so."),
-    ("OpenAlex", "A free public database of scholarly works. We used it to count papers and find retracted ones."),
-    ("Crossref", "The registration agency for DOIs. Its records carry the official 'this was retracted by that notice' links."),
-    ("ROR", "Research Organization Registry — an ID for an institution. NASA's main one covers NASA HQ only, which is why a single search misses the field centres."),
-    ("Perceptual hash", "A short 'image fingerprint' computed from brightness patterns. Similar fingerprints mean 'look at this pair', not 'this is a copy'."),
-    ("Checksum (SHA256)", "A number fingerprint of a file. If two files have the same checksum, they are byte-for-byte the same."),
-    ("Composite", "One picture built from several exposures, or from a black-and-white camera plus colour from another. NASA normally says so in the caption."),
-    ("False colour", "Colours assigned to wavelengths your eye cannot see (infrared, ultraviolet, radar). Standard scientific practice."),
-    ("Provenance", "The paper trail: which instrument, which time, which processing, which file. Science archives keep it; image galleries often don't."),
-    ("GISTEMP", "NASA's global surface-temperature index, published as a table you can download."),
-    ("CKAN", "The software behind data.nasa.gov, NASA's public data catalogue."),
-    ("Wayback Machine", "The Internet Archive's saved snapshots of web pages. We used it to compare old and current versions of pages and data files."),
-    ("PDS", "Planetary Data System — NASA's science archive for planetary missions, with strict metadata rules."),
-    ("NTRS", "NASA Technical Reports Server — technical reports. It was unreachable from our machine, so it is listed as a gap."),
+# A glossary that fits almost any investigation; used when dashboard.json supplies none.
+DEFAULT_GLOSSARY = [
+    ("DOI", "A permanent ID for a paper or dataset. It resolves to the same page forever."),
+    ("Retraction", "The publisher withdraws a published paper. It stays online, marked 'Retracted'."),
+    ("Record", "The entry in a database: title, authors, date, links. We grade the record and say what we did not read."),
+    ("Checksum (SHA256)", "A fingerprint of a file. Same checksum means same bytes."),
+    ("Provenance", "The paper trail: which instrument, which time, which processing, which file."),
+    ("Wayback Machine", "The Internet Archive's saved snapshots of web pages, used to compare old and current versions."),
+    ("Lead vs finding", "A lead is a computer flag. A finding needs a human check of the artifact and a stated alternative explanation."),
+]
+
+# Default how-to steps and the default list of file cards (both overridable in dashboard.json).
+HOWTO = [
+    "<b>Every finding has a coloured badge.</b> The badge tells you what we concluded. Each badge has its own shape as well as its own word, so colour is never the only clue.",
+    "<b>Read the bold line first.</b> That is the finding in everyday words. The grey line under it says why it matters.",
+    "<b>Want the proof?</b> Tap <em>Official wording, evidence and how to re-run</em> on any card for the formal statement, the alternative explanation we tested, the command that reproduces the check, and a link straight to the source.",
+]
+
+DEFAULT_FILES = [
+    ("report.md", "The full report", "Scope, counts, findings, limits, how to re-run"),
+    ("PLAIN_SUMMARY.md", "The one-page summary", "The same story in print, no jargon"),
+    ("reports/findings.json", "The findings register", "Machine-readable, schema-tested"),
+    ("SOURCES.md", "Sources", "Every primary source with a date and a verification status"),
+    ("METHODOLOGY.md", "Methodology", "How sampling, grading and reaching verdicts work"),
+    ("CHANGELOG.md", "What changed after re-checking", "Findings that were downgraded or refuted, and why"),
 ]
 
 CSS = """
@@ -238,13 +244,13 @@ HTML = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NASA research integrity audit — the plain-language view</title>
-<meta name="description" content="An independent audit of NASA's published papers, images and open data, written so anyone can follow it. 31 findings, graded, each with a link to the evidence.">
+<title>{page_title}</title>
+<meta name="description" content="{meta_desc}">
 <style>{css}</style>
 </head>
 <body>
 <header class="bar"><div class="wrap">
-  <a class="brand" href="#top">NASA Research Integrity Audit<small>Independent · evidence-linked · 31 Dec 2026</small></a>
+  <a class="brand" href="#top">{brand}<small>{brand_sub}</small></a>
   <nav class="jump">
     <a href="#answer">Short answer</a>
     <a href="#howto">How to read</a>
@@ -255,18 +261,15 @@ HTML = """<!doctype html>
 
 <div class="wrap" id="top">
   <section class="hero">
-    <p class="kicker">Plain-language front page</p>
-    <h1>We checked NASA's public papers, pictures and data.<br>Here is what held up &mdash; and what didn't.</h1>
-    <p class="lede">An independent team of research agents examined {n_pubs} publication records, {n_images} NASA images, {n_datasets} data-catalogue entries and {n_links} download links. Every item below links to the original evidence so you can check it yourself.</p>
+    <p class="kicker">{kicker}</p>
+    <h1>{headline}</h1>
+    <p class="lede">{lede}</p>
     <div class="verdict" id="answer">
-      <b>The short answer</b>
-      <p>We found <strong>no case where our evidence proves someone made results up</strong>. We did find {n_retracted} retracted papers with a NASA-centre author, one 2026 retraction over references that could not be found, one 1990 paper that looks like it was published twice, and a data catalogue with messy records. Most viral &ldquo;NASA faked it&rdquo; claims we tested turned out to be things NASA itself already documents.</p>
+      <b>{verdict_title}</b>
+      {verdict_html}
     </div>
     <div class="tiles">
-      <div class="tile"><div class="n">{n_findings}</div><div class="l">findings on the board</div></div>
-      <div class="tile"><div class="n">0</div><div class="l">confirmed cases of fabrication</div></div>
-      <div class="tile"><div class="n">{n_retracted}</div><div class="l">retracted papers with a NASA-centre author</div></div>
-      <div class="tile"><div class="n">{n_images}</div><div class="l">images compared by fingerprint</div></div>
+{tiles}
     </div>
   </section>
 
@@ -274,9 +277,7 @@ HTML = """<!doctype html>
     <h2>How to read this page</h2>
     <div class="howto">
       <ol>
-        <li><b>Every finding has a coloured badge.</b> The badge tells you what we concluded. Each badge has its own shape as well as its own word, so colour is never the only clue.</li>
-        <li><b>Read the bold line first.</b> That is the finding in everyday words. The grey line under it says why it matters.</li>
-        <li><b>Want the proof?</b> Tap <em>Official wording, evidence and how to re-run</em> on any card for the formal statement, the alternative explanation we tested, the command that reproduces the check, and a link straight to the source.</li>
+{howto}
       </ol>
     </div>
     <h3>The five badges</h3>
@@ -285,11 +286,11 @@ HTML = """<!doctype html>
 
   <section id="results">
     <h2>All {n_findings} findings</h2>
-    <p class="note">Filter by badge or by area, or type a word (try <em>temperature</em>, <em>Pluto</em>, <em>retract</em>, <em>catalogue</em>). “Disproven” means we looked at a suspicion and it was wrong &mdash; we keep those on purpose, so you can see what did not pan out.</p>
+    <p class="note">{results_note}</p>
     <div class="controls">
       <div class="chips" id="chips"></div>
       <div class="search">
-        <input id="q" type="search" placeholder="Search findings (e.g. Pluto, temperature, retraction)" aria-label="Search findings">
+        <input id="q" type="search" placeholder="Search findings" aria-label="Search findings">
         <span class="count" id="count"></span>
       </div>
     </div>
@@ -298,49 +299,13 @@ HTML = """<!doctype html>
 
   <section>
     <h2>How the work was done</h2>
-    <p class="note">Seven specialist teams worked at the same time, each on its own area, and two separate teams were told to attack the others' conclusions. Nothing entered the board without a saved artifact: a downloaded file, a fetched page, a database record.</p>
-    <svg class="flow" viewBox="0 0 920 190" role="img" aria-label="Diagram: seven teams feed a shared register, which an independent re-check tests, which produces the report">
-      <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#8b98a8"/></marker></defs>
-      <g font-family="system-ui,sans-serif" font-size="12" fill="#1c2733">
-        <g>
-          <rect x="8" y="6" width="210" height="34" rx="7" fill="#eef2f7" stroke="#c9d3df"/><text x="20" y="28">Team A · papers &amp; retractions</text>
-          <rect x="8" y="48" width="210" height="34" rx="7" fill="#eef2f7" stroke="#c9d3df"/><text x="20" y="70">Team B · images &amp; captions</text>
-          <rect x="8" y="90" width="210" height="34" rx="7" fill="#eef2f7" stroke="#c9d3df"/><text x="20" y="112">Team C · data catalogue</text>
-          <rect x="8" y="132" width="210" height="34" rx="7" fill="#eef2f7" stroke="#c9d3df"/><text x="20" y="154">Team D · old links &amp; archives</text>
-        </g>
-        <g>
-          <rect x="242" y="6" width="196" height="34" rx="7" fill="#eef2f7" stroke="#c9d3df"/><text x="254" y="28">Team F · why it's normal</text>
-          <rect x="242" y="48" width="196" height="34" rx="7" fill="#eef2f7" stroke="#c9d3df"/><text x="254" y="70">Lead · hash &amp; number scripts</text>
-          <rect x="242" y="90" width="196" height="34" rx="7" fill="#eef2f7" stroke="#c9d3df"/><text x="254" y="112">Team A2 · duplicate papers</text>
-          <rect x="242" y="132" width="196" height="34" rx="7" fill="#eef2f7" stroke="#c9d3df"/><text x="254" y="154">Team G · repo QA</text>
-        </g>
-        <path d="M446,86 L486,86" stroke="#8b98a8" stroke-width="2" marker-end="url(#a)"/>
-        <rect x="492" y="44" width="160" height="84" rx="9" fill="#e8f1ff" stroke="#9dbde8"/>
-        <text x="504" y="66" font-weight="700">Shared register</text>
-        <text x="504" y="84">31 findings</text><text x="504" y="100">each with source,</text><text x="504" y="116">status, confidence</text>
-        <path d="M660,86 L700,86" stroke="#8b98a8" stroke-width="2" marker-end="url(#a)"/>
-        <rect x="706" y="44" width="100" height="84" rx="9" fill="#fff5e6" stroke="#e2c08d"/>
-        <text x="716" y="66" font-weight="700">Team E</text><text x="716" y="84">tries to</text><text x="716" y="100">break it</text>
-        <path d="M806,86 L846,86" stroke="#8b98a8" stroke-width="2" marker-end="url(#a)"/>
-        <rect x="852" y="44" width="62" height="84" rx="9" fill="#e9f7f0" stroke="#8fc9ac"/>
-        <text x="862" y="78" font-weight="700">Report</text><text x="862" y="96">you are</text><text x="862" y="112">reading</text>
-      </g>
-    </svg>
+    <p class="note">{method_note}</p>
+    {flow}
   </section>
 
   <section id="files">
     <h2>Where everything lives</h2>
-    <div class="links">
-      <a class="linkcard" href="{repo}/blob/main/report.md"><b>The full report</b><span>15 sections: what was examined, counts, findings, limits, how to re-run</span></a>
-      <a class="linkcard" href="{repo}/blob/main/PLAIN_SUMMARY.md"><b>The one-page summary</b><span>The same story as this page, in print</span></a>
-      <a class="linkcard" href="{repo}/blob/main/reports/findings.json"><b>The findings register</b><span>Machine-readable list of all {n_findings} findings, schema-tested</span></a>
-      <a class="linkcard" href="{repo}/blob/main/SOURCES.md"><b>Sources ({n_sources})</b><span>Every primary source with a date and a verification status</span></a>
-      <a class="linkcard" href="{repo}/blob/main/METHODOLOGY.md"><b>Methodology</b><span>How sampling, grading and image/number tests work</span></a>
-      <a class="linkcard" href="{repo}/blob/main/CHANGELOG.md"><b>What changed after re-checking</b><span>Findings that were downgraded or refuted, and why</span></a>
-      <a class="linkcard" href="{repo}/tree/main/research"><b>Per-team chapters</b><span>Papers, images, numbers, history, and the pass/fail lists</span></a>
-      <a class="linkcard" href="{repo}/tree/main/scripts"><b>The scripts</b><span>Re-run the image scan, the temperature check, the retraction count</span></a>
-      <a class="linkcard" href="{repo}"><b>The repository on GitHub</b><span>Issues welcome: a correction with a source, or a reproduction report</span></a>
-    </div>
+    <div class="links">{files}</div>
   </section>
 
   <section>
@@ -351,10 +316,7 @@ HTML = """<!doctype html>
   </section>
 </div>
 
-<footer><div class="wrap">
-  Built {date} by an independent research agent (Dossier) with 8 specialist sub-agents. No funding, no affiliation with NASA.
-  Nothing here says anyone cheated: findings describe records, not motives. Every claim links to the artifact it rests on.
-</div></footer>
+<footer><div class="wrap">{footer}</div></footer>
 
 <script id="findings" type="application/json">{data}</script>
 <script>{js}</script>
@@ -363,52 +325,138 @@ HTML = """<!doctype html>
 """
 
 
-def plain_fields(f: dict) -> dict:
-    """Derive section and plain-language labels; fill gaps with the formal text."""
-    f = dict(f)
-    f["section"] = f["id"].split("-")[1] if "-" in f["id"] else "PUB"
-    f["plain_title"] = f.get("plain_title") or f["title"]
-    f["plain_meaning"] = f.get("plain_meaning") or f["description"]
-    return f
+def section_of(finding: dict) -> str:
+    """Section code: explicit field, else the middle token of the id (NASA-PUB-001 -> PUB)."""
+    if finding.get("section"):
+        return str(finding["section"])
+    parts = finding.get("id", "").split("-")
+    return parts[1] if len(parts) > 2 else "MAIN"
+
+
+DEFAULT_FLOW = """<svg class="flow" viewBox="0 0 920 130" role="img" aria-label="Diagram: specialist teams feed a shared register, an independent re-check tests it, the result is this report">
+      <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#8b98a8"/></marker></defs>
+      <g font-family="system-ui,sans-serif" font-size="13" fill="#1c2733">
+        <rect x="8" y="40" width="200" height="50" rx="9" fill="#eef2f7" stroke="#c9d3df"/><text x="22" y="62">Specialist teams</text><text x="22" y="79" font-size="11">one area each, working at once</text>
+        <path d="M212,65 L252,65" stroke="#8b98a8" stroke-width="2" marker-end="url(#a)"/>
+        <rect x="258" y="40" width="196" height="50" rx="9" fill="#e8f1ff" stroke="#9dbde8"/><text x="272" y="62" font-weight="700">Shared register</text><text x="272" y="79" font-size="11">{n_findings} findings, each sourced</text>
+        <path d="M458,65 L498,65" stroke="#8b98a8" stroke-width="2" marker-end="url(#a)"/>
+        <rect x="504" y="40" width="180" height="50" rx="9" fill="#fff5e6" stroke="#e2c08d"/><text x="518" y="62" font-weight="700">Independent re-check</text><text x="518" y="79" font-size="11">tries to break it</text>
+        <path d="M688,65 L728,65" stroke="#8b98a8" stroke-width="2" marker-end="url(#a)"/>
+        <rect x="734" y="40" width="178" height="50" rx="9" fill="#e9f7f0" stroke="#8fc9ac"/><text x="748" y="62" font-weight="700">This page</text><text x="748" y="79" font-size="11">and the full report</text>
+      </g>
+    </svg>"""
 
 
 def main() -> None:
-    reg = json.loads(REG.read_text())
-    findings = [plain_fields(f) for f in reg["findings"]]
-    sources = list(csv.DictReader(open(SRC)))
-    counts = Counter(f["status"] for f in findings)
+    ap = argparse.ArgumentParser(description="build the plain-language index.html from the findings register")
+    ap.add_argument("--root", help="project folder (default: the folder containing scripts/)")
+    ap.add_argument("--config", help="dashboard.json path (default: ROOT/dashboard.json)")
+    ap.add_argument("--out", help="output html (default: ROOT/index.html)")
+    ap.add_argument("--init", action="store_true", help="write a starter dashboard.json and exit")
+    args = ap.parse_args()
 
-    payload = {
-        "findings": findings,
-        "statusMeta": STATUS,
-        "sections": SECTIONS,
-        "teamLabel": TEAM_LABEL,
-        "counts": dict(counts),
-    }
+    global ROOT
+    if args.root:
+        ROOT = Path(args.root).resolve()
+    reg = json.loads((ROOT / "reports" / "findings.json").read_text())
+    cfg_path = Path(args.config) if args.config else ROOT / "dashboard.json"
+    out_path = Path(args.out) if args.out else ROOT / "index.html"
+    cfg = json.loads(cfg_path.read_text()) if cfg_path.exists() else {}
+    if not cfg:
+        print(f"note: no config at {cfg_path} — using derived defaults (run --init to write one)")
+
+    if args.init:
+        starter = {
+            "title": cfg.get("title", "Research investigation"),
+            "headline": cfg.get("headline", "We checked the public record. Here is what held up."),
+            "lede": cfg.get("lede", "Plain-language front page: every finding graded and linked to its evidence."),
+            "verdict_title": "The short answer",
+            "verdict_html": "<p>ONE OR TWO SENTENCES IN PLAIN WORDS.</p>",
+            "tiles": cfg.get("tiles", []),
+            "sections": cfg.get("sections", {}),
+            "teams": cfg.get("teams", {}),
+            "glossary": cfg.get("glossary", []),
+            "repo": cfg.get("repo", "https://github.com/USER/REPO"),
+            "updated": cfg.get("updated", datetime.now(timezone.utc).strftime("%-d %B %Y")),
+        }
+        cfg_path.write_text(json.dumps(starter, indent=2) + "\n")
+        print(f"wrote starter config -> {cfg_path}")
+        return
+
+    findings = []
+    for f in reg["findings"]:
+        g = dict(f)
+        g["section"] = section_of(f)
+        g["plain_title"] = f.get("plain_title") or f["title"]
+        g["plain_meaning"] = f.get("plain_meaning") or f["description"]
+        findings.append(g)
+    counts = Counter(f["status"] for f in findings)
+    src_path = ROOT / "reports" / "source-index.csv"
+    n_src = len(list(csv.DictReader(open(src_path)))) if src_path.exists() else 0
+
+    sections = dict(SECTIONS)
+    for f in findings:
+        sections.setdefault(f["section"], {"label": f["section"].title(), "short": f["section"].lower()})
+    teams = dict(TEAM_LABEL)
+    for f in findings:
+        t = str(f.get("team", "") or "—")
+        teams.setdefault(t, t)
+
+    payload = {"findings": findings, "statusMeta": STATUS, "sections": sections,
+               "teamLabel": teams, "counts": dict(counts)}
     data = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
 
     legend = "".join(
         f'<div class="leg"><span class="pill {m["cls"]}"><span class="mark m-{m["shape"]}"></span>{m["label"]}</span>'
         f'<span class="txt"><b>{m["label"].title()}: {counts.get(k,0)} of {len(findings)}</b>{m["short"]}</span></div>'
-        for k, m in STATUS.items()
-    )
-    glossary = "".join(f"<tr><th>{term}</th><td>{defn}</td></tr>" for term, defn in GLOSSARY)
+        for k, m in STATUS.items())
+    glossary = "".join(f"<tr><th>{term}</th><td>{defn}</td></tr>" for term, defn in (cfg.get("glossary") or DEFAULT_GLOSSARY))
+
+    tiles_cfg = cfg.get("tiles") or [
+        {"n": str(len(findings)), "l": "findings on the board"},
+        {"n": str(counts.get("CONFIRMED", 0)), "l": "confirmed findings"},
+        {"n": str(counts.get("NO ISSUE FOUND", 0)), "l": "checks that came back clean"},
+        {"n": str(counts.get("DISPROVEN", 0)), "l": "suspicions we disproved"},
+    ]
+    tiles = "".join(f'<div class="tile"><div class="n">{t.get("n","")}</div><div class="l">{t.get("l","")}</div></div>' for t in tiles_cfg)
+    howto = "".join(f"<li>{step}</li>" for step in (cfg.get("howto") or HOWTO))
+
+    repo = (cfg.get("repo") or "").rstrip("/")
+    files = "".join(f'<a class="linkcard" href="{repo}/blob/main/{href}"><b>{title}</b><span>{desc}</span></a>'
+                    for href, title, desc in (cfg.get("files") or DEFAULT_FILES))
+    if repo:
+        files += f'<a class="linkcard" href="{repo}"><b>The repository on GitHub</b><span>Issues welcome: a correction with a source, or a reproduction report</span></a>'
+
+    title = cfg.get("title", "Research findings")
+    page_title = f"{title} — the plain-language view"
+    meta_desc = (cfg.get("lede") or "")[:180].replace('"', "'")
+    brand_sub = " · ".join(x for x in ["Independent", "evidence-linked", cfg.get("updated", "")] if x)
+    flow = (cfg.get("flow_svg") or DEFAULT_FLOW).replace("{n_findings}", str(len(findings)))
+    method_note = cfg.get("method_note") or "Specialist teams worked at the same time on separate areas, and a separate team was told to attack the others' conclusions. Nothing entered the board without a saved artifact: a downloaded file, a fetched page, a database record."
+    results_note = cfg.get("results_note") or "Filter by badge or by area, or type a word. “Disproven” means we looked at a suspicion and it was wrong — we keep those on purpose, so you can see what did not pan out."
+    footer = cfg.get("footer") or "Independent research. Every claim links to the artifact it rests on. Findings describe records, not motives."
 
     html = (HTML
-            .replace("{css}", CSS)
-            .replace("{js}", JS)
-            .replace("{data}", data)
-            .replace("{legend}", legend)
-            .replace("{glossary}", glossary)
-            .replace("{n_findings}", str(len(findings)))
-            .replace("{n_sources}", str(len(sources)))
-            .replace("{n_pubs}", "1,440").replace("{n_images}", "826")
-            .replace("{n_datasets}", "600").replace("{n_links}", "320")
-            .replace("{n_retracted}", "16")
-            .replace("{repo}", "https://github.com/jlaiii/nasa-research-integrity-audit")
-            .replace("{date}", datetime.now(timezone.utc).strftime("%-d %B %Y")))
-    OUT.write_text(html, encoding="utf-8")
-    print(f"wrote {OUT} ({len(html):,} bytes) with {len(findings)} findings, {len(sources)} sources")
+            .replace("{css}", CSS).replace("{js}", JS).replace("{data}", data)
+            .replace("{legend}", legend).replace("{glossary}", glossary)
+            .replace("{n_findings}", str(len(findings))).replace("{n_sources}", str(n_src))
+            .replace("{page_title}", page_title).replace("{meta_desc}", meta_desc)
+            .replace("{brand}", title).replace("{brand_sub}", brand_sub)
+            .replace("{kicker}", cfg.get("kicker", "Plain-language front page"))
+            .replace("{headline}", cfg.get("headline", title))
+            .replace("{lede}", cfg.get("lede", ""))
+            .replace("{verdict_title}", cfg.get("verdict_title", "The short answer"))
+            .replace("{verdict_html}", cfg.get("verdict_html", ""))
+            .replace("{tiles}", tiles).replace("{howto}", howto)
+            .replace("{results_note}", results_note).replace("{flow}", flow)
+            .replace("{method_note}", method_note).replace("{files}", files)
+            .replace("{footer}", footer))
+    # config-injected strings may themselves carry the generic tokens (tiles, footer): fill them last
+    html = (html.replace("{n_findings}", str(len(findings)))
+                .replace("{n_sources}", str(n_src))
+                .replace("{date}", cfg.get("updated", "")))
+    out_path.write_text(html, encoding="utf-8")
+    print(f"wrote {out_path} ({len(html):,} bytes) — {len(findings)} findings, {n_src} sources")
     print("status counts:", dict(counts))
 
 

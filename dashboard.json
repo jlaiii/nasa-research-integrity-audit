@@ -1,0 +1,174 @@
+{
+  "title": "NASA Research Integrity Audit",
+  "headline": "We checked NASA's public papers, pictures and data.<br>Here is what held up &mdash; and what didn't.",
+  "lede": "An independent team of research agents examined 1,440 publication records, 826 NASA images, 600 data-catalogue entries and 320 download links. Every item below links to the original evidence so you can check it yourself.",
+  "verdict_title": "The short answer",
+  "verdict_html": "<p>We found <strong>no case where our evidence proves someone made results up</strong>. We did find 16 retracted papers with a NASA-centre author, one 2026 retraction over references that could not be found, one 1990 paper that looks like it was published twice, and a data catalogue with messy records. Most viral &ldquo;NASA faked it&rdquo; claims we tested turned out to be things NASA itself already documents.</p>",
+  "tiles": [
+    {
+      "n": "31",
+      "l": "findings on the board"
+    },
+    {
+      "n": "0",
+      "l": "confirmed cases of fabrication"
+    },
+    {
+      "n": "16",
+      "l": "retracted papers with a NASA-centre author"
+    },
+    {
+      "n": "826",
+      "l": "images compared by fingerprint"
+    }
+  ],
+  "sections": {
+    "PUB": {
+      "label": "Papers & retractions",
+      "short": "papers"
+    },
+    "IMG": {
+      "label": "Images",
+      "short": "images"
+    },
+    "NUM": {
+      "label": "Data & numbers",
+      "short": "data"
+    },
+    "HIS": {
+      "label": "History & old links",
+      "short": "history"
+    }
+  },
+  "teams": {
+    "A": "Team A · papers",
+    "A2": "Team A2 · duplicate papers",
+    "B": "Team B · images",
+    "C": "Team C · data catalogue",
+    "D": "Team D · history",
+    "E": "Team E · re-check",
+    "E2": "Team E2 · outside record",
+    "F": "Team F · context",
+    "lead": "Lead pipeline",
+    "lead+B": "Lead + Team B",
+    "G": "Team G · repository QA"
+  },
+  "glossary": [
+    [
+      "DOI",
+      "A permanent ID number for a paper or dataset, like 10.1016/j.ympev.2007.02.010. Every DOI resolves to the same page forever."
+    ],
+    [
+      "Retraction",
+      "The publisher withdraws a published paper. The paper stays online, marked 'Retracted'."
+    ],
+    [
+      "Expression of concern",
+      "A warning note from the publisher that a paper is under review — not yet a retraction."
+    ],
+    [
+      "Preprint, journal, record",
+      "A record is the entry in a database (title, authors, date, links). We check the record, not the paper's full text, unless we say so."
+    ],
+    [
+      "OpenAlex",
+      "A free public database of scholarly works. We used it to count papers and find retracted ones."
+    ],
+    [
+      "Crossref",
+      "The registration agency for DOIs. Its records carry the official 'this was retracted by that notice' links."
+    ],
+    [
+      "ROR",
+      "Research Organization Registry — an ID for an institution. NASA's main one covers NASA HQ only, which is why a single search misses the field centres."
+    ],
+    [
+      "Perceptual hash",
+      "A short 'image fingerprint' computed from brightness patterns. Similar fingerprints mean 'look at this pair', not 'this is a copy'."
+    ],
+    [
+      "Checksum (SHA256)",
+      "A number fingerprint of a file. If two files have the same checksum, they are byte-for-byte the same."
+    ],
+    [
+      "Composite",
+      "One picture built from several exposures, or from a black-and-white camera plus colour from another. NASA normally says so in the caption."
+    ],
+    [
+      "False colour",
+      "Colours assigned to wavelengths your eye cannot see (infrared, ultraviolet, radar). Standard scientific practice."
+    ],
+    [
+      "Provenance",
+      "The paper trail: which instrument, which time, which processing, which file. Science archives keep it; image galleries often don't."
+    ],
+    [
+      "GISTEMP",
+      "NASA's global surface-temperature index, published as a table you can download."
+    ],
+    [
+      "CKAN",
+      "The software behind data.nasa.gov, NASA's public data catalogue."
+    ],
+    [
+      "Wayback Machine",
+      "The Internet Archive's saved snapshots of web pages. We used it to compare old and current versions of pages and data files."
+    ],
+    [
+      "PDS",
+      "Planetary Data System — NASA's science archive for planetary missions, with strict metadata rules."
+    ],
+    [
+      "NTRS",
+      "NASA Technical Reports Server — technical reports. It was unreachable from our machine, so it is listed as a gap."
+    ]
+  ],
+  "files": [
+    [
+      "report.md",
+      "The full report",
+      "15 sections: what was examined, counts, findings, limits, how to re-run"
+    ],
+    [
+      "PLAIN_SUMMARY.md",
+      "The one-page summary",
+      "The same story as this page, in print"
+    ],
+    [
+      "reports/findings.json",
+      "The findings register",
+      "Machine-readable list of all {n_findings} findings, schema-tested"
+    ],
+    [
+      "SOURCES.md",
+      "Sources ({n_sources})",
+      "Every primary source with a date and a verification status"
+    ],
+    [
+      "METHODOLOGY.md",
+      "Methodology",
+      "How sampling, grading and image/number tests work"
+    ],
+    [
+      "CHANGELOG.md",
+      "What changed after re-checking",
+      "Findings that were downgraded or refuted, and why"
+    ],
+    [
+      "research",
+      "Per-team chapters",
+      "Papers, images, numbers, history, and the pass/fail lists"
+    ],
+    [
+      "scripts",
+      "The scripts",
+      "Re-run the image scan, the temperature check, the retraction count"
+    ]
+  ],
+  "repo": "https://github.com/jlaiii/nasa-research-integrity-audit",
+  "updated": "31 December 2026",
+  "flow_svg": "<svg class=\"flow\" viewBox=\"0 0 920 190\" role=\"img\" aria-label=\"Diagram: seven teams feed a shared register, which an independent re-check tests, which produces the report\">\n      <defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#8b98a8\"/></marker></defs>\n      <g font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#1c2733\">\n        <g>\n          <rect x=\"8\" y=\"6\" width=\"210\" height=\"34\" rx=\"7\" fill=\"#eef2f7\" stroke=\"#c9d3df\"/><text x=\"20\" y=\"28\">Team A · papers &amp; retractions</text>\n          <rect x=\"8\" y=\"48\" width=\"210\" height=\"34\" rx=\"7\" fill=\"#eef2f7\" stroke=\"#c9d3df\"/><text x=\"20\" y=\"70\">Team B · images &amp; captions</text>\n          <rect x=\"8\" y=\"90\" width=\"210\" height=\"34\" rx=\"7\" fill=\"#eef2f7\" stroke=\"#c9d3df\"/><text x=\"20\" y=\"112\">Team C · data catalogue</text>\n          <rect x=\"8\" y=\"132\" width=\"210\" height=\"34\" rx=\"7\" fill=\"#eef2f7\" stroke=\"#c9d3df\"/><text x=\"20\" y=\"154\">Team D · old links &amp; archives</text>\n        </g>\n        <g>\n          <rect x=\"242\" y=\"6\" width=\"196\" height=\"34\" rx=\"7\" fill=\"#eef2f7\" stroke=\"#c9d3df\"/><text x=\"254\" y=\"28\">Team F · why it's normal</text>\n          <rect x=\"242\" y=\"48\" width=\"196\" height=\"34\" rx=\"7\" fill=\"#eef2f7\" stroke=\"#c9d3df\"/><text x=\"254\" y=\"70\">Lead · hash &amp; number scripts</text>\n          <rect x=\"242\" y=\"90\" width=\"196\" height=\"34\" rx=\"7\" fill=\"#eef2f7\" stroke=\"#c9d3df\"/><text x=\"254\" y=\"112\">Team A2 · duplicate papers</text>\n          <rect x=\"242\" y=\"132\" width=\"196\" height=\"34\" rx=\"7\" fill=\"#eef2f7\" stroke=\"#c9d3df\"/><text x=\"254\" y=\"154\">Team G · repo QA</text>\n        </g>\n        <path d=\"M446,86 L486,86\" stroke=\"#8b98a8\" stroke-width=\"2\" marker-end=\"url(#a)\"/>\n        <rect x=\"492\" y=\"44\" width=\"160\" height=\"84\" rx=\"9\" fill=\"#e8f1ff\" stroke=\"#9dbde8\"/>\n        <text x=\"504\" y=\"66\" font-weight=\"700\">Shared register</text>\n        <text x=\"504\" y=\"84\">31 findings</text><text x=\"504\" y=\"100\">each with source,</text><text x=\"504\" y=\"116\">status, confidence</text>\n        <path d=\"M660,86 L700,86\" stroke=\"#8b98a8\" stroke-width=\"2\" marker-end=\"url(#a)\"/>\n        <rect x=\"706\" y=\"44\" width=\"100\" height=\"84\" rx=\"9\" fill=\"#fff5e6\" stroke=\"#e2c08d\"/>\n        <text x=\"716\" y=\"66\" font-weight=\"700\">Team E</text><text x=\"716\" y=\"84\">tries to</text><text x=\"716\" y=\"100\">break it</text>\n        <path d=\"M806,86 L846,86\" stroke=\"#8b98a8\" stroke-width=\"2\" marker-end=\"url(#a)\"/>\n        <rect x=\"852\" y=\"44\" width=\"62\" height=\"84\" rx=\"9\" fill=\"#e9f7f0\" stroke=\"#8fc9ac\"/>\n        <text x=\"862\" y=\"78\" font-weight=\"700\">Report</text><text x=\"862\" y=\"96\">you are</text><text x=\"862\" y=\"112\">reading</text>\n      </g>\n    </svg>",
+  "results_note": "Filter by badge or by area, or type a word (try <em>temperature</em>, <em>Pluto</em>, <em>retract</em>, <em>catalogue</em>). “Disproven” means we looked at a suspicion and it was wrong &mdash; we keep those on purpose, so you can see what did not pan out.",
+  "method_note": "Seven specialist teams worked at the same time, each on its own area, and two separate teams were told to attack the others' conclusions. Nothing entered the board without a saved artifact: a downloaded file, a fetched page, a database record.",
+  "footer": "Built {date} by an independent research agent (Dossier) with 8 specialist sub-agents. No funding, no affiliation with NASA.\n  Nothing here says anyone cheated: findings describe records, not motives. Every claim links to the artifact it rests on."
+}
