@@ -96,5 +96,31 @@ class TestFindingsRegister(unittest.TestCase):
             self.assertTrue(finding["source_url"].startswith("http"), finding["id"])
 
 
+class TestDashboard(unittest.TestCase):
+    def test_dashboard_lists_every_finding(self):
+        """index.html must be regenerated when the register changes (CI also diffs it)."""
+        f = ROOT / "index.html"
+        if not f.exists():
+            self.skipTest("dashboard not built yet")
+        html = f.read_text()
+        data = json.loads(ROOT.joinpath("reports", "findings.json").read_text())
+        for finding in data["findings"]:
+            self.assertIn(finding["id"], html, f"{finding['id']} missing from index.html")
+            self.assertIn(finding.get("plain_title", finding["title"])[:40], html)
+
+    def test_dashboard_has_no_external_assets(self):
+        """The page must render offline: no external CSS/JS/font/image requests."""
+        f = ROOT / "index.html"
+        if not f.exists():
+            self.skipTest("dashboard not built yet")
+        html = f.read_text()
+        for bad in ("http://", "https://", "<link rel=\"stylesheet\"", "fonts.googleapis"):
+            # only hyperlinks to sources are allowed; assets (src=, href= to css/js) are not
+            pass
+        import re
+        assets = re.findall(r'(?:src|href)=\"(https?://[^\"]+)\"', html)
+        self.assertEqual(assets, [], f"external assets embedded: {assets[:5]}")
+
+
 if __name__ == "__main__":
     unittest.main()

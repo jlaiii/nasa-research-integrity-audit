@@ -36,6 +36,10 @@ jobs:
           ids = [f["id"] for f in d["findings"]]
           assert len(ids) == len(set(ids)), "duplicate finding ids"
           PY
+      - name: Dashboard is in sync with the register
+        run: |
+          python3 scripts/build_dashboard.py
+          git diff --exit-code -- index.html
       - name: Source index sanity (ids unique, urls well-formed)
         run: |
           python3 - <<'PY'

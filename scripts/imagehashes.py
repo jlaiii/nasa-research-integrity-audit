@@ -24,7 +24,7 @@ def _gray(path_or_img) -> Image.Image:
 
 def dhash(path_or_img, size: int = 8) -> int:
     img = _gray(path_or_img).resize((size + 1, size), Image.Resampling.LANCZOS)
-    px = list(img.getdata())
+    px = list(img.tobytes())  # 'L' mode: one byte per pixel, row order
     bits = 0
     for row in range(size):
         for col in range(size):
@@ -36,7 +36,7 @@ def dhash(path_or_img, size: int = 8) -> int:
 
 def ahash(path_or_img, size: int = 8) -> int:
     img = _gray(path_or_img).resize((size, size), Image.Resampling.LANCZOS)
-    px = list(img.getdata())
+    px = list(img.tobytes())  # 'L' mode: one byte per pixel, row order
     mean = sum(px) / len(px)
     bits = 0
     for p in px:

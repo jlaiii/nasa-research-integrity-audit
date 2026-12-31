@@ -1,3 +1,6 @@
+> **New to this?** Open the visual, plain-language front page: [`index.html`](index.html) ·
+> the one-page version: [`PLAIN_SUMMARY.md`](PLAIN_SUMMARY.md). This file is the formal 15-section report.
+
 # NASA Open Research & Data Integrity Audit — final report
 
 **Independent investigation. Report date: 2026-12-31.**

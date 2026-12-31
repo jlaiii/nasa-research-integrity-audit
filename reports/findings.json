@@ -30,7 +30,9 @@
       "alternative_explanations": [
         "OpenAlex models NASA centres as separate institutions, so a single-ROR query under-counts. Confirmed as the cause (tooling artefact, not a NASA fact). One record's NASA affiliation is not verifiable."
       ],
-      "official_correction": "n/a"
+      "official_correction": "n/a",
+      "plain_title": "NASA has 15 retracted papers, not 1 \u2014 a normal database search misses almost all of them",
+      "plain_meaning": "Searching only 'NASA' as one institution finds 1 retracted paper. NASA's field centres (Goddard, JPL, Ames\u2026) are indexed separately, so a proper search finds 15. 14 are clearly NASA authors; the 15th is unclear."
     },
     {
       "id": "NASA-PUB-002",
@@ -51,7 +53,9 @@
       "alternative_explanations": [
         "Retraction for non-reproducibility, not a finding of misconduct; the notice explicitly excludes deliberate fraud."
       ],
-      "official_correction": "https://doi.org/10.1126/science.adu5488"
+      "official_correction": "https://doi.org/10.1126/science.adu5488",
+      "plain_title": "A famous 2010 'arsenic life' paper with a NASA co-author was retracted in 2025",
+      "plain_meaning": "The journal Science decided the experiments did not support the claim. Its editors also said, in writing, that they found no deliberate fraud or misconduct."
     },
     {
       "id": "NASA-PUB-003",
@@ -72,7 +76,9 @@
       "alternative_explanations": [
         "Self-reported computational error; retraction note published by the journal."
       ],
-      "official_correction": "https://doi.org/10.1038/s41586-022-04525-3"
+      "official_correction": "https://doi.org/10.1038/s41586-022-04525-3",
+      "plain_title": "A 2021 Nature paper on global water evaporation was retracted in 2022 over a maths mistake",
+      "plain_meaning": "The NASA authors said themselves that they averaged the numbers the wrong way \u2014 a plain average instead of one weighted for the size of each grid box."
     },
     {
       "id": "NASA-PUB-004",
@@ -93,7 +99,9 @@
       "alternative_explanations": [
         "Third-party statistical criticism; correction accepted by the authors."
       ],
-      "official_correction": "https://doi.org/10.1038/s41586-023-06605-4"
+      "official_correction": "https://doi.org/10.1038/s41586-023-06605-4",
+      "plain_title": "A 2022 Nature paper on how much CO2 land absorbs was retracted in 2023",
+      "plain_meaning": "Outside researchers found a flaw in the statistical test; the authors accepted the retraction. Same honest-error pattern."
     },
     {
       "id": "NASA-PUB-005",
@@ -114,7 +122,9 @@
       "alternative_explanations": [
         "Reference-list formatting error was considered; the notice describes sources that could not be located in the journals, volumes or pages given and entries assigning genuine works to wrong journals, which reformatting does not explain. No finding of intent is made by the notice; the cause (automatic reference generation, a paper-mill overlay, or plain error) is left open."
       ],
-      "official_correction": "https://doi.org/10.1017/jfm.2026.12151"
+      "official_correction": "https://doi.org/10.1017/jfm.2026.12151",
+      "plain_title": "A 2026 engineering paper with two NASA Langley authors was retracted because many of its references could not be found",
+      "plain_meaning": "The journal said a large number of the cited sources don't exist as described (wrong journal, volume or page). The authors agreed. The notice does not say anyone intended to cheat, and it does not say what caused it."
     },
     {
       "id": "NASA-PUB-006",
@@ -135,7 +145,9 @@
       "alternative_explanations": [
         "Author-initiated correction of a modelling error; no misconduct alleged."
       ],
-      "official_correction": "https://doi.org/10.2514/6.2018-1694.c1"
+      "official_correction": "https://doi.org/10.2514/6.2018-1694.c1",
+      "plain_title": "A 2018 NASA Langley conference paper was retracted by its own authors because of a computer-model bug",
+      "plain_meaning": "They found a mistake in the model after publication and pulled the paper. A correction, not a scandal."
     },
     {
       "id": "NASA-PUB-007",
@@ -156,7 +168,9 @@
       "alternative_explanations": [
         "Ordinary scientific self-correction of an attribution error."
       ],
-      "official_correction": "https://doi.org/10.1126/science.287.5455.973h"
+      "official_correction": "https://doi.org/10.1126/science.287.5455.973h",
+      "plain_title": "NASA scientists retracted their own 1993 claim of finding frozen hydrogen in space",
+      "plain_meaning": "Better data showed the signal came from carbon monoxide. This is how science is supposed to work."
     },
     {
       "id": "NASA-PUB-008",
@@ -178,7 +192,9 @@
       "alternative_explanations": [
         "Legitimate sequel ruled out (no 'II'/'Part 2'); erratum ruled out (no relation); meeting abstract ruled out (full-length articles). A publisher deposit error (one manuscript registered twice) is not excluded: the two full texts were not compared."
       ],
-      "official_correction": "none located"
+      "official_correction": "none located",
+      "plain_title": "Two 1990 chemistry papers look like the same paper published twice, and nobody ever corrected it",
+      "plain_meaning": "Same title, same four authors, same lab, same 32 references, two different issues three months apart. No erratum and no retraction exists. It could be a publisher filing mistake \u2014 we could not tell without reading both full papers."
     },
     {
       "id": "NASA-PUB-009",
@@ -200,7 +216,9 @@
       "alternative_explanations": [
         "Low statistical power: a 200-work sample cannot exclude a low duplicate rate. The null is reported with its sample size, not as a population result."
       ],
-      "official_correction": "n/a"
+      "official_correction": "n/a",
+      "plain_title": "We scanned 1,400 papers for near-identical titles and found no other suspicious duplicates",
+      "plain_meaning": "Nine pairs looked alike. Seven were normal: meeting abstracts, 'Part II' follow-ups, an erratum. The remaining two are items NASA-PUB-008 and NASA-PUB-011."
     },
     {
       "id": "NASA-PUB-010",
@@ -221,7 +239,9 @@
       "alternative_explanations": [
         "1/20 is a sample of the most-cited, ageing works, not a correction rate for NASA output."
       ],
-      "official_correction": "n/a"
+      "official_correction": "n/a",
+      "plain_title": "Only 1 of the 20 most-cited NASA papers carries a formal correction \u2014 and 3 of the 20 aren't NASA papers at all",
+      "plain_meaning": "Small sample, so this is not a rate. But it shows the database's 'NASA' label is imperfect in both directions: it misses papers and it adds some."
     },
     {
       "id": "NASA-IMG-001",
@@ -245,7 +265,9 @@
       "alternative_explanations": [
         "Same photograph re-hosted in multiple albums; documented false-colour processing; base image reused inside a composite; low-information dark frames colliding. All were confirmed from captions; 4 pairs were inspected with vision."
       ],
-      "official_correction": "n/a"
+      "official_correction": "n/a",
+      "plain_title": "We fingerprinted 706 NASA images: none is being passed off as two different things",
+      "plain_meaning": "19 pairs looked alike. Every one is explainable: colourised versions of the same shot, composites, a logo in two colours, or two dark frames of a bright object."
     },
     {
       "id": "NASA-IMG-002",
@@ -266,7 +288,9 @@
       "alternative_explanations": [
         "Hash collision from low-information (mostly black) frames. Confirmed by visual inspection. This is why hash output is treated as leads only."
       ],
-      "official_correction": "n/a"
+      "official_correction": "n/a",
+      "plain_title": "We looked at four of those look-alike pairs by eye \u2014 three were unrelated pictures",
+      "plain_meaning": "Jupiter versus a moon. Saturn's rings versus a photo from the space station. A logo versus an eclipse. Small thumbnails of a bright blob on black just look alike to a computer."
     },
     {
       "id": "NASA-IMG-003",
@@ -287,7 +311,9 @@
       "alternative_explanations": [
         "NASA's media guidelines permit reuse of NASA imagery; duplicate records are a cataloguing property, not an integrity failure."
       ],
-      "official_correction": "n/a"
+      "official_correction": "n/a",
+      "plain_title": "The same Hubble photo of the Crab Nebula sits in NASA's library twice, under two different names",
+      "plain_meaning": "A 2005 record and a 2017 record, same picture, different caption. Normal re-use, not a fake \u2014 but count by image, not by caption."
     },
     {
       "id": "NASA-IMG-004",
@@ -308,7 +334,9 @@
       "alternative_explanations": [
         "Orbital gaps near the equator cannot be filled with real data; the creator disclosed this."
       ],
-      "official_correction": "https://science.nasa.gov/blogs/earth-matters/2011/10/06/crafting-the-blue-marble/"
+      "official_correction": "https://science.nasa.gov/blogs/earth-matters/2011/10/06/crafting-the-blue-marble/",
+      "plain_title": "The 'NASA reused the same clouds' claim is true \u2014 and NASA said so itself in 2011",
+      "plain_meaning": "The image's creator wrote on NASA's own website that the repeating clouds are real and deliberate, because satellites leave gaps near the equator. The duplication is true; the cover-up is not."
     },
     {
       "id": "NASA-IMG-005",
@@ -329,7 +357,9 @@
       "alternative_explanations": [
         "Standard planetary-imaging practice: panchromatic detail plus lower-resolution colour."
       ],
-      "official_correction": "n/a"
+      "official_correction": "n/a",
+      "plain_title": "Pluto pictures are composites \u2014 and NASA's caption says so",
+      "plain_meaning": "Sharp black-and-white detail is combined with colour from a second camera. Standard practice, disclosed on the page."
     },
     {
       "id": "NASA-IMG-006",
@@ -350,7 +380,9 @@
       "alternative_explanations": [
         "Archival training image detached from its caption."
       ],
-      "official_correction": "n/a"
+      "official_correction": "n/a",
+      "plain_title": "The 'Apollo studio ceiling' photo is a training photo, and NASA's caption says where it was taken",
+      "plain_meaning": "Building 9, Houston, 18 April 1969 \u2014 a rehearsal on Earth before the mission. It was never captioned as the Moon."
     },
     {
       "id": "NASA-IMG-007",
@@ -372,7 +404,9 @@
       "alternative_explanations": [
         "Two different systems: a public engagement image library versus a science archive with mandatory per-file MD5. Not an integrity failure; a known limitation for anyone verifying an images.nasa.gov file."
       ],
-      "official_correction": "n/a"
+      "official_correction": "n/a",
+      "plain_title": "NASA's science archive keeps much better receipts than its public image gallery",
+      "plain_meaning": "Science files carry instrument, timing to the millisecond, exposure and a checksum. The gallery has a title, a date and a description \u2014 and the date is often the upload date, not when the picture was taken."
     },
     {
       "id": "NASA-IMG-008",
@@ -394,7 +428,9 @@
       "alternative_explanations": [
         "Dark-frame geometry dominates planetary and launch thumbnails, producing false candidates."
       ],
-      "official_correction": "n/a"
+      "official_correction": "n/a",
+      "plain_title": "A second, independent image scan also found no duplicates",
+      "plain_meaning": "120 images, a different comparison method, same answer: nothing presented twice as two different things."
     },
     {
       "id": "NASA-NUM-001",
@@ -416,7 +452,9 @@
       "alternative_explanations": [
         "Recomputation from unrounded values could in principle differ; a deviation larger than 0.01 in any year would have been a finding, and none occurred."
       ],
-      "official_correction": "n/a"
+      "official_correction": "n/a",
+      "plain_title": "NASA's global temperature table adds up: yearly figures match the monthly figures",
+      "plain_meaning": "Every year's average can be recomputed from its 12 months to within 0.01 \u00b0C \u2014 exactly what rounding would produce. Nothing inconsistent."
     },
     {
       "id": "NASA-NUM-002",
@@ -438,7 +476,9 @@
       "alternative_explanations": [
         "Documented, routine revision policy: https://data.giss.nasa.gov/gistemp/updates_v4/ states the tables incorporate late reports and corrections. The revision moved historical values down, raising the trend by 0.0005-0.0006 degC/decade. Residual: the dated log entries do not itemise the 1880s shift."
       ],
-      "official_correction": "https://data.giss.nasa.gov/gistemp/updates_v4/"
+      "official_correction": "https://data.giss.nasa.gov/gistemp/updates_v4/",
+      "plain_title": "NASA has revised its temperature table since 2020 \u2014 876 monthly values, by up to 0.05 \u00b0C",
+      "plain_meaning": "NASA says it updates the table every month as late reports and corrections arrive. Most changes made older values slightly colder, which moves the long-term trend up by 0.0005 \u00b0C per decade \u2014 negligible. Not secret, not big."
     },
     {
       "id": "NASA-NUM-003",
@@ -461,7 +501,9 @@
       "alternative_explanations": [
         "Metadata-only harvest of PDS records rather than data loss: the underlying PDS collections exist. Sample is title-ordered and dominated by two harvest streams (DNG Legacy Data, Science Discovery Engine), so the rate is not a catalogue-wide estimate."
       ],
-      "official_correction": "none located"
+      "official_correction": "none located",
+      "plain_title": "NASA's data catalogue lists many datasets but often gives you no file to download",
+      "plain_meaning": "In a 600-dataset sample, 567 had no file attached, and 133 of 320 links are labelled 'binary' while actually being web pages. Plumbing problems, not missing science."
     },
     {
       "id": "NASA-NUM-004",
@@ -482,7 +524,9 @@
       "alternative_explanations": [
         "Units may be documented elsewhere; the finding is a documentation gap, not a demonstrated unit error."
       ],
-      "official_correction": "none located"
+      "official_correction": "none located",
+      "plain_title": "One NASA data file has no column names and no units at all",
+      "plain_meaning": "Just five columns of numbers. The column that looks like an angle can be inferred; the file never says. A documentation gap, not a wrong number."
     },
     {
       "id": "NASA-NUM-005",
@@ -504,7 +548,9 @@
       "alternative_explanations": [
         "Dead download URLs are routine in harvested catalogues; no evidence of intentional removal was found."
       ],
-      "official_correction": "none located"
+      "official_correction": "none located",
+      "plain_title": "Most download links in NASA's catalogue work; 8 of 320 were dead",
+      "plain_meaning": "237 worked, 43 were blocked to robots (18 worked when retried as a browser), 8 were gone, 14 timed out. Dead links are ordinary catalogue rot, not evidence of deleted data."
     },
     {
       "id": "NASA-HIS-001",
@@ -526,7 +572,9 @@
       "alternative_explanations": [
         "Content removal was the hypothesis; the successor records on the live portal refute it. One 2000-ESI slug's successor was not returned by the CKAN search API and remains unresolved."
       ],
-      "official_correction": "n/a"
+      "official_correction": "n/a",
+      "plain_title": "Two NASA web addresses say 'not found' today \u2014 but the data is still there under a new address",
+      "plain_meaning": "When data.nasa.gov changed platforms in 2025 the old links stopped redirecting. We found the same datasets at new links."
     },
     {
       "id": "NASA-HIS-002",
@@ -548,7 +596,9 @@
       "alternative_explanations": [
         "CMS migration in progress; impact is broken deep links rather than lost data. Whether the MODIS NRT content was superseded or dropped is UNRESOLVED."
       ],
-      "official_correction": "none located"
+      "official_correction": "none located",
+      "plain_title": "Two old NASA links now send you to the wrong page",
+      "plain_meaning": "An Earth Observatory topic page lands on the index instead of the topic; a MODIS page lands on a different satellite's flood page. The old content is still in the web archive."
     },
     {
       "id": "NASA-HIS-003",
@@ -569,7 +619,9 @@
       "alternative_explanations": [
         "Retirements are normal operational decisions and are documented. Note the GHRC caveat that older versions are retained case-by-case and some are restricted by provider request."
       ],
-      "official_correction": "n/a"
+      "official_correction": "n/a",
+      "plain_title": "When NASA retires a dataset it announces it and names the replacement",
+      "plain_meaning": "Every retirement we checked had a dated notice and a successor. Dataset DOIs are meant to keep working."
     },
     {
       "id": "NASA-HIS-004",
@@ -590,7 +642,9 @@
       "alternative_explanations": [
         "A contract transition, documented by the receiving institution. Not verified directly on Dataverse because of a bot challenge."
       ],
-      "official_correction": "n/a"
+      "official_correction": "n/a",
+      "plain_title": "One NASA data centre changed owners and moved to Harvard's data repository",
+      "plain_meaning": "SEDAC, run by Columbia's CIESIN since 1998, moved to Harvard Dataverse in 2025. Documented by the receiving university."
     },
     {
       "id": "NASA-PUB-011",
@@ -612,7 +666,9 @@
       "alternative_explanations": [
         "Two different studies under the same title (confirmed from the deposited abstracts). The apparent duplicate arose from a title-only similarity test; the finding is retained to document the false positive."
       ],
-      "official_correction": "none located"
+      "official_correction": "none located",
+      "plain_title": "A second same-title chemistry pair turned out to be two different studies \u2014 our suspicion was wrong",
+      "plain_meaning": "The abstracts are completely different (different methods, different numbers). Same title, different science. Not a duplicate."
     },
     {
       "id": "NASA-PUB-012",
@@ -634,7 +690,9 @@
       "alternative_explanations": [
         "RWDB reason codes are third-party and may be inferred; the publisher's notice text was not read. NASA affiliation rests on the RWDB Institution string, not on Crossref."
       ],
-      "official_correction": "https://doi.org/10.1021/jp306088h"
+      "official_correction": "https://doi.org/10.1021/jp306088h",
+      "plain_title": "The Retraction Watch list has one NASA retraction our database search missed (2012, NASA Kennedy co-author)",
+      "plain_meaning": "Its reason codes say 'duplication of data / image' and 'ethical violations by author'. We could not read the publisher's own notice text, so treat those labels as a third party's summary, not a quote."
     },
     {
       "id": "NASA-PUB-013",
@@ -656,7 +714,9 @@
       "alternative_explanations": [
         "RWDB's Institution field is one publisher-supplied string per record, so it is a floor as well as a filter; RWDB reason codes are editorial classification."
       ],
-      "official_correction": "n/a"
+      "official_correction": "n/a",
+      "plain_title": "The two big retraction databases disagree with each other",
+      "plain_meaning": "One of them misses 4 of our 15 records \u2014 including the most serious 2026 case \u2014 and the other adds 1 we missed. Using a single database gives a biased answer."
     },
     {
       "id": "NASA-PUB-014",
@@ -678,7 +738,9 @@
       "alternative_explanations": [
         "'None located' is not 'none exists': case records are confidential by policy and OIG referral records are destroyed 7 years after disposition, so a public zero is what this design produces whether or not cases occurred. The OIG sweep was bounded (about 4 of ~24 semiannual reports consulted)."
       ],
-      "official_correction": "n/a"
+      "official_correction": "n/a",
+      "plain_title": "We could not find a single NASA research-misconduct case that was formally decided and made public",
+      "plain_meaning": "NASA's policy sends these cases to its Inspector General and keeps them confidential, and a yearly public summary that NASA's own handbook promises could not be found. 'Not found' does not mean 'never happened'."
     }
   ]
 }
