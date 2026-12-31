@@ -42,6 +42,10 @@ directly (`verified`) from sources fetched by a specialist team whose artifact i
 | S34 | Life (MDPI) | 2024-03-26 | <https://pmc.ncbi.nlm.nih.gov/articles/PMC11051091/> | Retraction of NASA-grant-funded (80NSSC18K1140) paper for calculation error | partial (Team A2) |
 | S35 | NASA Earthdata | 2025-08-28 | <https://www.earthdata.nasa.gov/data/alerts-outages/decommissioning-ecostress-version-1-data-products> | ECOSTRESS v1 decommissioning notice with versioned DOIs | partial (Team F) |
 | S36 | NASA | 2026-12-31 | <https://images-api.nasa.gov/asset/GSFC_20171208_Archive_e000732> | Asset endpoint returns orig/thumb/metadata.json only; no checksum field | partial (Team F) |
+| S37 | Crossref / Retraction Watch | 2026-12-31 | <https://gitlab.com/crossref/retraction-watch-data> | Retraction Watch database CSV, 75,108 records; 12 NASA retraction DOIs + 3 EoCs at strict filtering; reason codes | partial (downloaded by Team E2; file in team-work/team-e2) |
+| S38 | American Chemical Society | 2012-08-20 | <https://pubs.acs.org/doi/10.1021/jp306088h> | Retraction notice for 10.1021/jp0740346 (NASA Kennedy co-author per RWDB institution string); page read, reason text not exposed | partial |
+| S39 | US GAO | 2019-04-04 | <https://gao.gov/products/gao-19-265> | GAO-19-265: NASA (with FE) lacked documented procedures for identifying and addressing alleged scientific-integrity violations as of 2019 | partial (Team E2) |
+| S40 | NASA | 2023 (post NPD 1920.1A) | <https://nodis3.gsfc.nasa.gov/OPD_Docs/NAII_1920_1_.pdf> | NAII 1920.1 handbook: intramural allegations to OIG; annual public summary of complaint counts and adjudication outcomes promised | partial (Team E2) |
 
 ## Not sources: blocked or unavailable
 
@@ -49,6 +53,8 @@ directly (`verified`) from sources fetched by a specialist team whose artifact i
 - `https://arc.aiaa.org/doi/pdf/10.2514/6.2018-1694.c1` — HTTP 403 to a direct fetch; the HTML notice page was read.
 - `https://www.cambridge.org/core/...` — the retraction notice page was read; an earlier guessed URL returned HTTP 404.
 - `https://dataverse.harvard.edu/dataverse/CIESIN` — HTTP 202 bot challenge.
+- PubPeer API — requires a devkey; Cloudflare block. No PubPeer thread could be checked for any of the five items.
+- `https://retractiondatabase.org` live search — not scriptable (302 loop). The Crossref-hosted CSV was used instead (S37).
 - OpenAlex pagination — HTTP 401 after 200 records (shared unkeyed daily budget).
 - `https://pds.nasa.gov/api/search/1/products` — HTTP 400 for bare query parameters; a PDS3 label was fetched directly instead.
 

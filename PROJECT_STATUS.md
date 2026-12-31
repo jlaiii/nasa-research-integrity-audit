@@ -12,7 +12,7 @@
 | History | 16-URL Wayback CDX + live sample; 7 content-drift comparisons; retirement notices; preservation projects | `research/historical-data-recovery.md`, `team-work/team-d/` |
 | Context | 26-entry legitimate-explanation catalogue with primary URLs (colour mapping, composites, reprocessing, artefacts, statistics) | `team-work/team-f/report.md` |
 | Pipeline | download, hash, duplicate-detect, numeric-analysis, DOI-validate, retraction-scan, hash-verify, register-render; unittest suite; manifest | `scripts/`, `tests/`, `data/manifests/` |
-| Publication | Public repo created and pushed; 28 findings in the register; source index with 36 entries | repo root |
+| Publication | Public repo created and pushed; 31 findings in the register; source index with 40 entries | repo root |
 
 ## Running
 
@@ -37,5 +37,5 @@
 - Images hashed: 826 (706 lead + 120 Team B); pairs compared: 256,005
 - Automated anomaly candidates raised: 61 (52 image pairs + 9 duplicate-title pairs)
 - Candidates explained after review: 59; escalated as unresolved anomalies: 2
-- Findings in register: 28 — CONFIRMED 10, SUPPORTED 4, NO ISSUE FOUND 7, DISPROVEN 5, UNRESOLVED 2
+- Findings in register: 31 — CONFIRMED 11, SUPPORTED 5, NO ISSUE FOUND 7, DISPROVEN 6, UNRESOLVED 2
 - Confirmed fabrication or misconduct findings: 0

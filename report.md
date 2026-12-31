@@ -14,13 +14,19 @@ Every significant claim carries a source id (S1–S36, `SOURCES.md`) or a findin
 
 This audit examined **1,440 publication records, 826 images, 600 catalogue dataset records, 320
 download links, two GISTEMP temperature series and an archived copy of one**, with a coordinated team
-of specialist subagents plus a separate adversarial-verification lane. It found **no confirmed
-fabrication or manipulation.**
+of specialist subagents plus separate adversarial-verification lanes. It found **no case in which this
+audit's own evidence establishes fabrication or intent**: the one retracted paper with a NASA Kennedy
+Space Center co-author (2012) carries Retraction Watch reason codes for duplication of data, duplication
+of image and "Ethical Violations by Author", but the publisher's notice text was not read and those
+codes are a third party's classification.
 
 What the evidence does support:
 
 - **15 retracted works are returned by the NASA-centre union query** (1993–2026), 14 of them with a
-  verifiable NASA affiliation and all 15 with a Crossref retraction or withdrawal relation [S1][S2]. NASA's field centres are separate OpenAlex institutions,
+  verifiable NASA affiliation and all 15 with a Crossref retraction or withdrawal relation [S1][S2].
+  The Retraction Watch database — which misses four of those 15, including the JFM case — records one
+  further NASA-affiliated retraction (a NASA Kennedy Space Center co-author, 2012) that the OpenAlex
+  query missed [S37]. **16 in total from two independent indices.** NASA's field centres are separate OpenAlex institutions,
   so the standard single-ROR query returns **1** — an order-of-magnitude under-count (NASA-PUB-001).
 - **One serious case**: a 2026 *Journal of Fluid Mechanics* retraction of a NASA Langley paper whose
   "cited sources … do not correspond to identifiable published works" [S4] (NASA-PUB-005). The notice
@@ -111,7 +117,7 @@ classification. It does not mean misconduct.
 |---|---|---|
 | Image-hash candidate pairs | 52 | 52 classified from captions; 0 unexplained |
 | Duplicate-title publication pairs | 9 | 7 explained; **2 unresolved** |
-| Retracted NASA-affiliated records | 15 | 15 with Crossref relation; 4 notices read |
+| Retracted NASA-affiliated records | 16 | 15 from the OpenAlex union (all with Crossref relation) + 1 from Retraction Watch; 4 notices read |
 | GISTEMP revised cells | 876 of 1,685 | documented revision; trend effect +0.0005 °C/decade |
 | Dead resource links (data.nasa.gov sample) | 8 of 320 | harvest artefacts; no removal |
 | Live 404s in the historical sample | 2 of 16 | migrations with live successor datasets |
@@ -158,19 +164,33 @@ recorded in `team-work/team-e/report.md`:
 | Confidence audit | 4 too high | IMG-001, NUM-002, PUB-001, NUM-003 — all four were adjusted (NUM-003's title now carries its sample frame) |
 
 
+### External-record red team (Team E2, 2026-12-31)
+
+| Item | Finding | What changed |
+|---|---|---|
+| JFM retraction date | notice published **2026-10-05**, not 2026-06-02 (that is the article date, which Crossref's `updated-by` repeats) | corrected throughout |
+| JFM authorship | 2 of 6 authors at NASA Langley (Paredes; Davami jointly with Notre Dame); funder is the Office of Naval Research, not NASA | finding now says "NASA-co-authored, ONR-funded" |
+| JFM coverage | no Retraction Watch record, no retrievable PubPeer thread, no news item, no NASA/OIG statement | recorded as a genuine null |
+| JCP pair 1 (C₂ 1990) | publisher-deposited abstracts are character-identical; both items sit in separate AIP issue tables of contents | strengthens the record-level duplication (SUPPORTED, unchanged) |
+| JCP pair 2 (OH 1987/1989) | deposited abstracts differ (similarity 0.039); different basis sets, different method, different comparisons | **withdrawn as a duplicate: NASA-PUB-011 is now DISPROVEN** |
+| Retraction Watch reconciliation | 12 NASA retraction DOIs + 3 EoCs at strict filtering; covers 11 of the 15 OpenAlex records, misses the JFM retraction and three Elsevier items, adds one NASA Kennedy retraction | new findings NASA-PUB-012, NASA-PUB-013 |
+| NASA machinery | 0 adjudicated cases located; NAII 1920.1 promises an annual public summary of complaint counts and outcomes that could not be found; NPD 1920.1A §2c says JPL applicability "is being assessed"; GAO-19-265 (2019) found NASA lacked documented procedures | new finding NASA-PUB-014 |
+
 ---
 
 ## 8. Confirmed corrections and retractions
 
 | DOI | Year | Venue | Retraction | Date | Stated reason (verbatim where read) |
 |---|---|---|---|---|---|
+| 10.1021/jp0740346 | 2007 | J. Phys. Chem. C | 10.1021/jp306088h | 2012-08-20 | RWDB codes: "Duplication of Data; Duplication of/in Image; Ethical Violations by Author" (third-party; notice text not read) [S38] |
 | 10.1126/science.1197258 | 2010 | Science | 10.1126/science.adu5488 | 2025-07-24 | Editors: "no deliberate fraud or misconduct"; retraction for non-supporting experiments [S3][S32] |
 | 10.1038/s41586-021-03503-5 | 2021 | Nature | 10.1038/s41586-022-04525-3 | 2022-02-24 | "we used arithmetic averaging … instead of … a spatially weighted mean" [S5][S33] |
 | 10.1038/s41586-021-04376-4 | 2022 | Nature | 10.1038/s41586-023-06605-4 | 2023-09-18 | "flaws in the Monte Carlo setup we used to assess the significance of the trend" [S6] |
 | 10.1017/jfm.2025.10905 | 2026 | J. Fluid Mech. | 10.1017/jfm.2026.12151 | 2026-06-02 (page 2026-10-05) | "a substantial number of the sources cited … do not correspond to identifiable published works" [S4] |
 | 10.2514/6.2018-1694 | 2018 | AIAA SDM | 10.2514/6.2018-1694.c1 | 2019-02-06 | Author-initiated; finite-element model error (notice body per Team A2) [S7] |
 | 10.1126/science.11542874 | 1993 | Science | 10.1126/science.287.5455.973h | 2000-02-11 | "we retract our claimed detection of solid H2 and solid CH3OH" [S8] |
-| 9 further records | 2010–2026 | MNRAS, JGR-A, Microelectron. Reliab., Energy Procedia, NIM-A, RNAAS, Tectonophysics, Genomics & Inf., Geocarto Int. | present in Crossref | various | notice text not read — UNRESOLVED |
+| 10.1021/jp0740346 | 2007 | J. Phys. Chem. C | 10.1021/jp306088h | 2012-08-20 | Retraction Watch reason codes: "Duplication of Data; Duplication of/in Image; Ethical Violations by Author" (third-party classification; publisher text not read); NASA Kennedy co-author in the RWDB institution string [S38] |
+| 8 further records | 2010–2026 | MNRAS, JGR-A, Microelectron. Reliab., Energy Procedia, NIM-A, RNAAS, Tectonophysics, Genomics & Inf. | present in Crossref | various | notice text not read — UNRESOLVED |
 
 Note: the 15th record from the centre union (10.1080/10106049.2013.826738) has no verifiable NASA affiliation and is not counted in the 14; its retraction is real, its NASA attribution is not established.
 
@@ -253,13 +273,22 @@ wholesale reprocessing (Landsat Collection 1→2, MODIS Collections).
 
 1. **The two Langhoff duplicate pairs** (NASA-PUB-008): dual submission or publisher deposit error?
    Needs the full texts of the four JCP articles. Highest-value open item.
-2. **9 of 15 retraction notices** not read: cause unknown, recorded UNRESOLVED.
+2. **9 of 15 retraction notices** not read: cause unknown, recorded UNRESOLVED. Retraction Watch
+   reason codes resolve four of them, sometimes in the benign direction (e.g. 10.1093/mnras/sty1889:
+   "Duplication of Content through Error by Journal/Publisher"), but those codes are third-party
+   classification, not publisher text. One is a plagiarism-class code (10.5808/gi.2012.10.4.249).
 3. **The 2026 JFM case** — whether the reference failure reflects a citation-tool error, a
    paper-mill-style manuscript, or something else; the notice makes no finding of intent. Outside-record
    check: see `team-work/team-e2/report.md`.
 4. **NTRS**: whether NASA technical reports carry a structured retraction field; no sweep possible
    from this host.
 5. **Whether any images.nasa.gov caption was edited after publication** (no revision history).
+5a. **Research-integrity adjudications.** No adjudicated NASA research-misconduct case was located:
+    NPD 1920.1A confines misconduct to fabrication, falsification and plagiarism; 14 CFR 1275 routes
+    allegations to the OIG with an adjudication step but no publication requirement; 12 OIG
+    investigative summaries (2010–2020) contain none; and the annual public summary of complaint
+    counts and outcomes that NASA's own handbook promises could not be found (NASA-PUB-014).
+    "None located" is not "none exists" — the design makes a public zero likely either way.
 6. **Whether the MODIS NRT page's content was superseded or dropped** (redirect lands elsewhere).
 7. **Whether NASA OIG has published any adjudicated research-misconduct finding** — not established in
    this pass ("none located" ≠ "none exists").

@@ -1,0 +1,48 @@
+name: audit-checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: python3 -m pip install --quiet pillow requests
+      - name: Unit tests (pipeline + register schema)
+        run: python3 -m unittest discover -s tests -v
+      - name: Verify recorded SHA256 hashes of downloaded data
+        run: python3 scripts/verify_hashes.py
+      - name: Register schema and status vocabulary
+        run: |
+          python3 - <<'PY'
+          import json
+          d = json.load(open("reports/findings.json"))
+          ok = {"CONFIRMED", "SUPPORTED", "UNRESOLVED", "DISPROVEN", "NO ISSUE FOUND"}
+          bad = [f["id"] for f in d["findings"] if f["status"] not in ok]
+          print(len(d["findings"]), "findings;", "bad statuses:", bad)
+          assert not bad
+          ids = [f["id"] for f in d["findings"]]
+          assert len(ids) == len(set(ids)), "duplicate finding ids"
+          PY
+      - name: Source index sanity (ids unique, urls well-formed)
+        run: |
+          python3 - <<'PY'
+          import csv
+          rows = list(csv.DictReader(open("reports/source-index.csv")))
+          ids = [r["id"] for r in rows]
+          assert len(ids) == len(set(ids)), "duplicate source ids"
+          assert all(r["url"].startswith("http") for r in rows), "non-http source url"
+          print(len(rows), "sources ok")
+          PY

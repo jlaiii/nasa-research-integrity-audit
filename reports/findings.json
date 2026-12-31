@@ -1,7 +1,7 @@
 {
   "project": "NASA Research Integrity Audit",
   "version": "1.0",
-  "generated_utc": "2026-12-31T16:40:00Z",
+  "generated_utc": "2026-12-31T17:00:00Z",
   "status_vocabulary": [
     "CONFIRMED",
     "SUPPORTED",
@@ -102,17 +102,17 @@
       "status": "CONFIRMED",
       "issue_class": "reference-integrity failure",
       "confidence": "HIGH",
-      "description": "10.1017/jfm.2025.10905 retracted by notice 10.1017/jfm.2026.12151 (Crossref updated-by 2026-06-02; notice page published online 2026-10-05). Notice: 'a substantial number of the sources cited in the article and listed in its reference list do not correspond to identifiable published works ... further entries assign genuine works to incorrect journals, volumes, or pages'. Authors agree; issued under COPE guidelines. Affiliation: Crossref lists Pedro Paredes at NASA Langley Research Center and the lead author Jonathan Davami at University of Notre Dame and NASA Langley; the notice copyright line reads '(c) National Aeronautics and Space Administration (NASA) and the Author(s), 2026'. 2 of 6 authors are NASA Langley staff. Most serious NASA-affiliated retraction located in the audit.",
+      "description": "10.1017/jfm.2025.10905 (JFM 1036 A34, published 2026-06-02) retracted by notice 10.1017/jfm.2026.12151 (JFM 1044 E2), published online 2026-10-05 (Crossref issued date 2026-10-05; the retracted article's Crossref updated-by field shows 2026-06-02, evidently the article date, so the notice date is 2026-10-05). Notice: 'a substantial number of the sources cited in the article and listed in its reference list do not correspond to identifiable published works ... further entries assign genuine works to incorrect journals, volumes, or pages ... the Editors have concluded that the evidentiary basis for the article's analysis and conclusions is unreliable'. Issued under COPE guidelines; 'The authors agree with the retraction'. Affiliation: 2 of 6 authors at NASA Langley Research Center (Paredes; Davami jointly with Notre Dame), confirmed from the article PDF and the Crossref deposit; funder is the Office of Naval Research, not NASA. The notice carries the copyright line '(c) National Aeronautics and Space Administration (NASA) and the Author(s), 2026'. No Retraction Watch record, no PubPeer thread retrievable, no news coverage and no NASA/OIG statement was located (Team E2).",
       "source_url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/instabilities-in-separation-and-reattachment-induced-by-a-hypersonic-shockwaveboundarylayer-interaction-retraction/847C7F3299B9CFF868E37C920080E58D",
       "doi_or_identifier": "10.1017/jfm.2026.12151",
-      "publication_date": "2026-06-02",
+      "publication_date": "2026-10-05",
       "date_investigated": "2026-12-31",
       "reproduction": "python3 scripts/validate_dois.py --doi 10.1017/jfm.2026.12151",
       "evidence_files": [
         "team-work/team-a/report.md"
       ],
       "alternative_explanations": [
-        "Formatting/administrative error in the reference list was considered; the notice describes sources that could not be located in the journals, volumes or pages given, which is not explained by reformatting. No finding of intent is made by the notice."
+        "Reference-list formatting error was considered; the notice describes sources that could not be located in the journals, volumes or pages given and entries assigning genuine works to wrong journals, which reformatting does not explain. No finding of intent is made by the notice; the cause (automatic reference generation, a paper-mill overlay, or plain error) is left open."
       ],
       "official_correction": "https://doi.org/10.1017/jfm.2026.12151"
     },
@@ -165,7 +165,7 @@
       "status": "SUPPORTED",
       "issue_class": "duplicate publication (unexplained)",
       "confidence": "MEDIUM",
-      "description": "10.1063/1.457895 (JCP 92(5) 3000-3004, 1990-03-01) and 10.1063/1.458297 (JCP 92(11) 6599-6603, 1990-06-01), both 'Theoretical study of the radiative lifetime of the A 1-Pi-u state of C2', same four authors in the same order, same affiliations (Polyatomics Research Institute; NASA Ames Research Center), identical Crossref reference count (32 references each). No correction, erratum or retraction relation on either DOI; no external notice located (PubPeer returned HTTP 403 so it could not be searched). Reference counts and bibliographic fields re-verified by the lead agent.",
+      "description": "10.1063/1.457895 (JCP 92(5) 3000-3004, 1990-03-01) and 10.1063/1.458297 (JCP 92(11) 6599-6603, 1990-06-01): same title ('Theoretical study of the radiative lifetime of the A 1-Pi-u state of C2'), same four authors in the same order, same affiliations (Polyatomics Research Institute; NASA Ames Research Center), identical Crossref reference count (32), and - per Team E2 - character-identical publisher-deposited abstracts. Both items occupy pages in separate AIP issue tables of contents. No correction, erratum or retraction relation on either DOI; not in the Retraction Watch database (75,108 records); no external notice located (PubPeer not queryable). NTRS holds a record for the March paper only (citations/19900038996).",
       "source_url": "https://api.crossref.org/works/10.1063/1.457895",
       "doi_or_identifier": "10.1063/1.457895; 10.1063/1.458297; 10.1063/1.452347; 10.1063/1.457413",
       "publication_date": "1990-03-01",
@@ -595,24 +595,90 @@
     {
       "id": "NASA-PUB-011",
       "team": "A2",
-      "title": "J. Chem. Phys. 1987/1989: same title and authors as a second pair, but different reference counts (50 vs 28)",
-      "status": "UNRESOLVED",
-      "issue_class": "duplicate title, different text",
-      "confidence": "LOW",
-      "description": "10.1063/1.452347 (JCP 86(12) 6992-6999, 1987-06-15, 50 references) and 10.1063/1.457413 (JCP 91(10) 5953-5959, 1989-11-15, 28 references), both 'Theoretical study of the dipole moment function of OH(X 2-Pi)', same three authors (Langhoff, Bauschlicher, Taylor) and affiliations (ELORET; NASA Ames). The reference counts (verified in Crossref by the lead agent) show the two papers are not the same text, so a revised or extended treatment reusing the title is a plausible benign explanation; no notice of any kind was located. Flagged for a reader with the full texts, not as a duplicate-publication finding.",
+      "title": "J. Chem. Phys. 1987/1989: same title and authors, but different studies \u2014 not a duplicate publication",
+      "status": "DISPROVEN",
+      "issue_class": "duplicate title, different paper",
+      "confidence": "MEDIUM",
+      "description": "10.1063/1.452347 (JCP 86(12) 6992-6999, 1987-06-15, 50 references) and 10.1063/1.457413 (JCP 91(10) 5953-5959, 1989-11-15, 28 references), same title 'Theoretical study of the dipole moment function of OH(X 2-Pi)' and same three authors (Langhoff, Bauschlicher, Taylor; ELORET and NASA Ames). Team E2 compared the publisher-deposited abstracts: similarity ratio 0.039 \u2014 different basis sets (g vs h functions), different correlation treatment, different empirical comparisons. Two distinct studies published under one title. No notice exists, and the reuse of a title for a later extended study was evidently acceptable to the journal at the time.",
       "source_url": "https://api.crossref.org/works/10.1063/1.452347",
       "doi_or_identifier": "10.1063/1.452347; 10.1063/1.457413",
       "publication_date": "1987-06-15",
       "date_investigated": "2026-12-31",
       "reproduction": "python3 scripts/validate_dois.py --doi 10.1063/1.452347",
       "evidence_files": [
-        "team-work/team-a2/report.md",
-        "team-work/team-e/report.md"
+        "team-work/team-e2/report.md",
+        "team-work/team-a2/report.md"
       ],
       "alternative_explanations": [
-        "Revised/extended paper reusing the same title (consistent with 50 vs 28 references). Not resolvable without the full texts."
+        "Two different studies under the same title (confirmed from the deposited abstracts). The apparent duplicate arose from a title-only similarity test; the finding is retained to document the false positive."
       ],
       "official_correction": "none located"
+    },
+    {
+      "id": "NASA-PUB-012",
+      "team": "E2",
+      "title": "Retraction Watch database adds one NASA-affiliated retraction the OpenAlex union missed: 10.1021/jp0740346 (NASA Kennedy Space Center co-author), retracted 2012-08-20",
+      "status": "SUPPORTED",
+      "issue_class": "duplication of data and image (third-party classification)",
+      "confidence": "MEDIUM",
+      "description": "RWDB record: Journal of Physical Chemistry C, retraction 2012-08-20, OriginalPaperDOI 10.1021/jp0740346, reason codes 'Duplication of Data; Duplication of/in Image; Ethical Violations by Author'; Institution field includes 'NASA, Electrostatics and Surface Physics Laboratory, Kennedy Space Center' (author Steve Trigwell). The retraction notice 10.1021/jp306088h exists in Crossref (issued 2012-08-20) and its ACS page was read (title, authors, date) but the ACS page did not expose the reason text; the reason codes are the Retraction Watch editors' classification, not the publisher's words. Crossref author affiliations for the original paper list University of Arkansas Little Rock first, so the NASA affiliation comes from RWDB only. This is the only FFP-category item located in the whole set.",
+      "source_url": "https://pubs.acs.org/doi/10.1021/jp306088h",
+      "doi_or_identifier": "10.1021/jp0740346; notice 10.1021/jp306088h",
+      "publication_date": "2012-08-20",
+      "date_investigated": "2026-12-31",
+      "reproduction": "download retraction_watch.csv from gitlab.com/crossref/retraction-watch-data; filter Institution for NASA/Kennedy; see team-work/team-e2/rw_nasa_records.csv",
+      "evidence_files": [
+        "team-work/team-e2/rw_nasa_records.csv",
+        "team-work/team-e2/report.md"
+      ],
+      "alternative_explanations": [
+        "RWDB reason codes are third-party and may be inferred; the publisher's notice text was not read. NASA affiliation rests on the RWDB Institution string, not on Crossref."
+      ],
+      "official_correction": "https://doi.org/10.1021/jp306088h"
+    },
+    {
+      "id": "NASA-PUB-013",
+      "team": "E2",
+      "title": "Two independent retraction indices disagree: Retraction Watch covers 11 of the 15 OpenAlex records and misses the JFM retraction; naive NASA string matching over-counts by ~50 %",
+      "status": "CONFIRMED",
+      "issue_class": "index coverage",
+      "confidence": "HIGH",
+      "description": "RWDB (Crossref-hosted CSV, 75,108 records, downloaded 2026-12-31) strict-filtered for NASA or a named centre gives 15 records / 13 unique DOIs: 12 retraction DOIs and 3 expressions of concern (two of which precede retractions already in the list). Of the 15 records from the OpenAlex centre union, 11 are in RWDB; 4 are absent, including the JFM retraction; RWDB adds 10.1021/jp0740346 (NASA-PUB-012). A loose substring match returns 22 records / 18 DOIs, most extra hits being 'Manasagangotri', 'Nasahara', 'Nasaud'. Neither index is a superset of the other.",
+      "source_url": "https://gitlab.com/crossref/retraction-watch-data",
+      "doi_or_identifier": "retraction_watch.csv, 75,108 records",
+      "publication_date": "",
+      "date_investigated": "2026-12-31",
+      "reproduction": "see team-work/team-e2/report.md section 4 and rw_nasa_records.csv",
+      "evidence_files": [
+        "team-work/team-e2/rw_nasa_records.csv",
+        "team-work/team-e2/rw_probe_log.txt"
+      ],
+      "alternative_explanations": [
+        "RWDB's Institution field is one publisher-supplied string per record, so it is a floor as well as a filter; RWDB reason codes are editorial classification."
+      ],
+      "official_correction": "n/a"
+    },
+    {
+      "id": "NASA-PUB-014",
+      "team": "E2",
+      "title": "No adjudicated NASA research-misconduct case located; NASA's own handbook promises an annual public summary of complaint counts and outcomes that could not be found",
+      "status": "UNRESOLVED",
+      "issue_class": "transparency gap",
+      "confidence": "LOW",
+      "description": "NPD 1920.1A (effective 2023-12-06) defines research misconduct as fabrication, falsification or plagiarism, excludes honest error and differences of opinion, and delegates investigation and adjudication to Centre Research Integrity Officers; 14 CFR 1275 assigns allegation handling to the OIG and has an adjudication step with appeal rights but no publication requirement. NAII 1920.1 states intramural allegations go to the OIG and that 'the Office of the Chief Scientist will post an annual summary of the number of potential scientific integrity violations and the outcomes of their adjudication' \u2014 no such summary was located. 12 OIG investigative summaries (2010-2020) were enumerated and none is a research-misconduct adjudication; OIG describes its research-misconduct remit in SBIR/STTR terms. NPD 1920.1A section 2c states that JPL's applicability 'is being assessed by NASA'. GAO-19-265 (2019) found NASA lacked documented procedures for identifying and addressing alleged violations.",
+      "source_url": "https://nodis3.gsfc.nasa.gov/displayDir.cfm?t=NPD&c=1920&s=1",
+      "doi_or_identifier": "NPD 1920.1A; 14 CFR 1275; GAO-19-265",
+      "publication_date": "2023-12-06",
+      "date_investigated": "2026-12-31",
+      "reproduction": "open NPD 1920.1A and NAII 1920.1; enumerate oig.nasa.gov investigation reports; search oig.nasa.gov semiannual reports for research-misconduct adjudications",
+      "evidence_files": [
+        "team-work/team-e2/report.md",
+        "team-work/team-a2/report.md"
+      ],
+      "alternative_explanations": [
+        "'None located' is not 'none exists': case records are confidential by policy and OIG referral records are destroyed 7 years after disposition, so a public zero is what this design produces whether or not cases occurred. The OIG sweep was bounded (about 4 of ~24 semiannual reports consulted)."
+      ],
+      "official_correction": "n/a"
     }
   ]
 }

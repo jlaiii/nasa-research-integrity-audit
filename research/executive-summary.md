@@ -2,13 +2,16 @@
 
 **Audit date:** 2026-12-31. **Scope:** publicly available NASA research outputs — journal literature,
 technical reports, the NASA Image and Video Library, PDS-derived imagery, data.nasa.gov, and the
-GISTEMP series. **Machine-readable register:** `reports/findings.json` (28 findings).
+GISTEMP series. **Machine-readable register:** `reports/findings.json` (31 findings).
 
 ## The one-paragraph answer
 
 This audit examined ≈1,440 publication records, 826 images, 600 catalogue dataset records, 320
-resource URLs, and two GISTEMP series plus an archived copy of one of them. It found **no confirmed
-fabrication or manipulation**. What it did find is: a small number of real, documented retractions of
+resource URLs, and two GISTEMP series plus an archived copy of one of them. It found **no case in
+which this audit's own evidence establishes fabrication or intent**. One retracted paper with a NASA
+Kennedy Space Center co-author (2012) carries Retraction Watch reason codes for "duplication of data",
+"duplication of/in image" and "ethical violations by author" — the publisher's notice text itself was
+not read, and those codes are a third party's classification. What it did find is: a small number of real, documented retractions of
 NASA-affiliated papers whose stated reasons are overwhelmingly honest error, one 2026 retraction for
 non-existent references at NASA Langley, **two pairs of NASA-Ames papers with identical titles, authors
 and affiliations published twice without any correction or explanation**, a documented but
@@ -21,10 +24,12 @@ allegation tested here was **disproven by NASA's own captions**.
 
 | ID | Status | Finding | Confidence |
 |---|---|---|---|
-| NASA-PUB-001 | CONFIRMED | 15 records from the NASA-centre union, 14 with a verifiable NASA affiliation; the naive single-ROR query returns 1 | HIGH |
+| NASA-PUB-001 | CONFIRMED | 15 records from the NASA-centre union (14 with a verifiable NASA affiliation); the naive single-ROR query returns 1 | HIGH |
+| NASA-PUB-012/013 | SUPPORTED / CONFIRMED | Retraction Watch adds one NASA Kennedy retraction the OpenAlex query missed (16 total) and misses 4 of the 15 including the JFM case | MEDIUM / HIGH |
+| NASA-PUB-014 | UNRESOLVED | 0 adjudicated NASA research-misconduct cases located; the annual public summary of complaint counts NASA's handbook promises could not be found | LOW |
 | NASA-PUB-005 | CONFIRMED | J. Fluid Mech. 2026 retraction (NASA Langley authors): cited sources "do not correspond to identifiable published works" | HIGH |
 | NASA-PUB-002/3/4/6/7 | CONFIRMED | Retractions of NASA-affiliated papers for honest error / statistical error / modelling error; none alleges misconduct | HIGH |
-| NASA-PUB-008 | SUPPORTED | A 1990 J. Chem. Phys. pair (Langhoff et al., NASA Ames): identical titles, authors, affiliations and reference count, different issues, no notice | MEDIUM |
+| NASA-PUB-008 | SUPPORTED | A 1990 J. Chem. Phys. pair (Langhoff et al., NASA Ames): identical titles, authors, affiliations, abstract and reference count, two issues, no notice | MEDIUM |
 | NASA-IMG-001/008 | NO ISSUE FOUND | 826 NASA image thumbnails hashed, ~256,000 pairs compared, 52 candidate pairs → 0 unexplained | MEDIUM |
 | NASA-IMG-004/5/6 | DISPROVEN | Blue Marble "same clouds", Pluto "composites", Apollo "studio" photo — all disclosed or captioned by NASA | HIGH |
 | NASA-IMG-007 | SUPPORTED | PDS labels carry instrument, millisecond timing, exposure, checksum; images.nasa.gov metadata does not | HIGH |
@@ -35,7 +40,8 @@ allegation tested here was **disproven by NASA's own captions**.
 
 ## What this means
 
-1. **The literature is clean at the level anyone has documented.** 15 retracted items against a
+1. **The literature is clean at the level anyone has documented.** 16 retracted items (15 from the
+   OpenAlex centre union + 1 from Retraction Watch) against a
    corpus of 491,327 works summed across the 13 NASA institution records in OpenAlex (with overlap:
    HQ 35,022; GSFC 105,333; JPL 106,365; GISS 6,597; Ames 58,157; LaRC 56,033; GRC 49,450; MSFC
    31,533; JSC 29,975; KSC 6,208; AFRC 3,511; SSC 2,014; NAI 1,129). All 15 carry a Crossref
