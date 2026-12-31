@@ -1,0 +1,57 @@
+
+
+Terra satellite observations ceased on December 1, 2026 [Read the data alert](https://www.earthdata.nasa.gov/data/alerts-outages/new-terra-observations-ended-december-1-2026)
+
+# Decommissioning of ECOSTRESS Version 1 Data Products
+
+Data Retiring
+
+
+Issued
+
+Aug. 28, 2025
+
+Resolved
+
+The following ECOsystem Spaceborne Thermal Radiometer Experiment on Space Station ( [ECOSTRESS](https://www.earthdata.nasa.gov/data/instruments/ecostress)) Version 1 data products are scheduled to be decommissioned on September 30, 2025:
+
+- ECOSTRESS Evapotranspiration PT-JPL Daily L3 Global 70m Version 1 ( [ECO3ETPTJPL](https://doi.org/10.5067/ECOSTRESS/ECO3ETPTJPL.001 "(opens in a new window)"))
+- ECOSTRESS Water Use Efficiency Daily L4 Global 70m Version 1 ( [ECO4WUE](https://doi.org/10.5067/ECOSTRESS/ECO4WUE.001 "(opens in a new window)"))
+- ECOSTRESS Evaporative Stress Index PT-JPL Daily L4 Global 70m Version 1 [(ECO4ESIPTJPL](https://doi.org/10.5067/ECOSTRESS/ECO4ESIPTJPL.001 "(opens in a new window)"))
+- ECOSTRESS L3/L4 Ancillary data Quality Assurance (QA) flags L3 Global 70m Version 1 ( [ECO3ANCQA](https://doi.org/10.5067/ECOSTRESS/ECO3ANCQA.001 "(opens in a new window)"))
+
+As part of this transition, access to all ECOSTRESS Version 1 products in the Application for Extracting and Exploring Analysis Ready Samples (AppEEARS) and Open-source Project for a Network Data Access Protocol (OPeNDAP) will be disabled on September 2, 2025. Users are encouraged to transition to the ECOSTRESS Version 2 data products.
+
+ECOSTRESS Level 3 and 4 dis-ALEXI Version 1 data products ( [ECO3ETALEXI](https://doi.org/10.5067/ECOSTRESS/ECO3ETALEXI.001 "(opens in a new window)") and [ECO4ESIALEXI](https://doi.org/10.5067/ECOSTRESS/ECO4ESIALEXI.001 "(opens in a new window)")), along with the associated geolocation data ( [ECO1BGEO](https://doi.org/10.5067/ECOSTRESS/ECO1BGEO.001 "(opens in a new window)")), will remain available from the Earthdata Cloud until December 1, 2025, as processing of dis-ALEXI Version 2 data is being completed.
+
+Explore and access ECOSTRESS version 2 data products using [NASA’s Earthdata Search](https://search.earthdata.nasa.gov/search?q=ECOSTRESS%20V002) and [AppEEARS](https://appeears.earthdatacloud.nasa.gov/). A complete listing of ECOSTRESS version 2 data products available in AppEEARS can be found on the [Available Products list](https://appeears.earthdatacloud.nasa.gov/products?_ga=2.31537342.1877053964.1661805387-1571078815.1649185081).
+
+Visit the [ECOSTRESS Data Resources GitHub Repository](https://github.com/nasa/ECOSTRESS-Data-Resources "(opens in a new window)") for guides and tutorials showing how to find and access the latest version of ECOSTRESS data.
+
+Please contact the [Land Processes Distributed Active Archive Center (LP DAAC) User Services](https://www.earthdata.nasa.gov/centers/lp-daac/contact) with any questions.
+
+[View All Data Alerts and Outages](https://www.earthdata.nasa.gov/data/alerts-outages)
+
+[Subscribe to Data Alerts](https://www.earthdata.nasa.gov/data/alerts-outages/subscription)
+
+## Details
+
+## Last Updated
+
+Aug. 29, 2025
+
+## Published
+
+Aug. 29, 2025
+
+## Data Center/Project
+
+Land Processes DAAC (LP DAAC)
+
+✓
+
+Thanks for sharing!
+
+[AddToAny](https://www.addtoany.com/ "Share Buttons")
+
+[More…](https://www.earthdata.nasa.gov/data/alerts-outages/decommissioning-ecostress-version-1-data-products#addtoany "Show all")

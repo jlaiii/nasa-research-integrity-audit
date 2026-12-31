@@ -1,0 +1,125 @@
+# NIST Guide to the SI, Chapter 7: Rules and Style Conventions for Expressing Values of Quantities
+
+**7.1 Value and numerical value of a quantity**
+
+The *value* of a quantity is its magnitude expressed as the product of a number and a unit, and the number multiplying the unit is the *numerical value* of the quantity expressed in that unit.
+
+More formally, the value of quantity *A* can be written as *A* = {*A*}[*A*], where {*A*} is the numerical value of *A* when the value of *A* is expressed in the unit [*A*]. The numerical value can therefore be written as {*A*} = *A* / [*A*], which is a convenient form for use in figures and tables. Thus, to eliminate the possibility of misunderstanding, an axis of a graph or the heading of a column of a table can be labeled "*t*/°C" instead of "*t* (°C)" or "Temperature (°C)." Similarly, an axis or column heading can be labeled "*E*/(V/m)" instead of "*E* (V/m)" or "Electric field strength (V/m)."
+
+*Examples:*
+
+1. In the SI, the value of the velocity of light in vacuum is c = 299 792 458 m/s exactly. The number 299 792 458 is the numerical value of c when c is expressed in the unit m/s, and equals c/(m/s).
+2. The ordinate of a graph is labeled *T*/(103 K), where *T* is thermodynamic temperature and K is the unit symbol for kelvin, and has scale marks at 0, 1, 2, 3, 4, and 5. If the ordinate value of a point on a curve in the graph is estimated to be 3.2, the corresponding temperature is *T* / (103 K) = 3.2 or *T* = 3200 K. Notice the lack of ambiguity in this form of labeling compared with "Temperature (103 K)."
+3. An expression such as ln(p/MPa), where p is the quantity symbol for pressure and MPa is the unit symbol for megapascal, is perfectly acceptable, because p/MPa is the numerical value of p when p is expressed in the unit MPa and is simply a number.
+
+*Notes:*
+
+1. For the conventions concerning the grouping of digits, see [Sec. 10.5.3](https://www.nist.gov/physical-measurement-laboratory/nist-guide-si-chapter-10#1053).
+2. An alternative way of writing *c*/(m/s) is {*c*}m/s, meaning the numerical value of *c* when *c* is expressed in the unit m/s.
+
+**7.2 Space between numerical value and unit symbol**
+
+In the expression for the value of a quantity, the unit symbol is placed after the numerical value and a space is left between the numerical value and the unit symbol.
+
+ The only exceptions to this rule are for the unit symbols for degree, minute, and second for plane angle: °, ′, and ″, respectively (see [Table 6](https://www.nist.gov/physical-measurement-laboratory/nist-guide-si-chapter-5#table6)), in which case no space is left between the numerical value and the unit symbol.
+
+*Example:* α = 30°22′8″
+
+*Note:* α is a quantity symbol for plane angle.
+
+This rule means that:
+
+(a) The symbol °C for the degree Celsius is preceded by a space when one expresses the values of Celsius temperatures.
+
+*Example:* *t* = 30.2 °C *but not:* * t* = 30.2°C *or* * t* = 30.2° C
+
+ (b) Even when the value of a quantity is used as an adjective, a space is left between the numerical value and the unit symbol. (This rule recognizes that unit symbols are not like ordinary words or abbreviations but are mathematical entities, and that the value of a quantity should be expressed in a way that is as independent of language as possible—sees Secs. [7.6](https://www.nist.gov/physical-measurement-laboratory/nist-guide-si-chapter-7#76) and [7.10.3](https://www.nist.gov/physical-measurement-laboratory/nist-guide-si-chapter-7#7103).)
+
+*Examples:*
+ a 1 m end gauge *but not:* a 1-m end gauge
+ a 10 kΩ resistor *but not:* a 10-kΩ resistor
+
+ However, if there is any ambiguity, the words should be rearranged accordingly. For example, the statement "the samples were placed in 22 mL vials" should be replaced with the statement "the samples were placed in vials of volume 22 mL."
+
+*Note:* When unit names are spelled out, the normal rules of English apply. Thus, for example, "a roll of 35-millimeter film" is acceptable (see [Sec. 7.6, note 3](https://www.nist.gov/physical-measurement-laboratory/nist-guide-si-chapter-7#76note3)).
+
+**7.3 Number of units per value of a quantity**
+
+The value of a quantity is expressed using no more than one unit.
+
+*Example:*: *l* = 10.234 m *but not*: *l* = 10 m 23 cm 4 mm
+
+*Notes:* Expressing the values of time intervals and of plane angles are exceptions to this rule. However, it is preferable to divide the degree decimally. Thus one should write 22.20° rather than 22°12′, except in fields such as cartography and astronomy.
+
+**7.4 Unacceptability of attaching information to units**
+
+When one gives the value of a quantity, it is incorrect to attach letters or other symbols to the unit in order to provide information about the quantity or its conditions of measurement. Instead, the letters or other symbols should be attached to the quantity.
+
+*Example:* *V*max = 1000 V *but not:* *V* = 1000 Vmax
+
+*Note: V* is a quantity symbol for potential difference.
+
+**7.5 Unacceptability of mixing information with units**
+
+When one gives the value of a quantity, any information concerning the quantity or its conditions of measurement must be presented in such a way as not to be associated with the unit. This means that quantities must be defined so that they can be expressed solely in acceptable units (including the unit one — see [Sec. 7.10](https://www.nist.gov/physical-measurement-laboratory/nist-guide-si-chapter-7#710)).
+
+*Examples:*
+
+the Pb content is 5 ng/L* but not:* 5 ng Pb/L or 5 ng of lead/L
+
+the sensitivity for NO3 molecules is 5 × 1010/cm3* but not:* the sensitivity is 5 × 1010 NO3 molecules/cm3
+
+the neutron emission rate is 5 × 1010/s* but not:* the emission rate is 5 × 1010 n/s
+
+the number density of O2 atoms is 3 × 1018/cm3* but not:* the density is 3 × 1018 O2 atoms/cm3
+
+the resistance per square is 100 Ω* but not:* the resistance is 100 Ω/square
+
+**7.6 Symbols for numbers and units versus spelled-out names of numbers and units**
+
+This *Guide* takes the position that the key elements of a scientific or technical paper, particularly the results of measurements and the values of quantities that influence the measurements, should be presented in a way that is as independent of language as possible. This will allow the paper to be understood by as broad an audience as possible, including readers with limited knowledge of English. Thus, to promote the comprehension of quantitative information in general and its broad understandability in particular, values of quantities should be expressed in acceptable units using
+
+— the Arabic symbols for numbers, that is, the Arabic numerals, not the spelled-out names of the Arabic numerals; and
+
+ — the symbols for the units, *not* the spelled-out names of the units.
+
+*Examples:*
+
+the length of the laser is 5 m* but not:* the length of the laser is five meters
+
+the sample was annealed at a temperature of 955 K for 12 h* but not:* the sample was annealed at a temperature of 955 kelvins for 12 hours
+
+*Notes:*
+
+1. If the intended audience for a publication is unlikely to be familiar with a particular unit symbol, it should be defined when first used.
+2. Because the use of the spelled-out name of an Arabic numeral with a unit symbol can cause confusion, such combinations must strictly be avoided. For example, one should never write "the length of the laser is five m."
+
+[... middle omitted — see footer ...]
+
+
+**7.14 Dimension of a quantity**
+
+Any SI derived quantity *Q* can be expressed in terms of the SI base quantities length (*l*), mass (*m*), time (*t*), electric current (*I*), thermodynamic temperature (*T*), amount of substance (*n*), and luminous intensity (*I*v) by an equation of the form
+
+$$Q=l^α m^β t^γ I^δ T^ε n^ζ I_V^η \sum_{k=1}^{k}a_k ,$$
+
+where the exponents a, *b*, g, . . . are numbers and the factors *ak* are also numbers. The dimension of *Q* is defined to be
+
+dim *Q* = L*α*M*β*T*γ*I*δ*θ*ε*N*ζ*J*η* ,
+
+where L, M, T, I, θ, N, and J are the *dimensions* of the SI base quantities length, mass, time, electric current, thermodynamic temperature, amount of substance, and luminous intensity, respectively. The exponents α, β, γ, . . . are called “dimensional exponents.” The SI derived unit of *Q* is m*α*·kg*β*∙s*γ* ·A*δ*·K*ε* ∙molζ∙cdη, which is obtained by replacing the dimensions of the SI base quantities in the dimension of *Q* with the symbols for the corresponding traditional base units.
+
+*Example*: Consider a nonrelativistic particle of mass *m* in uniform motion which travels a distance *l* in a time *t* .
+ Its velocity is *υ* = *l* / *t* and its kinetic energy is *E*k = *m**υ*2 / 2 = *l*.2 *mt.−*2 / 2. The dimension of *E*k is dim *E*k = L2MT−2 and the dimensional exponents are 2, 1, and −2. The SI derived unit of *E*k is then m2·kg·s−2, which is given the special name “joule” and special symbol J.
+
+A derived quantity of dimension one, which is sometimes called a “dimensionless quantity,” is one for which all of the dimensional exponents are zero: dim *Q* = 1. It therefore follows that the associated unit for such a quantity is unit one, symbol 1 (see Sec. 7.10).
+
+*Example*: The mass fraction *w*B of a substance B in a mixture is given by *w*B = *m*B / *m*, where *m*B is the mass of B and *m* is the mass of the mixture ([see Sec. 8.6.10](https://www.nist.gov/physical-measurement-laboratory/nist-guide-si-chapter-8#8610)). The dimension of *w*B is dim *w*B = M1M−1 = 1; all of the dimensional exponents of *w*B are zero, and its associated unit is kg1·kg−1 = 1.
+
+ Created January 28, 2016, Updated August 18, 2025
+
+──────── [TRUNCATED] ────────
+Showing 7,364 chars (head) + 2,159 chars (tail) of 26,289 total clean characters.
+Full text saved to: /root/.hermes/profiles/dossier/cache/web/www.nist.gov-ff19088d33.md
+To read the omitted middle: read_file path="/root/.hermes/profiles/dossier/cache/web/www.nist.gov-ff19088d33.md" offset=96 limit=200  (the file is the complete page; raise/lower offset to page through it).
+─────────────────────────────

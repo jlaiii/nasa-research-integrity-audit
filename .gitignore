@@ -1,0 +1,12 @@
+# downloaded NASA image thumbnails (re-fetchable: scripts/download_sources.py + detect_duplicate_images.py)
+data/nasa_raw/thumbs/
+data/nasa_raw/*.jpg
+# run logs
+logs/*.log
+logs/dup_run.txt
+logs/num_run.txt
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+tests/_tmp/

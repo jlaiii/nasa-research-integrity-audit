@@ -1,0 +1,10 @@
+{
+ "file": "openalex_sample.jsonl",
+ "n_records": 200,
+ "n_with_doi": 198,
+ "pairs_tested": 19900,
+ "threshold": 0.85,
+ "n_hits": 0,
+ "n_first_author_match": 0,
+ "hits": []
+}

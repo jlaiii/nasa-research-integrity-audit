@@ -1,0 +1,148 @@
+6 min read
+
+# Seasonal Amazon Greening May Be a Satellite Effect
+
+Image of the Day for February 7, 2014
+
+A new analysis shows how changes in the angle between the Sun and a satellite sensor interact to create the illusion of Amazon forest greening during the dry season.
+
+![Default profile image for NASA Earth Observatory](https://www.nasa.gov/wp-content/uploads/2023/12/nasainsigniargb150px.png)
+
+NASA Earth Observatory
+
+Feb 07, 2014
+
+Article
+
+- [Share on X.](https://x.com/intent/tweet?via=NASA&text=Seasonal%20Amazon%20Greening%20May%20Be%20a%20Satellite%20Effect&url=https%3A%2F%2Fscience.nasa.gov%2Fearth%2Fearth-observatory%2Fseasonal-amazon-greening-may-be-a-satellite-effect-83048%2F)
+- [Share on Facebook.](https://www.facebook.com/sharer.php?u=https%3A%2F%2Fscience.nasa.gov%2Fearth%2Fearth-observatory%2Fseasonal-amazon-greening-may-be-a-satellite-effect-83048%2F)
+- [Share on LinkedIn.](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fscience.nasa.gov%2Fearth%2Fearth-observatory%2Fseasonal-amazon-greening-may-be-a-satellite-effect-83048%2F)
+- [Link to RSS Feed.](https://science.nasa.gov/feed/)
+
+View more Images of the Day:
+
+[![2014-02-01 00:00:00](https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/83000/83073/Taklimakan_amo_2014032.jpg?w=150&h=150&fit=clip)Feb 6, 2014](https://science.nasa.gov/earth/earth-observatory/a-taklimakan-dust-storm-83073/)
+
+[![Olympic Snow](https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/83000/83086/caucasus_amo_2014034.jpg?w=150&h=150&fit=clip)Feb 8, 2014](https://science.nasa.gov/earth/earth-observatory/olympic-snow-83086/)
+
+[![Seasonal Amazon Greening May Be a Satellite Effect](https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/83000/83048/nbrazil_tmo_2002276.jpg?w=720&h=480&fit=clip)](https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/83000/83048/nbrazil_tmo_2002276.jpg)
+
+October 3, 2002
+
+Over the past decade, remote sensing scientists and ecologists have debated an unusual, counter-intuitive satellite observation: At times, the [Amazon rainforest has appeared to grow greener](http://earthobservatory.nasa.gov/Features/AmazonEVI/amazon_evi.php) in dry seasons and droughts when one would expect trees to show signs of stress. Researchers have built computer models, analyzed and processed satellite images, and conducted field studies in those forests. They have postulated and speculated, trying to understand why a system so dependent on rainfall would appear healthier when water is scarcer.
+
+A new analysis by Doug Morton and colleagues at NASA’s Goddard Space Flight Center has added a new twist to the Amazon greening debate. Much of the greening, Morton suggests, may be an artifact of how satellite instruments image the Amazon region. As a result, researchers may have been overestimating how much the forest changes in the dry season.
+
+“Scientists who use satellite observations to study changes in Earth’s vegetation need to account for seasonal differences in the angles of solar illumination and satellite observation,” Morton asserts. “During the dry season, the Sun slowly moves into position behind the satellite, allowing the sensor to take ‘perfect’ pictures of the forests. The seasonal change in greenness has nothing to do with how forests are changing.”
+
+The findings could be important for understanding how Amazonia and other vegetated landscapes change from season to season and across years. Changes in forest cover influence how the planet recycles and stores carbon and water. Scientists also would like to model how global climate change can affect and be affected by forests. The new [analysis was published](http://www.nature.com/nature/journal/vaop/ncurrent/full/nature13006.html) in the journal Nature on February 6, 2014.
+
+Morton and colleagues found that the timing and the amount of sunlight falling on the forest, combined with the angles of the satellite view, can create false “hot spots” in images. Essentially, the forest looks greener because the angles between the Sun, the satellite, and the forest can focus light more in certain parts of an image. This becomes a systematic problem when multiple days of observations are combined and averaged because the satellite acquires more usable images of the forest in the dry season—when there is less cloud cover—than in the rainy season, when clouds often block the view.
+
+The natural-color satellite image at the top of this page shows one aspect of the problem. Acquired by the [Moderate Resolution Imaging Spectroradiometer](http://modis.gsfc.nasa.gov/) (MODIS) on NASA’s [Terra](http://terra.nasa.gov/) satellite on October 3, 2002, the image shows a portion of the Amazon rainforest during the dry season and near the time of the solar equinox. Hotspots appear in the image from the alignment of solar illumination and sensor observation angles. On the left side, sunlight is scattered back toward MODIS by the leaf canopy of the forest, creating the appearance of brighter green in some areas. On the right side, the reflection of sunlight off the Amazon River and surrounding flooded wetlands makes the water appear silver to white next to darker forest.
+
+As the MODIS sensor scans east and west to image the Earth, the Sun is directly behind the sensor (backscatter) or the sensor is facing the Sun (forward scattering). The difference in these halves of the image will be familiar to a photographer; to minimize the effect of shadows, we tend to take photos with the Sun at our backs instead of facing it. Such angular effects in a satellite image can distort measurements of forest “ [greenness](http://earthobservatory.nasa.gov/GlobalMaps/view.php?d1=MOD_NDVI_M)” (what scientists call the [enhanced vegetation index,](http://earthobservatory.nasa.gov/IOTD/view.php?id=51121) or EVI) when those measurements are compiled over days and seasons.
+
+Another problem is the shadows cast by the very trees that scientists are trying to measure. Around the time of the solstice (June), the Sun is as low on the horizon to the north as it will get and shadows are abundant. By late September, around the time of the equinox, Amazon forests are illuminated from directly overhead; the satellite is looking down along the same plane. This makes a difference in the light reflected and scattered back to MODIS from the forest. With long shadows in June, the forest may not appear as bright, even though it is the end of the wet season. Meanwhile, in September and the dry season, the reflection of light—particularly infrared, which is important for vegetation indices—is more intense.
+
+[![](https://science.nasa.gov/wp-content/uploads/2025/10/amazon_mod_2003-08.jpg?w=720)](https://science.nasa.gov/wp-content/uploads/2025/10/amazon_mod_2003-08.jpg)
+
+There are already some scientific techniques to correct for reflectance by the atmosphere and land, as well as for the angles of the satellite view, but none that accounts for the changing angles of sunlight on short to medium time scales. Morton and colleagues have developed algorithms and tools to compensate for the lighting hot spots and shadowing effects in satellite pixels. The map above is based on that model and depicts the difference in the amplitude of seasonal greening between the uncorrected and corrected vegetation cover (EVI) data from 2003 to 2008. Blue areas show where MODIS sensors and the vegetation models can overestimate changes in Amazon forest structure and reflectance properties during the dry seasons. White areas do not have forest cover.
+
+“While previous work has considered the influence of directional reflectance with time, this paper demonstrates that correction to a constant Sun angle removes much of the variability that has been interpreted as changes in productivity,” said Scott Goetz, a forest ecologist at the Woods Hole Research Center who was not involved with the new study. “Additional work is needed to verify these results with field measurements, and to explore the influence of drought on corrected vegetation indices, but past interpretations of productivity changes need to be reconsidered in light of these new results.”
+
+- Morton, Douglas C., _et al_ (2014) [Amazon forests maintain consistent canopy structure and greenness during the dry season.](http://dx.doi.org/10.1038/nature13006%20) Nature, 506 (6).
+- Nature editorial (2014, February 5) [Trick of the Light.](http://www.nature.com/news/trick-of-the-light-1.14662) Accessed February 6, 2014.
+- Soudani,K. and Francois, C (2014) [Remote sensing: A green illusion.](http://dx.doi.org/10.1038/nature13052) Nature, 506 (6).
+- NASA (2014, February 6) [NASA Study Points to Infrared-Herring in Apparent Amazon Green-Up.](http://www.nasa.gov/content/goddard/nasa-study-points-to-infrared-herring-in-apparent-amazon-green-up/#.UvPa3ih8t8N) Accessed February 6, 2014.
+- NASA Earth Observatory (2006, June 30) [Defying Dry: Amazon Greener in Dry Season than Wet.](http://earthobservatory.nasa.gov/Features/AmazonEVI/amazon_evi.php)
+
+_NASA images by Robert Simmon, using data from MODIS and from Doug Morton, NASA Goddard Space Flight Center. Caption by Mike Carlowicz, in collaboration with Kathryn Hansen._
+
+## Downloads
+
+![Seasonal Amazon Greening May Be a Satellite Effect](https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/83000/83048/nbrazil_tmo_2002276_lrg.jpg?w=150&h=150&fit=clip)
+
+## October 3, 2002
+
+JPEG (2.89 MB)
+
+[Download October 3, 2002](https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/83000/83048/nbrazil_tmo_2002276_lrg.jpg)
+
+![](https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/83000/83048/nbrazil_tmo_2002276_geo.tif?w=150&h=150&fit=clip)
+
+## October 3, 2002
+
+TIFF (15.10 MB)
+
+[Download October 3, 2002](https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/83000/83048/nbrazil_tmo_2002276_geo.tif)
+
+![](https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/83000/83048/amazon_mod_2003-08_lrg.jpg?w=150&h=150&fit=clip)
+
+## January 1, 2003-December 31, 2008
+
+JPEG (2.80 MB)
+
+[Download January 1, 2003-December 31, 2008](https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/83000/83048/amazon_mod_2003-08_lrg.jpg)
+
+![](https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/83000/83048/amazon_mod_2003-08_geo.tif?w=150&h=150&fit=clip)
+
+## January 1, 2003-December 31, 2008
+
+TIFF (5.23 MB)
+
+[Download January 1, 2003-December 31, 2008](https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/83000/83048/amazon_mod_2003-08_geo.tif)
+
+## You may also be interested in:
+
+Stay up-to-date with the latest content from NASA as we explore the universe and discover more about our home planet.
+
+[![](https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/fires-arrive-in-the-amazon-rainforest/amazofires_amo_20261012_th.jpg?fit=clip&w=300&h=200)](https://science.nasa.gov/earth/earth-observatory/fires-arrive-in-the-amazon-rainforest/)
+
+[Fires Arrive in the Amazon Rainforest](https://science.nasa.gov/earth/earth-observatory/fires-arrive-in-the-amazon-rainforest/)
+
+6 min read
+
+During El Niño, a cascade of fires across the tropics begins in equatorial Asia and continues in the central and…
+
+Article
+
+[![](https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/red-leaf-hunting-/vermontfallcolor_oli2_20261003_th.jpg?fit=clip&w=300&h=200)](https://science.nasa.gov/earth/earth-observatory/hunting-red-leaves-with-satellites/)
+
+[Hunting Red Leaves With Satellites](https://science.nasa.gov/earth/earth-observatory/hunting-red-leaves-with-satellites/)
+
+6 min read
+
+A modern satellite makes it possible to pursue the ancient tradition of leaf-peeping in a whole new way.
+
+Article
+
+[![](https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/an-early-look-at-fall-color-in-canada/northerncanada_oli2_20260906_th.jpg?fit=clip&w=300&h=200)](https://science.nasa.gov/earth/earth-observatory/an-early-look-at-fall-color-in-canada/)
+
+[An Early Look at Fall Color in Canada](https://science.nasa.gov/earth/earth-observatory/an-early-look-at-fall-color-in-canada/)
+
+3 min read
+
+Reds, yellows, and oranges are already sweeping across tundra landscapes in Nunavut.
+
+Article
+
+Keep Exploring
+
+## Discover More from NASA Earth Science
+
+[**Subscribe to Earth Observatory Newsletters** \
+\
+Subscribe to the Earth Observatory and get the Earth in your inbox.\
+\
+![](https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/about/NASA-EO-Logo-mediumBlue2016-stacked-mark.png?w=585&h=329&fit=clip)](https://science.nasa.gov/earth/earth-observatory/subscribe/) [**Earth Observatory Image of the Day** \
+\
+NASA's Earth Observatory brings you the Earth, every day, with in-depth stories and stunning imagery.\
+\
+![](https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=1536&h=1406&fit=clip)](https://science.nasa.gov/earth/earth-observatory/image-of-the-day/) [Explore Earth Science\
+\
+![](https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=1920&h=1920&fit=clip&crop=faces%2Cfocalpoint)](https://science.nasa.gov/earth/explore/) [**Earth Science Data** \
+\
+Open access to NASA’s archive of Earth science data\
+\
+![](https://science.nasa.gov/wp-content/uploads/2023/10/biosphere-sea-2008-lrg.png?w=1536)](https://science.nasa.gov/earth/data/)

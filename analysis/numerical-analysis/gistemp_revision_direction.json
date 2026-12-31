@@ -1,0 +1,209 @@
+{
+  "source": "analysis/numerical-analysis/gistemp_revision_diff.csv",
+  "note": "change = current value minus archived value; positive = current is warmer than the archived copy",
+  "overall": {
+    "cells": 1685,
+    "changed": 876,
+    "mean_signed_change": -0.0034,
+    "mean_signed_change_changed_cells": -0.00654,
+    "median_signed_change_changed_cells": -0.01,
+    "changed_up": 239,
+    "changed_down": 637,
+    "max_abs": 0.05
+  },
+  "by_era": {
+    "1880-1949": {
+      "cells": 840,
+      "changed": 490,
+      "mean_signed_change": -0.00489,
+      "mean_signed_change_changed_cells": -0.00839,
+      "median_signed_change_changed_cells": -0.01,
+      "changed_up": 98,
+      "changed_down": 392,
+      "max_abs": 0.03
+    },
+    "1950-1999": {
+      "cells": 600,
+      "changed": 227,
+      "mean_signed_change": -0.0009,
+      "mean_signed_change_changed_cells": -0.00238,
+      "median_signed_change_changed_cells": -0.01,
+      "changed_up": 92,
+      "changed_down": 135,
+      "max_abs": 0.02
+    },
+    "2000-2019": {
+      "cells": 245,
+      "changed": 159,
+      "mean_signed_change": -0.00441,
+      "mean_signed_change_changed_cells": -0.00679,
+      "median_signed_change_changed_cells": -0.01,
+      "changed_up": 49,
+      "changed_down": 110,
+      "max_abs": 0.05
+    }
+  },
+  "by_decade": {
+    "1880s": {
+      "cells": 120,
+      "changed": 116,
+      "mean_signed_change": -0.01475,
+      "mean_signed_change_changed_cells": -0.01526,
+      "median_signed_change_changed_cells": -0.02,
+      "changed_up": 0,
+      "changed_down": 116,
+      "max_abs": 0.03
+    },
+    "1890s": {
+      "cells": 120,
+      "changed": 105,
+      "mean_signed_change": -0.01158,
+      "mean_signed_change_changed_cells": -0.01324,
+      "median_signed_change_changed_cells": -0.01,
+      "changed_up": 0,
+      "changed_down": 105,
+      "max_abs": 0.03
+    },
+    "1900s": {
+      "cells": 120,
+      "changed": 76,
+      "mean_signed_change": -0.004,
+      "mean_signed_change_changed_cells": -0.00632,
+      "median_signed_change_changed_cells": -0.01,
+      "changed_up": 21,
+      "changed_down": 55,
+      "max_abs": 0.03
+    },
+    "1910s": {
+      "cells": 120,
+      "changed": 58,
+      "mean_signed_change": -0.00408,
+      "mean_signed_change_changed_cells": -0.00845,
+      "median_signed_change_changed_cells": -0.01,
+      "changed_up": 9,
+      "changed_down": 49,
+      "max_abs": 0.02
+    },
+    "1920s": {
+      "cells": 120,
+      "changed": 52,
+      "mean_signed_change": -0.00117,
+      "mean_signed_change_changed_cells": -0.00269,
+      "median_signed_change_changed_cells": -0.01,
+      "changed_up": 19,
+      "changed_down": 33,
+      "max_abs": 0.02
+    },
+    "1930s": {
+      "cells": 120,
+      "changed": 49,
+      "mean_signed_change": 0.00258,
+      "mean_signed_change_changed_cells": 0.00633,
+      "median_signed_change_changed_cells": 0.01,
+      "changed_up": 39,
+      "changed_down": 10,
+      "max_abs": 0.02
+    },
+    "1940s": {
+      "cells": 120,
+      "changed": 34,
+      "mean_signed_change": -0.00125,
+      "mean_signed_change_changed_cells": -0.00441,
+      "median_signed_change_changed_cells": -0.01,
+      "changed_up": 10,
+      "changed_down": 24,
+      "max_abs": 0.02
+    },
+    "1950s": {
+      "cells": 120,
+      "changed": 31,
+      "mean_signed_change": -0.0005,
+      "mean_signed_change_changed_cells": -0.00194,
+      "median_signed_change_changed_cells": -0.01,
+      "changed_up": 13,
+      "changed_down": 18,
+      "max_abs": 0.02
+    },
+    "1960s": {
+      "cells": 120,
+      "changed": 57,
+      "mean_signed_change": -0.00108,
+      "mean_signed_change_changed_cells": -0.00228,
+      "median_signed_change_changed_cells": -0.01,
+      "changed_up": 24,
+      "changed_down": 33,
+      "max_abs": 0.02
+    },
+    "1970s": {
+      "cells": 120,
+      "changed": 31,
+      "mean_signed_change": 0.00117,
+      "mean_signed_change_changed_cells": 0.00452,
+      "median_signed_change_changed_cells": 0.01,
+      "changed_up": 22,
+      "changed_down": 9,
+      "max_abs": 0.02
+    },
+    "1980s": {
+      "cells": 120,
+      "changed": 40,
+      "mean_signed_change": -0.00117,
+      "mean_signed_change_changed_cells": -0.0035,
+      "median_signed_change_changed_cells": -0.01,
+      "changed_up": 14,
+      "changed_down": 26,
+      "max_abs": 0.02
+    },
+    "1990s": {
+      "cells": 120,
+      "changed": 68,
+      "mean_signed_change": -0.00292,
+      "mean_signed_change_changed_cells": -0.00515,
+      "median_signed_change_changed_cells": -0.01,
+      "changed_up": 19,
+      "changed_down": 49,
+      "max_abs": 0.02
+    },
+    "2000s": {
+      "cells": 120,
+      "changed": 68,
+      "mean_signed_change": -0.00283,
+      "mean_signed_change_changed_cells": -0.005,
+      "median_signed_change_changed_cells": -0.01,
+      "changed_up": 22,
+      "changed_down": 46,
+      "max_abs": 0.04
+    },
+    "2010s": {
+      "cells": 120,
+      "changed": 87,
+      "mean_signed_change": -0.0055,
+      "mean_signed_change_changed_cells": -0.00759,
+      "median_signed_change_changed_cells": -0.01,
+      "changed_up": 27,
+      "changed_down": 60,
+      "max_abs": 0.05
+    },
+    "2020s": {
+      "cells": 5,
+      "changed": 4,
+      "mean_signed_change": -0.016,
+      "mean_signed_change_changed_cells": -0.02,
+      "median_signed_change_changed_cells": -0.02,
+      "changed_up": 0,
+      "changed_down": 4,
+      "max_abs": 0.03
+    }
+  },
+  "trend_degC_per_decade": {
+    "years": [
+      1880,
+      2019
+    ],
+    "years_used": 140,
+    "archived_2020_copy": 0.07453,
+    "current_file": 0.07507,
+    "difference_current_minus_archived": 0.00054,
+    "note": "annual mean of the 12 monthly cells, ordinary least squares"
+  }
+}

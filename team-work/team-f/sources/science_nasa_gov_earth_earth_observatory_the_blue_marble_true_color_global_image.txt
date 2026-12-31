@@ -1,0 +1,18 @@
+# The Blue Marble (2002): True-color global imagery at 1km resolution
+These images are freely available to educators, scientists, museums, and the public. Preview images and links to full resolution versions—up to 21,600 pixels across—are located below.
+[](https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/bluemarble/images/globe_west_2048.jpg) [Western Hemisphere 2048 by 2048 pixels](https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/bluemarble/images/globe_west_2048.tif) (9.9 MB TIFF)
+[](https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/bluemarble/images/globe_east_2048.jpg) [Eastern Hemisphere 2048 by 2048 pixels](https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/bluemarble/images/globe_east_2048.tif) (7.1 MB TIFF)
+
+...
+
+Much of the information contained in this image came from a single remote-sensing device-NASA’s [Moderate Resolution Imaging Spectroradiometer,](http://modarch.gsfc.nasa.gov/) or MODIS. Flying over 700 km above the Earth onboard the [Terra](http://terra.nasa.gov/) satellite, MODIS provides an integrated tool for observing a variety of terrestrial, oceanic, and atmospheric features of the Earth.
+The land and coastal ocean portions of these images are based on surface observations collected from June through September 2001 and combined, or composited, every eight days to compensate for clouds that might block the sensor’s view of the surface on any single day. Two different types of ocean data were used in these images: shallow water true color data, and global ocean color (or chlorophyll) data.
+Topographic shading is based on the GTOPO 30 elevation dataset compiled by the U.S. Geological Survey’s EROS Data Center. MODIS observations of polar sea ice were combined with observations of Antarctica made by the National Oceanic and Atmospheric Administration’s AVHRR sensor—the Advanced Very High Resolution Radiometer.
+
+...
+
+[](https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/bluemarble/images/land_shallow_topo_2048.jpg) **Land Surface, Shallow Water, and Shaded Topography** - Multiple resolutions available on [Visible Earth](http://visibleearth.nasa.gov/view.php?id=57752)
+[](https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/bluemarble/images/land_ocean_ice_2048.jpg) **Land Surface, Ocean Color, and Sea Ice** - Multiple resolutions available on [Visible Earth](http://visibleearth.nasa.gov/view.php?id=57730)
+[](https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/bluemarble/images/land_ocean_ice_cloud_2048.jpg) **Land Surface, Ocean Color, Sea Ice, and Clouds** - Multiple resolutions available on [Visible Earth](http://visibleearth.nasa.gov/view.php?id=57735)
+[](https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/bluemarble/images/cloud_combined_2048.jpg) **Clouds** - Multiple resolutions available on [Visible Earth](http://visibleearth.nasa.gov/view.php?id=57747)
+[](https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/bluemarble/images/land_ocean_ice_lights_2048.jpg) **Land, Ocean Color, Sea Ice, City Lights** - Multiple resolutions available on [Visible Earth](https://visibleearth.nasa.gov/images/55167/earths-city-lights)

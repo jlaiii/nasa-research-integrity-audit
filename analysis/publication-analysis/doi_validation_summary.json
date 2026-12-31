@@ -1,0 +1,10 @@
+{
+  "generated_utc": "2026-12-31T16:07:49+00:00",
+  "dois_checked": 10,
+  "resolved_200": 10,
+  "not_found_404": 0,
+  "errors": 0,
+  "retraction_records": 0,
+  "with_update_to_relation": 0,
+  "file": "analysis/publication-analysis/doi_validation.csv"
+}

@@ -1,0 +1,74 @@
+{
+ "data_srtm": {
+  "url": "https://data.nasa.gov/dataset/nasa-shuttle-radar-topography-mission-united-states-1-arc-second",
+  "archive_ts": "20260608055220",
+  "arch_len": 5084,
+  "live_len": 5081,
+  "ratio": 0.995,
+  "arch_status": 200,
+  "head": "NASA Shuttle Radar Topography Mission United States 1 arc second - Dataset - NASA Open Data Portal Skip to main content NASA Open Data Portal Datasets About Search Home Organizations NASA NASA Shuttle Radar... NASA Shuttle Radar Topography Mission United States 1 arc second Followers 0 --> Total Vie"
+ },
+ "pds_home": {
+  "url": "https://pds.nasa.gov/",
+  "archive_ts": "20231123084707",
+  "arch_len": 13596,
+  "live_len": 21330,
+  "ratio": 0.779,
+  "arch_status": 200,
+  "head": "Welcome to the Planetary Data System Main menu Home Data Search Tools Data Standards Menu: Home Home About PDS Data Users Data Proposers Data Providers NASA Portal Site Help Contact Us Feedback Announcements Community Announcement New Releases November 15, 2023 Mars Atmosphere and Volatile Evolution"
+ },
+ "pds_geo": {
+  "url": "https://pds-geosciences.wustl.edu/",
+  "archive_ts": "20261208153907",
+  "arch_len": 2794,
+  "live_len": 2861,
+  "ratio": 0.973,
+  "arch_status": 200,
+  "head": "PDS Geosciences Node, Washington University, St. Louis, Missouri + NASA Homepage + NASA en Espa\u00c3\u00b1ol + Contact NASA HOME DATA AND SERVICES TOOLS ABOUT US CONTACT US SITE MAP Notice: System maintenance will cause a website outage on Tuesday, November 10th from 18:00 to 22:00 US Central Time (Wednesday"
+ },
+ "pds_imaging": {
+  "url": "https://pds-imaging.jpl.nasa.gov/",
+  "archive_ts": "20241124202518",
+  "arch_len": 9456,
+  "live_len": 15123,
+  "ratio": 0.769,
+  "arch_status": 200,
+  "head": "Cartography and Imaging Sciences Discipline Node --> --> Welcome The Cartography and Imaging Sciences Discipline Node (aka \"Imaging Node\") of the Planetary Data System is the curator of NASA's primary digital image collections from past, present and future planetary missions. Imaging provides to the"
+ },
+ "eos_globalmaps_old": {
+  "url": "https://earthobservatory.nasa.gov/global-maps",
+  "archive_ts": "20261202072137",
+  "arch_len": 11728,
+  "live_len": 11726,
+  "ratio": 0.986,
+  "arch_status": 200,
+  "head": "Earth Observatory Global Maps - NASA Science Explore Search News & Events News & Events Recently Published Video Series on NASA+ Podcasts & Audio Blogs Newsletters Social Media Media Resources Multimedia Multimedia NASA+ Images NASA Live NASA Apps Podcasts Image of the Day e-Books 3D Resources Inter"
+ },
+ "eos_combo_old": {
+  "url": "https://earthobservatory.nasa.gov/global-maps/MY1DMM_CHLORA/MOD_LSTAD_M",
+  "archive_ts": "20250526033942",
+  "arch_len": 6398,
+  "live_len": 8793,
+  "ratio": 0.685,
+  "arch_status": 200,
+  "head": "Chlorophyll & Land Surface Temperature Anomaly Atmosphere Heat Human Presence Land Life Natural Events All Drought Dust and Haze Earthquakes Fires Floods Landslides Man-made Sea and Lake Ice Severe Storms Temperature Extremes Unique Imagery Volcanoes Water Color Remote Sensing Snow & Ice Water Solar"
+ },
+ "sci_globalmaps": {
+  "url": "https://science.nasa.gov/earth/earth-observatory/global-maps/",
+  "archive_ts": "20261204065949",
+  "arch_len": 11696,
+  "live_len": 11726,
+  "ratio": 0.985,
+  "arch_status": 200,
+  "head": "Earth Observatory Global Maps - NASA Science Explore Search News & Events News & Events Recently Published Video Series on NASA+ Podcasts & Audio Blogs Newsletters Social Media Media Resources Multimedia Multimedia NASA+ Images NASA Live NASA Apps Podcasts Image of the Day e-Books 3D Resources Inter"
+ },
+ "data_dlg_old": {
+  "url": "https://data.nasa.gov/dataset/1-100-000-scale-Digital-Line-Graphs-DLG-from-the-U/u6ay-ycgm",
+  "archive_ts": "20241025035101",
+  "arch_len": 273,
+  "live_len": 888,
+  "ratio": 0.45,
+  "arch_status": 200,
+  "head": "1:100,000-scale Digital Line Graphs (DLG) from the U.S. Geological Survey | NASA Open Data Portal Skip to Main Content NASA's Open Data Portal Sign In Search Search Data Catalog About Developer Resources Menu Menu Close Data Catalog About Developer Resources Sign In Search"
+ }
+}

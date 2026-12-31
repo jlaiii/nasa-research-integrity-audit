@@ -1,0 +1,418 @@
+{
+  "project": "NASA Open Research & Data Integrity Audit",
+  "repo": "https://github.com/jlaiii/nasa-research-integrity-audit",
+  "report_date": "2026-12-31",
+  "generated_utc": "2026-12-31T16:25:00Z",
+  "scope": "Publicly available NASA publications, images, datasets and historical records",
+  "sources_count": 36,
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://api.openalex.org/works?filter=is_retracted:true,institutions.ror:027ka1x80",
+      "publisher": "OpenAlex",
+      "date": "2026-12-31",
+      "evidences": "NASA ROR retracted-work count = 1 (meta.count); the naive query",
+      "accessed": "2026-12-31",
+      "verification": "verified",
+      "doi": ""
+    },
+    {
+      "id": "S2",
+      "url": "https://api.openalex.org/works",
+      "publisher": "OpenAlex",
+      "date": "2026-12-31",
+      "evidences": "Centre-union retracted count = 15 over 13 NASA institution ids; resolution of every id logged",
+      "accessed": "2026-12-31",
+      "verification": "verified",
+      "doi": ""
+    },
+    {
+      "id": "S3",
+      "url": "https://api.crossref.org/works/10.1126/science.1197258",
+      "publisher": "Crossref",
+      "date": "2025-07-24",
+      "evidences": "Retracted-title record for the 2010 arsenic-life paper; retraction notice dated 2025-07-24, EoC 2011-06-03",
+      "accessed": "2026-12-31",
+      "verification": "verified",
+      "doi": "10.1126/science.1197258"
+    },
+    {
+      "id": "S4",
+      "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/instabilities-in-separation-and-reattachment-induced-by-a-hypersonic-shockwaveboundarylayer-interaction-retraction/847C7F3299B9CFF868E37C920080E58D",
+      "publisher": "Cambridge University Press / J. Fluid Mech.",
+      "date": "2026-10-05",
+      "evidences": "Retraction notice text: cited sources 'do not correspond to identifiable published works'; authors agree",
+      "accessed": "2026-12-31",
+      "verification": "verified",
+      "doi": "10.1017/jfm.2026.12151"
+    },
+    {
+      "id": "S5",
+      "url": "https://api.crossref.org/works/10.1038/s41586-021-03503-5",
+      "publisher": "Crossref",
+      "date": "2022-02-24",
+      "evidences": "Evapotranspiration paper retracted by note 10.1038/s41586-022-04525-3",
+      "accessed": "2026-12-31",
+      "verification": "verified",
+      "doi": "10.1038/s41586-021-03503-5"
+    },
+    {
+      "id": "S6",
+      "url": "https://api.crossref.org/works/10.1038/s41586-021-04376-4",
+      "publisher": "Crossref",
+      "date": "2023-09-18",
+      "evidences": "CO2 airborne-fraction paper: EoC 2022-12-19, retraction note 2023-09-18",
+      "accessed": "2026-12-31",
+      "verification": "verified",
+      "doi": "10.1038/s41586-021-04376-4"
+    },
+    {
+      "id": "S7",
+      "url": "https://arc.aiaa.org/doi/10.2514/6.2018-1694.c1",
+      "publisher": "AIAA",
+      "date": "2019-02-06",
+      "evidences": "Retraction notice page for a NASA Langley conference paper; notice body quote supplied by Team A2 (PDF returned 403 to a re-fetch)",
+      "accessed": "2026-12-31",
+      "verification": "partial",
+      "doi": "10.2514/6.2018-1694.c1"
+    },
+    {
+      "id": "S8",
+      "url": "https://www.science.org/doi/10.1126/science.287.5455.973h",
+      "publisher": "Science",
+      "date": "2000-02-11",
+      "evidences": "Full retraction text of the 1993 solid-H2 detection by NASA Ames authors",
+      "accessed": "2026-12-31",
+      "verification": "verified",
+      "doi": "10.1126/science.287.5455.973h"
+    },
+    {
+      "id": "S9",
+      "url": "https://api.crossref.org/works/10.1063/1.457895",
+      "publisher": "Crossref",
+      "date": "1990-03-01",
+      "evidences": "Identical title/authors/affiliations across two JCP issues (with 10.1063/1.458297, 10.1063/1.452347, 10.1063/1.457413); no update relation",
+      "accessed": "2026-12-31",
+      "verification": "verified",
+      "doi": "10.1063/1.457895"
+    },
+    {
+      "id": "S10",
+      "url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv",
+      "publisher": "NASA GISS",
+      "date": "2026-12-31",
+      "evidences": "GISTEMP v4 LOTI monthly table, 1880-2026",
+      "accessed": "2026-12-31",
+      "verification": "verified",
+      "doi": ""
+    },
+    {
+      "id": "S11",
+      "url": "https://data.giss.nasa.gov/gistemp/",
+      "publisher": "NASA GISS",
+      "date": "2026-12-28",
+      "evidences": "'updated about the 10th of every month ... incorporate ... late reports and corrections for earlier months'",
+      "accessed": "2026-12-31",
+      "verification": "verified",
+      "doi": ""
+    },
+    {
+      "id": "S12",
+      "url": "https://data.giss.nasa.gov/gistemp/updates_v4/",
+      "publisher": "NASA GISS",
+      "date": "2026-06-10",
+      "evidences": "Dated log of analysis updates and station-report exclusions",
+      "accessed": "2026-12-31",
+      "verification": "verified",
+      "doi": ""
+    },
+    {
+      "id": "S13",
+      "url": "http://web.archive.org/web/20200614161802/https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv",
+      "publisher": "Internet Archive",
+      "date": "2020-06-14",
+      "evidences": "Archived copy of the GISTEMP table used for the revision diff",
+      "accessed": "2026-12-31",
+      "verification": "verified",
+      "doi": ""
+    },
+    {
+      "id": "S14",
+      "url": "https://images-api.nasa.gov/search",
+      "publisher": "NASA Image and Video Library",
+      "date": "2026-12-31",
+      "evidences": "706 image metadata records from 15 fixed queries; API exposes no checksum or instrument field",
+      "accessed": "2026-12-31",
+      "verification": "verified",
+      "doi": ""
+    },
+    {
+      "id": "S15",
+      "url": "https://images-assets.nasa.gov/image/PIA03606/PIA03606~thumb.jpg",
+      "publisher": "NASA",
+      "date": "2005-12-01",
+      "evidences": "Crab Nebula Hubble image; identical hash to GSFC_20171208_Archive_e002159",
+      "accessed": "2026-12-31",
+      "verification": "verified",
+      "doi": ""
+    },
+    {
+      "id": "S16",
+      "url": "https://science.nasa.gov/blogs/earth-matters/2011/10/06/crafting-the-blue-marble/",
+      "publisher": "NASA Earth Observatory",
+      "date": "2011-10-06",
+      "evidences": "Creator states repeating cloud features 'are' photoshopped and why",
+      "accessed": "2026-12-31",
+      "verification": "verified",
+      "doi": ""
+    },
+    {
+      "id": "S17",
+      "url": "https://www.nasa.gov/image-article/pluto-charon-natural-color/",
+      "publisher": "NASA",
+      "date": "2015-07-24",
+      "evidences": "Caption discloses composite of LORRI + Ralph colour data",
+      "accessed": "2026-12-31",
+      "verification": "verified",
+      "doi": ""
+    },
+    {
+      "id": "S18",
+      "url": "https://planetarydata.jpl.nasa.gov/img/data/mro/ctx/mrox_0001/data/CRU_000001_9999_XN_99N999W.IMG",
+      "publisher": "NASA PDS (Imaging Node)",
+      "date": "2005-08-30",
+      "evidences": "PDS3 label fields: instrument, millisecond start/stop, exposure, CHECKSUM",
+      "accessed": "2026-12-31",
+      "verification": "partial (fetch by Team B; not re-fetched by lead)",
+      "doi": ""
+    },
+    {
+      "id": "S19",
+      "url": "https://data.nasa.gov/api/3/action/package_search?rows=200&sort=title%20asc",
+      "publisher": "NASA / CKAN",
+      "date": "2026-12-31",
+      "evidences": "36,438 datasets total; 600-dataset sample, 567 with zero resources",
+      "accessed": "2026-12-31",
+      "verification": "partial (Team C; artifact saved)",
+      "doi": ""
+    },
+    {
+      "id": "S20",
+      "url": "https://archive.podaac.earthdata.nasa.gov/podaac-ops-cumulus-docs/rapidscat/open/L2A/docs/revtime.csv",
+      "publisher": "NASA PO.DAAC",
+      "date": "",
+      "evidences": "Headerless 5-column table, no units",
+      "accessed": "2026-12-31",
+      "verification": "partial (Team C)",
+      "doi": ""
+    },
+    {
+      "id": "S21",
+      "url": "https://www.earthdata.nasa.gov/centers/ghrc-daac/retired-datasets",
+      "publisher": "NASA Earthdata",
+      "date": "",
+      "evidences": "Retirement policy: DOI persists, landing page permanent",
+      "accessed": "2026-12-31",
+      "verification": "partial (Team D)",
+      "doi": ""
+    },
+    {
+      "id": "S22",
+      "url": "https://www.earthdata.nasa.gov/data/alerts-outages/swot-version-d-reprocessing-complete-version-c-retired-december-1-2026",
+      "publisher": "NASA Earthdata",
+      "date": "2026-11-17",
+      "evidences": "Dated retirement notice with successor version",
+      "accessed": "2026-12-31",
+      "verification": "partial (Team D)",
+      "doi": ""
+    },
+    {
+      "id": "S23",
+      "url": "https://www.nasa.gov/research-archives-tools-research-archives/",
+      "publisher": "NASA",
+      "date": "",
+      "evidences": "'NASA archives all science mission data products to ensure long-term usability'",
+      "accessed": "2026-12-31",
+      "verification": "partial (Team D)",
+      "doi": ""
+    },
+    {
+      "id": "S24",
+      "url": "https://nodis3.gsfc.nasa.gov/displayDir.cfm?t=NPD&c=1920&s=1",
+      "publisher": "NASA",
+      "date": "2023-12-06",
+      "evidences": "NPD 1920.1A Scientific and Research Integrity directive",
+      "accessed": "2026-12-31",
+      "verification": "partial (Team F)",
+      "doi": ""
+    },
+    {
+      "id": "S25",
+      "url": "https://science.nasa.gov/wp-content/uploads/2023/04/2018_07_NASA_Guidelines_for_Promoting_Scientific_and_Research_Integrity.pdf",
+      "publisher": "NASA",
+      "date": "2018-06",
+      "evidences": "Allegations handled by NASA OIG under 14 CFR 1275",
+      "accessed": "2026-12-31",
+      "verification": "partial (Team A2)",
+      "doi": ""
+    },
+    {
+      "id": "S26",
+      "url": "https://oig.nasa.gov/wp-content/uploads/2023/12/sar-2023-spring.pdf",
+      "publisher": "NASA OIG",
+      "date": "2023-04-28",
+      "evidences": "Semiannual report: NPD 1920.1A oversight, Centre Research Integrity Officers",
+      "accessed": "2026-12-31",
+      "verification": "partial (Team A2)",
+      "doi": ""
+    },
+    {
+      "id": "S27",
+      "url": "https://hirise.lpl.arizona.edu/faq/",
+      "publisher": "HiRISE / University of Arizona",
+      "date": "",
+      "evidences": "'False' colour explained; data gaps are transmission interruptions",
+      "accessed": "2026-12-31",
+      "verification": "partial (Team F)",
+      "doi": ""
+    },
+    {
+      "id": "S28",
+      "url": "https://www.usgs.gov/faqs/what-landsat-7-etm-slc-data",
+      "publisher": "USGS",
+      "date": "",
+      "evidences": "Landsat 7 SLC-off gaps documented from 2003-05-31",
+      "accessed": "2026-12-31",
+      "verification": "partial (Team F)",
+      "doi": ""
+    },
+    {
+      "id": "S29",
+      "url": "https://envirodatagov.org/public-environmental-data-partners/",
+      "publisher": "EDGI",
+      "date": "2024-11",
+      "evidences": "Preservation coalition formed Nov 2024; not evidence of removal",
+      "accessed": "2026-12-31",
+      "verification": "partial (Team D)",
+      "doi": ""
+    },
+    {
+      "id": "S30",
+      "url": "https://csde.washington.edu/news-events/new-finding-nasas-data-from-socioeconomic-data-and-applications-center-sedac-moved-to-harvard/",
+      "publisher": "Univ. of Washington CSDE",
+      "date": "2025-10-16",
+      "evidences": "SEDAC data moved to Harvard Dataverse; managed by CIESIN 1998-2025",
+      "accessed": "2026-12-31",
+      "verification": "partial (Team D)",
+      "doi": ""
+    },
+    {
+      "id": "S31",
+      "url": "https://www.earthdata.nasa.gov/learn/earth-observation-data-basics/dataset-lifecycle",
+      "publisher": "NASA Earthdata",
+      "date": "",
+      "evidences": "'Deprecated' and 'Superseded' definitions",
+      "accessed": "2026-12-31",
+      "verification": "partial (Team D)",
+      "doi": ""
+    },
+    {
+      "id": "S32",
+      "url": "https://www.science.org/doi/10.1126/science.adu5488",
+      "publisher": "Science",
+      "date": "2025-07-24",
+      "evidences": "Retraction notice for 10.1126/science.1197258; states no deliberate fraud or misconduct",
+      "accessed": "2026-12-31",
+      "verification": "partial (notice text quoted by Team A; Crossref record verified)",
+      "doi": "10.1126/science.adu5488"
+    },
+    {
+      "id": "S33",
+      "url": "https://www.nature.com/articles/s41586-022-04525-3",
+      "publisher": "Nature",
+      "date": "2022-02-24",
+      "evidences": "Retraction Note: arithmetic vs area-weighted mean",
+      "accessed": "2026-12-31",
+      "verification": "partial (Team A)",
+      "doi": "10.1038/s41586-022-04525-3"
+    },
+    {
+      "id": "S34",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11051091/",
+      "publisher": "Life (MDPI)",
+      "date": "2024-03-26",
+      "evidences": "Retraction of NASA-grant-funded (80NSSC18K1140) paper for calculation error",
+      "accessed": "2026-12-31",
+      "verification": "partial (Team A2)",
+      "doi": "10.3390/life14040439"
+    },
+    {
+      "id": "S35",
+      "url": "https://www.earthdata.nasa.gov/data/alerts-outages/decommissioning-ecostress-version-1-data-products",
+      "publisher": "NASA Earthdata",
+      "date": "2025-08-28",
+      "evidences": "ECOSTRESS v1 decommissioning notice with versioned DOIs",
+      "accessed": "2026-12-31",
+      "verification": "partial (Team F)",
+      "doi": ""
+    },
+    {
+      "id": "S36",
+      "url": "https://images-api.nasa.gov/asset/GSFC_20171208_Archive_e000732",
+      "publisher": "NASA",
+      "date": "2026-12-31",
+      "evidences": "Asset endpoint returns orig/thumb/metadata.json only; no checksum field",
+      "accessed": "2026-12-31",
+      "verification": "partial (Team F)",
+      "doi": ""
+    }
+  ],
+  "counts": {
+    "publication_records": 1440,
+    "image_records": 826,
+    "image_pairs_compared": 256005,
+    "catalogue_datasets": 600,
+    "resource_urls_checked": 320,
+    "numeric_series": 2,
+    "automated_candidates": 61,
+    "candidates_explained": 59,
+    "candidates_unresolved": 2,
+    "findings_total": 27,
+    "confirmed_fabrication_or_misconduct": 0
+  },
+  "verification_vocabulary": [
+    "verified",
+    "partial",
+    "blocked"
+  ],
+  "status_vocabulary": [
+    "CONFIRMED",
+    "SUPPORTED",
+    "UNRESOLVED",
+    "DISPROVEN",
+    "NO ISSUE FOUND"
+  ],
+  "blocked_sources": [
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/search",
+      "error": "HTTP 000 connection timeout; extractor ERR_TUNNEL_CONNECTION_FAILED; browser evaluate timeout"
+    },
+    {
+      "url": "https://arc.aiaa.org/doi/pdf/10.2514/6.2018-1694.c1",
+      "error": "HTTP 403"
+    },
+    {
+      "url": "https://dataverse.harvard.edu/dataverse/CIESIN",
+      "error": "HTTP 202 bot challenge"
+    },
+    {
+      "url": "https://pds.nasa.gov/api/search/1/products",
+      "error": "HTTP 400 UnparsableQParamException for bare query"
+    },
+    {
+      "url": "https://api.openalex.org/works (pagination)",
+      "error": "HTTP 401 after 200 records, shared unkeyed daily budget"
+    }
+  ],
+  "limitations_summary": "Convenience samples with documented denominators; single-host network access; NTRS unreachable; thumbnails not full-resolution; retraction notice bodies read for 4 of 15; team artifacts marked partial where not re-fetched by the lead."
+}

@@ -1,0 +1,24 @@
+# Suggested Searches
+APOD
+Astronomy Picture of the Day
+[Discover the cosmos!](https://science.nasa.gov/apod/archive/) Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.
+
+...
+
+# Pluto in Enhanced Color
+**Explanation:** [Pluto](https://en.wikipedia.org/wiki/Pluto) is more colorful than we can see. Color data and images of our Solar System's most famous [dwarf planet](https://en.wikipedia.org/wiki/Dwarf_planet) , taken by the robotic New Horizons spacecraft during its [flyby in July](https://apod.nasa.gov/apod/ap150714.html) , have been digitally combined to give an enhanced view of this ancient world sporting an unexpectedly young surface.
+
+...
+
+New Horizons [now continues](https://www.youtube.com/watch?v=DmtH0cRLUsA) on beyond Pluto, will continue to beam back more images and data, and will [soon be directed](https://www.youtube.com/watch?v=kACaX-RNgSA) to change course so that it can [fly past asteroid 2014 MU69](http://pluto.jhuapl.edu/News-Center/News-Article.php?page=20150828) in 2019 January.
+
+...
+
+| Date | August 31, 2015 |
+| Credit | Image Credit: [NASA](http://www.nasa.gov/) , [Johns Hopkins Univ./APL](http://www.jhuapl.edu/) , Southwest Research Inst. |
+| Authors & editors: | [Robert Nemiroff](https://www.mtu.edu/physics/department/faculty/nemiroff/) ( [MTU](https://www.mtu.edu/physics/) ) & [Jerry Bonnell](https://inspirehep.net/authors/1073087) ( [UMCP](https://www.astro.umd.edu/) ) |
+| A service of: | [ASD](https://science.gsfc.nasa.gov/astrophysics/) at [NASA](https://www.nasa.gov/) / [GSFC](https://www.nasa.gov/centers/goddard/) , [NASA Science Activation](https://science.nasa.gov/learn/about-science-activation/) & [Michigan Tech. U.](https://www.mtu.edu/) |
+
+...
+
+[Yesterday's Image APOD: 2015 August 30 – M31: The Andromeda Galaxy](https://science.nasa.gov/image-article/apod-2015-august-30-m31-the-andromeda-galaxy/) [Tomorrow's Image APOD: 2015 September 1 – Distant Neutrinos Detected Below Antarctic Ice](https://science.nasa.gov/image-article/apod-2015-september-1-distant-neutrinos-detected-below-antarctic-ice/)

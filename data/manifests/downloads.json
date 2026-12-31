@@ -1,0 +1,23 @@
+{
+  "generated_utc": "2026-12-31T15:57:25+00:00",
+  "files": [
+    {
+      "path": "data/metadata/nasa_images_metadata.jsonl",
+      "bytes": 660217,
+      "sha256": "0be3183af08eb996d94ace55320a685040af9121d8418a983f0df5d70d214002",
+      "retrieved_utc": "2026-12-31T15:57:25+00:00"
+    },
+    {
+      "path": "data/nasa_raw/gistemp_LOTI_monthly.csv",
+      "bytes": 12890,
+      "sha256": "ce80db83cf8cb6ecd1c4eb64bade7d5c50f0e27436cba01f3c8cbce64fbbb342",
+      "retrieved_utc": "2026-12-31T15:57:25+00:00"
+    },
+    {
+      "path": "data/nasa_raw/gistemp_NH_monthly.csv",
+      "bytes": 12941,
+      "sha256": "3a40a7a9b7088d29cb34363984210eb51a1ded8b8e18b34eb9e4c4e6a5a4f6d6",
+      "retrieved_utc": "2026-12-31T15:57:25+00:00"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "records_in_metadata_file": 706,
+  "thumbnails_hashed": 706,
+  "pairs_compared": 248865,
+  "threshold_hamming_both_hashes": 6,
+  "candidate_pairs": 19,
+  "candidate_pairs_identical_metadata": 1,
+  "candidate_pairs_rehosted_or_recatalogued": 18,
+  "note": "candidate pairs are leads, not findings; classification is by metadata only"
+}

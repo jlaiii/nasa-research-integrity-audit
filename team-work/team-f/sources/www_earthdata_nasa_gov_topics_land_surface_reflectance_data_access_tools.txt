@@ -1,0 +1,26 @@
+# Reflectance Data Access and Tools
+## **Product Information**
+* Principal Investigator: Eric Vermote
+* [Product Home Page Link](https://viirsland.gsfc.nasa.gov/Products/NASA/ReflectanceESDR.html)
+* [User Guide](https://ladsweb.modaps.eosdis.nasa.gov/archive/Document%20Archive/Science%20Data%20Product%20Documentation/VIIRS_Surf_Refl_UserGuide_v2.2.pdf)
+* [ATBD](https://viirsland.gsfc.nasa.gov/PDF/ATBD_VIIRS_SR_v2.pdf)
+* [Validation](https://viirsland.gsfc.nasa.gov/Val/LSR_Val.html)
+
+...
+
+## Featured Reflectance Observation Method: MODIS
+The Moderate Resolution Imaging Spectroradiometer (MODIS) is a key instrument aboard the Terra and Aqua platforms. Terra and Aqua survey Earth's surface every one to two days, acquiring data in 36 spectral bands. The MODIS surface reflectance products provide an estimate of the surface spectral reflectance as it would be measured at ground level in the absence of atmospheric scattering or absorption.
+[Learn More About MODIS](https://www.earthdata.nasa.gov/data/instruments/modis)
+[Earthdata graphic identifier on top of image of Earth](https://www.earthdata.nasa.gov/learn/webinars/ornl-daacs-modis-viirs-data-tools-services-your-fingertips)
+
+...
+
+The Visible Infrared Imaging Radiometer Suite (VIIRS) will help ensure continuity of Earth observations after the upcoming retirement of the Moderate Resolution Imaging Spectroradiometer (MODIS).
+
+...
+
+## Get Help
+QUESTIONS & SUPPORT
+Have a question?
+Get help with NASA Earth science data, datasets, tools, services, and metadata on the Earthdata Forum. Experienced staff in the data user community review and answer questions.
+[Get help on Earthdata Forum](https://forum.earthdata.nasa.gov/)

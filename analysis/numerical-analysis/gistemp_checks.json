@@ -1,0 +1,124 @@
+{
+  "generated_utc": "2026-12-31T16:01:47+00:00",
+  "checks": {
+    "GLB": {
+      "annual_J-D_deviation_histogram": {
+        "0.0": 135,
+        "0.01": 11
+      },
+      "file_label": "GLB",
+      "sha256": "ce80db83cf8cb6ecd1c4eb64bade7d5c50f0e27436cba01f3c8cbce64fbbb342",
+      "year_range": [
+        1880,
+        2026
+      ],
+      "years": 147,
+      "monthly_values": 1763,
+      "missing_month_cells": 1,
+      "annual_J-D_max_abs_deviation_from_mean_of_12_months": 0.010000000000000009,
+      "annual_J-D_years_checked": 146,
+      "seasonal_max_abs_deviation": 0.010000000000000009,
+      "seasonal_checks": 587,
+      "distinct_monthly_values": 200,
+      "most_repeated_values": [
+        [
+          -0.05,
+          34
+        ],
+        [
+          -0.21,
+          33
+        ],
+        [
+          -0.03,
+          27
+        ]
+      ],
+      "expected_collisions_if_uniform_on_0.01_grid": 1507.3,
+      "observed_collisions": 1563,
+      "decimal_places_distribution": {
+        "2": 1601,
+        "1": 148,
+        "0": 14
+      },
+      "first_digit_distribution": {
+        "1": 446,
+        "2": 352,
+        "3": 259,
+        "4": 174,
+        "5": 150,
+        "6": 118,
+        "7": 92,
+        "8": 92,
+        "9": 68
+      },
+      "note": "Benford/digit counts are informational only; anomaly tables at fixed rounding are not expected to be Benford-distributed."
+    },
+    "NH": {
+      "annual_J-D_deviation_histogram": {
+        "0.0": 129,
+        "0.01": 17
+      },
+      "file_label": "NH",
+      "sha256": "3a40a7a9b7088d29cb34363984210eb51a1ded8b8e18b34eb9e4c4e6a5a4f6d6",
+      "year_range": [
+        1880,
+        2026
+      ],
+      "years": 147,
+      "monthly_values": 1763,
+      "missing_month_cells": 1,
+      "annual_J-D_max_abs_deviation_from_mean_of_12_months": 0.010000000000000009,
+      "annual_J-D_years_checked": 146,
+      "seasonal_max_abs_deviation": 0.010000000000000009,
+      "seasonal_checks": 587,
+      "distinct_monthly_values": 258,
+      "most_repeated_values": [
+        [
+          -0.05,
+          27
+        ],
+        [
+          -0.2,
+          24
+        ],
+        [
+          -0.04,
+          24
+        ]
+      ],
+      "expected_collisions_if_uniform_on_0.01_grid": 1381.0,
+      "observed_collisions": 1505,
+      "decimal_places_distribution": {
+        "2": 1588,
+        "1": 158,
+        "0": 17
+      },
+      "first_digit_distribution": {
+        "1": 493,
+        "2": 316,
+        "3": 241,
+        "4": 192,
+        "5": 148,
+        "6": 110,
+        "7": 96,
+        "8": 76,
+        "9": 74
+      },
+      "note": "Benford/digit counts are informational only; anomaly tables at fixed rounding are not expected to be Benford-distributed."
+    }
+  },
+  "revision_check": {
+    "snapshot_url": "http://web.archive.org/web/20200614161802/https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv",
+    "snapshot_timestamp": "20200614161802",
+    "archived_file_sha256": "f66217f04960d29f9be4e5955cc692e5686b8a17017eea723c1fa8d67408b14e",
+    "archived_file_path": "data/nasa_raw/gistemp_LOTI_monthly_wayback_20200614161802.csv",
+    "overlapping_month_cells_compared": 1685,
+    "cells_changed": 876,
+    "max_abs_change": 0.05,
+    "mean_abs_change_all_cells": 0.0064,
+    "mean_abs_change_changed_cells": 0.0124,
+    "diffs_file": "analysis/numerical-analysis/gistemp_revision_diff.csv",
+    "note": "A revision is a change, not misconduct. GISS publishes the index as an ongoing product; this measures the size of revision between the archived and current copy."
+  }
+}

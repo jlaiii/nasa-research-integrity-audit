@@ -1,0 +1,178 @@
+
+Cancer Clusters
+Key Points
+• Cancer clusters may be suspected when people report that several family
+members, friends, neighbors, or coworkers have been diagnosed with the
+same or related cancer(s) (see Defining Disease Clusters section).
+• Epidemiologists (scientists who study the frequency, distribution, causes,
+and control of diseases in populations) investigate suspected cancer
+clusters (see Facts About Cancer Clusters section).
+• Some amount of clustering may occur simply by chance (see Facts About
+Cancer Clusters section).
+• A suspected cancer cluster may be reported to a state or local health
+department or state cancer registry (see Reporting Suspected Cancer
+Clusters section).
+• Other resources may provide additional information about cancer clusters,
+cancer incidence and mortality, and environmental risk factors for cancer
+(see Resources section).
+Defining Disease Clusters
+ A disease cluster is the occurrence of a greater than expected number of cases of a
+particular disease within a group of people, a geographic area, or a period of time.  Clusters of
+diseases have concerned scientists for centuries.  Some recent disease clusters include the initial
+cases of a rare type of pneumonia among homosexual men in the early 1980s that led to the
+identification of the human immunodeficiency virus (HIV) and acquired immunodeficiency
+syndrome (AIDS); the outbreak in 2003 of a respiratory illness, later identified as severe acute
+3.58
+   10/5/06
+  Page 1 
+
+  3.58
+  10/5/06
+  Page 2
+respiratory syndrome (SARS), caused by a previously unrecognized virus; and periodic
+outbreaks of food poisoning caused by eating food contaminated with bacteria.
+ Cancer clusters may be suspected when people report that several family members,
+friends, neighbors, or coworkers have been diagnosed with the same or related cancer(s).  In the
+1960s, one of the best known cancer clusters emerged, involving many cases of mesothelioma (a
+rare cancer of the lining of the chest and abdomen).  Researchers traced the development of
+mesothelioma to exposure to asbestos, a fibrous mineral that was used heavily in shipbuilding
+during World War II and has also been used in manufacturing industrial and consumer products.
+Working with asbestos is the major risk factor (something that may increase the chance of
+developing a disease) for mesothelioma.
+Facts About Cancer
+ Some concepts about cancer can be helpful when trying to understand suspected cancer
+clusters:
+• Cancer is the uncontrolled growth and spread of abnormal cells anywhere in the body.
+However, cancer is not just one disease; it is actually an umbrella term for at least 100
+different but related diseases.
+• Each type of cancer has certain known and/or suspected risk factors associated with it.
+• Cancer is not caused by injuries, nor is it contagious.  It cannot be passed from one person to
+ another like a cold or flu virus.
+• Cancer is almost always caused by a combination of factors that interact in ways that are
+ not yet fully understood.
+• Carcinogenesis (the process by which normal cells are transformed into cancer cells)
+involves a series of changes within cells that usually occur over many years.  More than 10
+years can go by between the exposure to a carcinogen (any substance that causes cancer) and
+a diagnosis of cancer, which makes it difficult to pinpoint the cause of that cancer.
+ 
+
+  3.58
+  10/5/06
+  Page 3
+• Cancer is more likely to occur as people get older; because people are living longer, more
+cases of cancer can be expected in the future.  This increased life expectancy may create the
+impression that cancer is becoming much more common, even though an increase in the
+number of cases of cancer is related in large part to the growing number of elderly people in
+the population.
+• Some racial and ethnic groups have higher rates of cancer than other racial and ethnic groups.
+Such differences may be due to multiple factors, such as late stage of disease at diagnosis,
+barriers to health care access, history of other diseases, biologic and genetic differences,
+health behaviors, and other risk factors.
+• Cancer, in general, is common.  More than 17 million new cases of cancer have been
+diagnosed since 1990.
+Facts About Cancer Clusters
+ Reported disease clusters of any kind, including suspected cancer clusters, are
+investigated by epidemiologists (scientists who study the frequency, distribution, causes, and
+control of diseases in populations).  Epidemiologists use their knowledge of diseases,
+environmental science, lifestyle factors, and biostatistics to try to determine whether a suspected
+cluster represents a true excess of cancer cases.
+ Epidemiologists have identified certain circumstances that may lead them to suspect a
+potential common source or cause of cancer among people thought to be part of a cancer cluster.
+A suspected cancer cluster is more likely to be a true cluster, rather than a coincidence, if it
+involves one or more of the following factors:
+• A large number of cases of one type of cancer, rather than several different types.
+• A rare type of cancer, rather than common types.
+• An increased number of cases of a certain type of cancer in an age group that is not usually
+ affected by that type of cancer.
+  
+
+  3.58
+  10/5/06
+  Page 4
+Before epidemiologists can assess a suspected cancer cluster accurately, they must
+determine whether the type of cancer involved is a primary (original) cancer or a cancer that has
+metastasized (spread from another organ).  This is important to know because scientists consider
+only the primary cancer when they investigate a possible cancer cluster.  Epidemiologists also try
+to establish whether the suspected exposure has the potential to cause the reported cancer, based
+on what is known about that cancer’s likely causes and about the cancer-causing potential of the
+exposure.
+After developing a case definition (the guidelines that determine whether the cases being
+investigated are related to the cluster), epidemiologists must identify the time period of concern
+and the population at risk.  They then calculate the expected number of cases and compare that
+number with the observed number of cases.  Epidemiologists must show that the number of
+cancer cases that have occurred is significantly greater than the expected number of cases, given
+the age, gender, and racial distribution of the group of people at risk of developing the disease.
+Epidemiologists must also determine if the cancer cases could have occurred by chance.
+They often test for “statistical significance,” which is a mathematical measure of the difference
+between groups.  The difference is said to be statistically significant if it is greater than what
+would be expected to happen by chance alone.  In common practice, a statistically significant
+finding means that the probability that the observed number of cases could have happened by
+chance alone is 5 percent or less.  For instance, if one examines the number of cancer cases in
+100 neighborhoods, and cancer cases are occurring by chance alone, one should expect to find
+about five neighborhoods with a statistically significant elevation in the number of cancer cases.
+In other words, some amount of clustering within the same family or neighborhood may occur
+simply by chance. 
+
+  3.58
+  10/5/06
+  Page 5
+Accurately defining the group of people who should be considered “at risk” is important
+
+[... middle omitted — see footer ...]
+
+age interact to affect an individual’s health.  The NIEHS can be contacted at:
+Address: The National Institute of Environmental Health Sciences
+Post Office Box 12233
+Research Triangle Park, NC 27709
+Telephone: 919–541–3345
+Internet Web site: http://www.niehs.nih.gov
+• The Occupational Safety and Health Administration’s (OSHA) Office of Occupational
+Medicine performs workplace-related case evaluations and cluster investigations, including
+medical record review, employee interviews, and medical screening activities.  OSHA can be
+contacted at:
+Address:  Office of Occupational Medicine
+Occupational Safety and Health Administration
+U.S. Department of Labor
+Room N3457
+200 Constitution Avenue, NW.
+Washington, DC 20210
+Telephone: 202–693–2323
+Internet Web site: http://www.osha.gov/dts/oom/index.html
+• The Where You Live Web page, which is managed by the U.S. Environmental Protection
+Agency (EPA), allows users to enter a ZIP Code and choose from four databases to retrieve
+environmental information about a community or to locate a regional office.  This resource is
+available at http://www.epa.gov/epahome/whereyoulive.htm on the Internet.
+• The National Cancer Institute (NCI), another component of the NIH, has the Cancer
+Mortality Maps and Graphs Web site, which provides interactive maps, graphs, text,
+tables, and figures showing geographic patterns and time trends of cancer death rates for the
+time period 1950–94 for more than 40 cancers.  It also provides interactive mortality charts
+and graphs, customizable mortality maps, and links to related domestic and international
+Web sites, including a link to the online publication of NCI’s Atlas of Cancer Mortality in
+the United States:  1950–94.  The NCI’s Cancer Mortality Maps and Graphs Web site can be
+accessed at http://www3.cancer.gov/atlasplus/new.html on the Internet.
+ 
+
+  3.58
+  10/5/06
+  Page 11
+# # #
+Related Resources
+Publications (available at http://www.cancer.gov/publications)
+• National Cancer Institute Fact Sheet 6.7, Cancer:  Questions and Answers
+• Cancer and the Environment:  What You Need To Know, What You Can Do
+• What You Need To Know About™ Cancer
+National Cancer Institute (NCI) Resources
+Cancer Information Service (toll-free)
+ Telephone:  1–800–4–CANCER (1–800–422–6237)
+ TTY:  1–800–332–8615
+Online
+NCI’s Web site:  http://www.cancer.gov
+LiveHelp, NCI’s live online assistance:
+https://cissecure.nci.nih.gov/livehelp/welcome.asp
+This fact sheet was reviewed on 10/5/06 
+
+──────── [TRUNCATED] ────────
+Showing 7,414 chars (head) + 2,466 chars (tail) of 20,698 total clean characters.
+Full text saved to: /root/.hermes/profiles/dossier/cache/web/www.govinfo.gov-c83e045c5c.md
+To read the omitted middle: read_file path="/root/.hermes/profiles/dossier/cache/web/www.govinfo.gov-c83e045c5c.md" offset=120 limit=200  (the file is the complete page; raise/lower offset to page through it).
+─────────────────────────────

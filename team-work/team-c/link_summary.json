@@ -1,0 +1,27 @@
+{
+ "endpoint": "https://data.nasa.gov/api/3/action/package_search",
+ "total_datasets_reported": 36438,
+ "n_datasets": 600,
+ "n_resource_urls": 320,
+ "n_datasets_with_zero_resources": 567,
+ "counts": {
+  "ok_200": 237,
+  "access_restricted_401_403": 43,
+  "timeout_host_tcp_unreachable": 14,
+  "gone_404_410": 8,
+  "scheme_not_checked": 6,
+  "connection_or_tls_error": 5,
+  "server_error_5xx": 3,
+  "other_444": 4
+ },
+ "browser_ua_recheck": {
+  "tested": 20,
+  "outcomes": {
+   "200": 4,
+   "error": 2,
+   "202": 14
+  }
+ },
+ "completed_utc": "2026-12-31T16:06:26Z",
+ "postprocessed_utc": "2026-12-31T16:11:00Z"
+}

@@ -1,0 +1,618 @@
+{
+  "project": "NASA Research Integrity Audit",
+  "version": "1.0",
+  "generated_utc": "2026-12-31T16:40:00Z",
+  "status_vocabulary": [
+    "CONFIRMED",
+    "SUPPORTED",
+    "UNRESOLVED",
+    "DISPROVEN",
+    "NO ISSUE FOUND"
+  ],
+  "findings": [
+    {
+      "id": "NASA-PUB-001",
+      "team": "A",
+      "title": "14 verifiable NASA-affiliated retracted works plus 1 ambiguous; the standard NASA ROR filter returns 1",
+      "status": "CONFIRMED",
+      "issue_class": "research-integrity record",
+      "confidence": "HIGH",
+      "description": "OpenAlex works?filter=is_retracted:true,institutions.ror:027ka1x80 returns meta.count = 1. Union of 13 NASA institution ids (HQ plus GSFC, JPL, GISS, Ames, JSC, MSFC, LaRC, GRC, KSC, AFRC, SSC, NASA Astrobiology Institute) returns 15. Both counts re-run independently by the lead agent (scripts/scan_retractions.py) and again by Team E. Team E then checked affiliations: 14 of the 15 have a verifiable NASA affiliation in Crossref/OpenAlex; the 15th (10.1080/10106049.2013.826738, also the sole ROR-filter hit) rests on the raw string 'NASA, California, CA, USA' with no Crossref affiliation and is treated as an affiliation-matching artefact. Three of the 15 are Elsevier 'WITHDRAWN:' items or lack a located notice.",
+      "source_url": "https://api.openalex.org/works?filter=is_retracted:true,institutions.ror:027ka1x80",
+      "doi_or_identifier": "OpenAlex ROR 027ka1x80",
+      "publication_date": "",
+      "date_investigated": "2026-12-31",
+      "reproduction": "python3 scripts/scan_retractions.py (or the two API queries in team-work/team-a/)",
+      "evidence_files": [
+        "team-work/team-a/retractions.csv",
+        "team-work/team-a/report.md"
+      ],
+      "alternative_explanations": [
+        "OpenAlex models NASA centres as separate institutions, so a single-ROR query under-counts. Confirmed as the cause (tooling artefact, not a NASA fact). One record's NASA affiliation is not verifiable."
+      ],
+      "official_correction": "n/a"
+    },
+    {
+      "id": "NASA-PUB-002",
+      "team": "A",
+      "title": "Science 2025 retraction of the 2010 'arsenic life' paper (NASA Astrobiology Institute co-author)",
+      "status": "CONFIRMED",
+      "issue_class": "honest error",
+      "confidence": "HIGH",
+      "description": "10.1126/science.1197258 (2010) carries Crossref title 'RETRACTED: ...' with updated-by retraction notice 10.1126/science.adu5488 dated 2025-07-24 and an earlier expression of concern 10.1126/science.1208877 dated 2011-06-03. Retraction followed a 15-year interval. The notice states the editors' view that there was no deliberate fraud or misconduct.",
+      "source_url": "https://api.crossref.org/works/10.1126/science.1197258",
+      "doi_or_identifier": "10.1126/science.1197258",
+      "publication_date": "2010-12-02",
+      "date_investigated": "2026-12-31",
+      "reproduction": "python3 scripts/validate_dois.py --doi 10.1126/science.1197258",
+      "evidence_files": [
+        "team-work/team-a/report.md"
+      ],
+      "alternative_explanations": [
+        "Retraction for non-reproducibility, not a finding of misconduct; the notice explicitly excludes deliberate fraud."
+      ],
+      "official_correction": "https://doi.org/10.1126/science.adu5488"
+    },
+    {
+      "id": "NASA-PUB-003",
+      "team": "A",
+      "title": "Nature 2022 retraction of global evapotranspiration paper (NASA GSFC/JPL authors) for an averaging error",
+      "status": "CONFIRMED",
+      "issue_class": "honest error",
+      "confidence": "HIGH",
+      "description": "10.1038/s41586-021-03503-5 carries Crossref title 'RETRACTED ARTICLE' and updated-by retraction note 10.1038/s41586-022-04525-3 dated 2022-02-24. Retraction note states an arithmetic mean was used instead of an area-weighted mean for global precipitation.",
+      "source_url": "https://api.crossref.org/works/10.1038/s41586-021-03503-5",
+      "doi_or_identifier": "10.1038/s41586-021-03503-5",
+      "publication_date": "2021-05-03",
+      "date_investigated": "2026-12-31",
+      "reproduction": "python3 scripts/validate_dois.py --doi 10.1038/s41586-021-03503-5",
+      "evidence_files": [
+        "team-work/team-a/report.md"
+      ],
+      "alternative_explanations": [
+        "Self-reported computational error; retraction note published by the journal."
+      ],
+      "official_correction": "https://doi.org/10.1038/s41586-022-04525-3"
+    },
+    {
+      "id": "NASA-PUB-004",
+      "team": "A",
+      "title": "Nature 2023 retraction of CO2 airborne-fraction paper (NASA GISS author) after a Matters Arising",
+      "status": "CONFIRMED",
+      "issue_class": "statistical method error",
+      "confidence": "HIGH",
+      "description": "10.1038/s41586-021-04376-4 has an expression of concern dated 2022-12-19 and a retraction note 10.1038/s41586-023-06605-4 dated 2023-09-18. The note cites flaws in the Monte Carlo setup used to assess the significance of the trend.",
+      "source_url": "https://api.crossref.org/works/10.1038/s41586-021-04376-4",
+      "doi_or_identifier": "10.1038/s41586-021-04376-4",
+      "publication_date": "2022-03-17",
+      "date_investigated": "2026-12-31",
+      "reproduction": "python3 scripts/validate_dois.py --doi 10.1038/s41586-021-04376-4",
+      "evidence_files": [
+        "team-work/team-a/report.md"
+      ],
+      "alternative_explanations": [
+        "Third-party statistical criticism; correction accepted by the authors."
+      ],
+      "official_correction": "https://doi.org/10.1038/s41586-023-06605-4"
+    },
+    {
+      "id": "NASA-PUB-005",
+      "team": "A",
+      "title": "Journal of Fluid Mechanics 2026 retraction of a NASA Langley paper for non-existent references",
+      "status": "CONFIRMED",
+      "issue_class": "reference-integrity failure",
+      "confidence": "HIGH",
+      "description": "10.1017/jfm.2025.10905 retracted by notice 10.1017/jfm.2026.12151 (Crossref updated-by 2026-06-02; notice page published online 2026-10-05). Notice: 'a substantial number of the sources cited in the article and listed in its reference list do not correspond to identifiable published works ... further entries assign genuine works to incorrect journals, volumes, or pages'. Authors agree; issued under COPE guidelines. Affiliation: Crossref lists Pedro Paredes at NASA Langley Research Center and the lead author Jonathan Davami at University of Notre Dame and NASA Langley; the notice copyright line reads '(c) National Aeronautics and Space Administration (NASA) and the Author(s), 2026'. 2 of 6 authors are NASA Langley staff. Most serious NASA-affiliated retraction located in the audit.",
+      "source_url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/instabilities-in-separation-and-reattachment-induced-by-a-hypersonic-shockwaveboundarylayer-interaction-retraction/847C7F3299B9CFF868E37C920080E58D",
+      "doi_or_identifier": "10.1017/jfm.2026.12151",
+      "publication_date": "2026-06-02",
+      "date_investigated": "2026-12-31",
+      "reproduction": "python3 scripts/validate_dois.py --doi 10.1017/jfm.2026.12151",
+      "evidence_files": [
+        "team-work/team-a/report.md"
+      ],
+      "alternative_explanations": [
+        "Formatting/administrative error in the reference list was considered; the notice describes sources that could not be located in the journals, volumes or pages given, which is not explained by reformatting. No finding of intent is made by the notice."
+      ],
+      "official_correction": "https://doi.org/10.1017/jfm.2026.12151"
+    },
+    {
+      "id": "NASA-PUB-006",
+      "team": "A2",
+      "title": "AIAA 2019 author-initiated retraction of a NASA Langley conference paper for a finite-element modelling error",
+      "status": "CONFIRMED",
+      "issue_class": "honest error",
+      "confidence": "MEDIUM",
+      "description": "10.2514/6.2018-1694 is retracted by 10.2514/6.2018-1694.c1, published online 2019-02-06, authors listed as NASA Langley Research Center. Page reconfirmed by the lead agent (title, authors, publication date); the notice body was retrieved by Team A2 and reported as a local-coordinate-system error in the finite element model. The lead agent's PDF re-fetch returned HTTP 403, so the quoted body text is not independently re-read here.",
+      "source_url": "https://arc.aiaa.org/doi/10.2514/6.2018-1694.c1",
+      "doi_or_identifier": "10.2514/6.2018-1694.c1",
+      "publication_date": "2019-02-06",
+      "date_investigated": "2026-12-31",
+      "reproduction": "python3 scripts/validate_dois.py --doi 10.2514/6.2018-1694.c1",
+      "evidence_files": [
+        "team-work/team-a2/report.md"
+      ],
+      "alternative_explanations": [
+        "Author-initiated correction of a modelling error; no misconduct alleged."
+      ],
+      "official_correction": "https://doi.org/10.2514/6.2018-1694.c1"
+    },
+    {
+      "id": "NASA-PUB-007",
+      "team": "A2",
+      "title": "Science 2000 retraction by NASA Ames authors of a 1993 solid-hydrogen detection",
+      "status": "CONFIRMED",
+      "issue_class": "honest error",
+      "confidence": "HIGH",
+      "description": "Retraction 10.1126/science.287.5455.973h (Science 287:973, 2000-02-11) withdraws 10.1126/science.11542874 (1993). Full text read: the 2.42 micrometre feature is attributed to the CO 6-4 band, and the authors 'retract our claimed detection of solid H2 and solid CH3OH'. Self-correction after another team pointed out the alternative.",
+      "source_url": "https://www.science.org/doi/10.1126/science.287.5455.973h",
+      "doi_or_identifier": "10.1126/science.287.5455.973h",
+      "publication_date": "2000-02-11",
+      "date_investigated": "2026-12-31",
+      "reproduction": "open the notice DOI; quoted text is in the notice body",
+      "evidence_files": [
+        "team-work/team-a2/report.md"
+      ],
+      "alternative_explanations": [
+        "Ordinary scientific self-correction of an attribution error."
+      ],
+      "official_correction": "https://doi.org/10.1126/science.287.5455.973h"
+    },
+    {
+      "id": "NASA-PUB-008",
+      "team": "A2",
+      "title": "J. Chem. Phys. 1990: two papers with the same title, authors, affiliations and reference count (32) in two issues of the same volume",
+      "status": "SUPPORTED",
+      "issue_class": "duplicate publication (unexplained)",
+      "confidence": "MEDIUM",
+      "description": "10.1063/1.457895 (JCP 92(5) 3000-3004, 1990-03-01) and 10.1063/1.458297 (JCP 92(11) 6599-6603, 1990-06-01), both 'Theoretical study of the radiative lifetime of the A 1-Pi-u state of C2', same four authors in the same order, same affiliations (Polyatomics Research Institute; NASA Ames Research Center), identical Crossref reference count (32 references each). No correction, erratum or retraction relation on either DOI; no external notice located (PubPeer returned HTTP 403 so it could not be searched). Reference counts and bibliographic fields re-verified by the lead agent.",
+      "source_url": "https://api.crossref.org/works/10.1063/1.457895",
+      "doi_or_identifier": "10.1063/1.457895; 10.1063/1.458297; 10.1063/1.452347; 10.1063/1.457413",
+      "publication_date": "1990-03-01",
+      "date_investigated": "2026-12-31",
+      "reproduction": "python3 team-work/team-a2/duplicate_scan.py team-work/team-a2/crossref_sample.jsonl 0.85",
+      "evidence_files": [
+        "team-work/team-a2/report.md",
+        "team-work/team-a2/crossref_sample_duplicate_hits.json"
+      ],
+      "alternative_explanations": [
+        "Legitimate sequel ruled out (no 'II'/'Part 2'); erratum ruled out (no relation); meeting abstract ruled out (full-length articles). A publisher deposit error (one manuscript registered twice) is not excluded: the two full texts were not compared."
+      ],
+      "official_correction": "none located"
+    },
+    {
+      "id": "NASA-PUB-009",
+      "team": "A2",
+      "title": "Duplicate-title scan of 1,400 works: 9 high-similarity pairs, 7 explained, 2 escalated",
+      "status": "NO ISSUE FOUND",
+      "issue_class": "no issue in the remainder of the sample",
+      "confidence": "LOW",
+      "description": "200 NASA-ROR works from OpenAlex (19,900 pairs, 0 hits) and 1,200 works from Crossref query.affiliation=NASA (719,400 pairs, 9 hits at Jaccard >= 0.85). Of the 9, six are explained by markers title similarity cannot see (1-page meeting abstracts, a 1-page discussion, an erratum pair, '. II' sequels); 1 is unresolved; 2 are NASA-PUB-008. OpenAlex pagination stopped at 200 of 30,600 works (HTTP 401, shared daily budget).",
+      "source_url": "https://api.crossref.org/works?query.affiliation=NASA&rows=100&cursor=*",
+      "doi_or_identifier": "n/a (sample query)",
+      "publication_date": "",
+      "date_investigated": "2026-12-31",
+      "reproduction": "python3 team-work/team-a2/duplicate_scan.py team-work/team-a2/openalex_sample.jsonl 0.85",
+      "evidence_files": [
+        "team-work/team-a2/openalex_sample.jsonl",
+        "team-work/team-a2/crossref_sample.jsonl"
+      ],
+      "alternative_explanations": [
+        "Low statistical power: a 200-work sample cannot exclude a low duplicate rate. The null is reported with its sample size, not as a population result."
+      ],
+      "official_correction": "n/a"
+    },
+    {
+      "id": "NASA-PUB-010",
+      "team": "A",
+      "title": "Correction-flag sample: 1 of 20 highly cited NASA-ROR works carries a correction; 3 of the 20 appear misattributed to NASA",
+      "status": "SUPPORTED",
+      "issue_class": "index coverage and precision",
+      "confidence": "MEDIUM",
+      "description": "Of the 20 most-cited non-retracted works under NASA's ROR record, 1 carries a Crossref correction relation (10.1073/pnas.1222463110 -> 10.1073/pnas.1600146113). Three of the 20 (a 1973 sleepiness scale, a serum albumin review, a lung ultrasound paper) have no plausible NASA authorship, indicating the NASA-ROR corpus contains attribution error as well as recall error.",
+      "source_url": "https://api.openalex.org/works?filter=is_retracted:false,institutions.ror:027ka1x80&sort=cited_by_count:desc&per_page=20",
+      "doi_or_identifier": "n/a (sample query)",
+      "publication_date": "",
+      "date_investigated": "2026-12-31",
+      "reproduction": "re-run the query and check updated-by/relation fields per DOI",
+      "evidence_files": [
+        "team-work/team-a/sample20_check.json"
+      ],
+      "alternative_explanations": [
+        "1/20 is a sample of the most-cited, ageing works, not a correction rate for NASA output."
+      ],
+      "official_correction": "n/a"
+    },
+    {
+      "id": "NASA-IMG-001",
+      "team": "lead+B",
+      "title": "Perceptual-hash scan of 706 NASA Image Library records: 19 candidate pairs, 0 unexplained",
+      "status": "NO ISSUE FOUND",
+      "issue_class": "no unexplained duplication",
+      "confidence": "MEDIUM",
+      "description": "706 metadata records from 15 fixed API queries; 706/706 thumbnails hashed (64-bit dhash and ahash); 248,865 pairs compared; 19 pairs within hamming <= 6 on both hashes. Caption review of all 19 shows documented false-colour pairs, annotated variants, base images inside declared composites, map products from one GRAIL dataset, Voyager illustrations, logo variants, one byte-identical duplicate record, one identical re-host, and dark-frame collisions. No pair describes two different observations presented as one. Threshold dependence, from Team E's independent 256-bit aHash + histogram recomputation of the same 706 thumbnails: 31 pairs at hamming <= 8 of 256 bits, 93 at <= 16, 296 at a selectivity matched to the audit's 6/64; 18 of the audit's 19 pairs are recovered at matched selectivity. Every new pair inspected was a template-layout or dark-frame collision. The count '19' is a threshold artefact, not a stable number; the null result (0 unexplained) is what the two methods agree on.",
+      "source_url": "https://images-api.nasa.gov/search",
+      "doi_or_identifier": "nasa_ids in analysis/image-analysis/duplicate_candidates.csv",
+      "publication_date": "",
+      "date_investigated": "2026-12-31",
+      "reproduction": "python3 scripts/download_sources.py && python3 scripts/detect_duplicate_images.py",
+      "evidence_files": [
+        "analysis/image-analysis/duplicate_candidates.csv",
+        "analysis/image-analysis/summary.json",
+        "screenshots/image_pairs_montage_1.png",
+        "team-work/team-e/report.md"
+      ],
+      "alternative_explanations": [
+        "Same photograph re-hosted in multiple albums; documented false-colour processing; base image reused inside a composite; low-information dark frames colliding. All were confirmed from captions; 4 pairs were inspected with vision."
+      ],
+      "official_correction": "n/a"
+    },
+    {
+      "id": "NASA-IMG-002",
+      "team": "lead",
+      "title": "Four hash-neighbour pairs visually inspected: three are dark-frame false positives, one is a same-image re-host",
+      "status": "DISPROVEN",
+      "issue_class": "false positive mechanism",
+      "confidence": "HIGH",
+      "description": "Vision inspection of the montage: PIA01590/PIA01591 are two different faces of Mars from one Hubble session; PIA09231 (Jupiter) vs PIA11512 (Rhea) are unrelated bodies; PIA06610 (Saturn ring arc) vs iss036e033491 (ISS Earth photograph) are unrelated; Artemis logo vs an SDO eclipse image are unrelated. All four arise because an 8x8 hash discards spatial detail and these frames are a single bright object on black. The Crab Nebula pair (PIA03606 vs GSFC_20171208_Archive_e002159) is the same Hubble image under two records (dhash distance 0, ahash 0).",
+      "source_url": "https://images-assets.nasa.gov/image/PIA03606/PIA03606~thumb.jpg",
+      "doi_or_identifier": "PIA01590; PIA01591; PIA09231; PIA11512; PIA06610; iss036e033491; PIA03606; GSFC_20171208_Archive_e002159",
+      "publication_date": "",
+      "date_investigated": "2026-12-31",
+      "reproduction": "python3 scripts/detect_duplicate_images.py; montage in screenshots/image_pairs_montage_1.png",
+      "evidence_files": [
+        "screenshots/image_pairs_montage_1.png"
+      ],
+      "alternative_explanations": [
+        "Hash collision from low-information (mostly black) frames. Confirmed by visual inspection. This is why hash output is treated as leads only."
+      ],
+      "official_correction": "n/a"
+    },
+    {
+      "id": "NASA-IMG-003",
+      "team": "lead",
+      "title": "Same Hubble Crab Nebula image hosted under a JPL record (2005) and a GSFC archive record (2017) with different captions",
+      "status": "NO ISSUE FOUND",
+      "issue_class": "re-hosting without cross-reference",
+      "confidence": "HIGH",
+      "description": "PIA03606 (JPL, 2005-12-01, 24-exposure Hubble image) and GSFC_20171208_Archive_e002159 (GSFC archive pipeline, 2017-12-08, caption describes the 1054 supernova) are the same picture: dhash and ahash both distance 0, thumbnail bytes differ (different JPEG encoding). Legitimate re-hosting; the two captions credit different things.",
+      "source_url": "https://images-api.nasa.gov/search?q=crab%20nebula",
+      "doi_or_identifier": "PIA03606; GSFC_20171208_Archive_e002159",
+      "publication_date": "2005-12-01",
+      "date_investigated": "2026-12-31",
+      "reproduction": "python3 scripts/detect_duplicate_images.py; see duplicate_candidates.csv row PIA03606~GSFC_20171208_Archive_e002159",
+      "evidence_files": [
+        "analysis/image-analysis/duplicate_candidates.csv"
+      ],
+      "alternative_explanations": [
+        "NASA's media guidelines permit reuse of NASA imagery; duplicate records are a cataloguing property, not an integrity failure."
+      ],
+      "official_correction": "n/a"
+    },
+    {
+      "id": "NASA-IMG-004",
+      "team": "B",
+      "title": "'NASA reused the same clouds' in the 2002 Blue Marble: duplication is real and was disclosed by NASA in 2011",
+      "status": "DISPROVEN",
+      "issue_class": "false accusation (documented processing)",
+      "confidence": "HIGH",
+      "description": "NASA Earth Observatory blog 'Crafting the Blue Marble' (2011-10-06, by the image's creator) states: 'In the existing cloud map some people have noticed a few repeating features that appear photoshopped. They are. There are gaps between orbits near the equator, and there's no way to fill them with real data.' Quote re-read by the lead agent. The narrow claim (duplication) is true; the implied accusation (undisclosed manipulation) is disproven.",
+      "source_url": "https://science.nasa.gov/blogs/earth-matters/2011/10/06/crafting-the-blue-marble/",
+      "doi_or_identifier": "",
+      "publication_date": "2011-10-06",
+      "date_investigated": "2026-12-31",
+      "reproduction": "open the URL and search for 'They are.'",
+      "evidence_files": [
+        "team-work/team-b/report.md"
+      ],
+      "alternative_explanations": [
+        "Orbital gaps near the equator cannot be filled with real data; the creator disclosed this."
+      ],
+      "official_correction": "https://science.nasa.gov/blogs/earth-matters/2011/10/06/crafting-the-blue-marble/"
+    },
+    {
+      "id": "NASA-IMG-005",
+      "team": "B",
+      "title": "'Pluto images are composites presented as single photographs': captions disclose the compositing",
+      "status": "DISPROVEN",
+      "issue_class": "false accusation (disclosed processing)",
+      "confidence": "HIGH",
+      "description": "NASA 'Pluto and Charon in Natural Color' (2015-07-24) states: 'Pluto and Charon are shown in a composite of natural-color images... Images from the Long Range Reconnaissance Imager (LORRI) were combined with color data from the Ralph instrument'. Quote re-read by the lead agent. Team B also quotes 'A Blue Farewell' (2023) and PIA19705 disclosing mosaicking and deconvolution.",
+      "source_url": "https://www.nasa.gov/image-article/pluto-charon-natural-color/",
+      "doi_or_identifier": "",
+      "publication_date": "2015-07-24",
+      "date_investigated": "2026-12-31",
+      "reproduction": "open the URL; the disclosure is in the caption body",
+      "evidence_files": [
+        "team-work/team-b/report.md"
+      ],
+      "alternative_explanations": [
+        "Standard planetary-imaging practice: panchromatic detail plus lower-resolution colour."
+      ],
+      "official_correction": "n/a"
+    },
+    {
+      "id": "NASA-IMG-006",
+      "team": "B",
+      "title": "Apollo 'studio' photograph: NASA captions place the frame in a training simulation on Earth",
+      "status": "DISPROVEN",
+      "issue_class": "false accusation (misattributed image)",
+      "confidence": "HIGH",
+      "description": "PIA24297 'Armstrong and Rock Box' is captioned as an Apollo 11 lunar-surface simulation training exercise taken 1969-04-18 in Building 9, Manned Spacecraft Center, Houston. Sibling records S69-32245 and others repeat 'training exercise in Building 9'. The frame was never captioned as a lunar surface photograph.",
+      "source_url": "https://images-api.nasa.gov/search?q=Armstrong%20and%20Rock%20Box",
+      "doi_or_identifier": "PIA24297; S69-32245",
+      "publication_date": "1969-04-18",
+      "date_investigated": "2026-12-31",
+      "reproduction": "query images-api.nasa.gov for PIA24297 and read the description",
+      "evidence_files": [
+        "team-work/team-b/report.md"
+      ],
+      "alternative_explanations": [
+        "Archival training image detached from its caption."
+      ],
+      "official_correction": "n/a"
+    },
+    {
+      "id": "NASA-IMG-007",
+      "team": "B",
+      "title": "Provenance strength: PDS labels carry instrument, millisecond start/stop, exposure and checksum; images.nasa.gov records do not",
+      "status": "SUPPORTED",
+      "issue_class": "provenance design difference",
+      "confidence": "HIGH",
+      "description": "A PDS3 CTX label (MRO) carries INSTRUMENT_NAME, START_TIME/STOP_TIME to 0.001 s, LINE_EXPOSURE_DURATION and CHECKSUM. The images-api search response exposes nasa_id, title, center, date_created, description, album and asset links only. In a 120-record sample, 62 had date_created at T00:00:00Z (day-level) and 9 had a date_created year absent from their own description (e.g. PIA24297 date 2020-12-22 for a 1969 photograph).",
+      "source_url": "https://planetarydata.jpl.nasa.gov/img/data/mro/ctx/mrox_0001/data/CRU_000001_9999_XN_99N999W.IMG",
+      "doi_or_identifier": "PDS3 label; images-api.nasa.gov v1.22.0",
+      "publication_date": "",
+      "date_investigated": "2026-12-31",
+      "reproduction": "curl the PDS label URL and the images-api search endpoint; compare fields",
+      "evidence_files": [
+        "team-work/team-b/ctx_head.txt",
+        "team-work/team-b/image_metadata.jsonl"
+      ],
+      "alternative_explanations": [
+        "Two different systems: a public engagement image library versus a science archive with mandatory per-file MD5. Not an integrity failure; a known limitation for anyone verifying an images.nasa.gov file."
+      ],
+      "official_correction": "n/a"
+    },
+    {
+      "id": "NASA-IMG-008",
+      "team": "B",
+      "title": "Second image scan (120 records, RMSD used as a second filter): 33 candidates, 0 duplicates",
+      "status": "NO ISSUE FOUND",
+      "issue_class": "no unexplained duplication",
+      "confidence": "HIGH",
+      "description": "120 records across six queries, thumbnails hashed and compared with 32x32 grayscale RMSD. 0 byte-identical thumbnails; 4 near-identical pairs (RMSD < 0.06), none a duplicate; 12 similar; 17 low-information hash collisions. Independent of the lead's 706-record scan and consistent with it.",
+      "source_url": "https://images-api.nasa.gov/search",
+      "doi_or_identifier": "",
+      "publication_date": "",
+      "date_investigated": "2026-12-31",
+      "reproduction": "python3 team-work/team-b/image_hash_scan.py",
+      "evidence_files": [
+        "team-work/team-b/hash_pairs.json",
+        "team-work/team-b/pair_check.png"
+      ],
+      "alternative_explanations": [
+        "Dark-frame geometry dominates planetary and launch thumbnails, producing false candidates."
+      ],
+      "official_correction": "n/a"
+    },
+    {
+      "id": "NASA-NUM-001",
+      "team": "lead",
+      "title": "GISTEMP v4 published annual and seasonal columns reproduce from the published monthly values",
+      "status": "NO ISSUE FOUND",
+      "issue_class": "internal consistency check passed",
+      "confidence": "HIGH",
+      "description": "For the 1880-2026 Land-Ocean and Northern Hemisphere tables, the J-D column equals the mean of the 12 monthly values to within 0.01 degC in every complete year (GLB: 135 years exact, 11 at 0.01; NH: 129 exact, 17 at 0.01). Seasonal columns likewise reproduce to <= 0.01. The 0.01 deviations are the expected double-rounding artefact of averaging values already rounded to 0.01. One missing cell in each file (Dec 2026). Repeated-value counts (1,563 observed vs 1,507 expected if uniform on the 0.01 grid) are at chance level.",
+      "source_url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv",
+      "doi_or_identifier": "GISTEMP v4 LOTI",
+      "publication_date": "",
+      "date_investigated": "2026-12-31",
+      "reproduction": "python3 scripts/analyze_numerical_data.py",
+      "evidence_files": [
+        "analysis/numerical-analysis/gistemp_checks.json",
+        "data/nasa_raw/gistemp_LOTI_monthly.csv"
+      ],
+      "alternative_explanations": [
+        "Recomputation from unrounded values could in principle differ; a deviation larger than 0.01 in any year would have been a finding, and none occurred."
+      ],
+      "official_correction": "n/a"
+    },
+    {
+      "id": "NASA-NUM-002",
+      "team": "lead",
+      "title": "GISTEMP values were revised between June 2020 and December 2026: 876 of 1,685 overlapping cells changed, max 0.05 degC, trend unchanged to 3 decimal places",
+      "status": "SUPPORTED",
+      "issue_class": "documented data revision",
+      "confidence": "MEDIUM",
+      "description": "Archived copy (Wayback 2020-06-14) vs current file: 876/1,685 month cells changed; mean signed change -0.0034 degC; 637 down vs 239 up; max absolute 0.05. The 1880s decade is the most revised (116/120 cells, all downward). Linear trend 1880-2019 rose from 0.07453 to 0.07507 degC/decade (+0.0005). GISS documents on its Updates page that the tables are regenerated monthly and incorporate 'late reports and corrections for earlier months'. Team E's adversarial re-check: the 2020-06-14 snapshot refetches byte-identical to the local copy (sha256 f66217f0...08b14e); the trend recomputes as 0.07450 -> 0.07510 degC/decade (+0.0006) on the printed J-D column; and the documented update log for 2020-2026 lists specific station exclusions rather than a systematic 1880s downward shift, so 'documented routine practice' is supported at the level of policy, not for this specific 1880s block. Confidence lowered to MEDIUM for that reason; the arithmetic is HIGH confidence.",
+      "source_url": "http://web.archive.org/web/20200614161802/https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv",
+      "doi_or_identifier": "GISTEMP v4 LOTI; Wayback snapshot 20200614161802",
+      "publication_date": "2020-06-14",
+      "date_investigated": "2026-12-31",
+      "reproduction": "python3 scripts/analyze_numerical_data.py --wayback-year 2020 && python3 scripts/gistemp_revision_direction.py",
+      "evidence_files": [
+        "analysis/numerical-analysis/gistemp_revision_diff.csv",
+        "analysis/numerical-analysis/gistemp_revision_direction.json"
+      ],
+      "alternative_explanations": [
+        "Documented, routine revision policy: https://data.giss.nasa.gov/gistemp/updates_v4/ states the tables incorporate late reports and corrections. The revision moved historical values down, raising the trend by 0.0005-0.0006 degC/decade. Residual: the dated log entries do not itemise the 1880s shift."
+      ],
+      "official_correction": "https://data.giss.nasa.gov/gistemp/updates_v4/"
+    },
+    {
+      "id": "NASA-NUM-003",
+      "team": "C",
+      "title": "data.nasa.gov CKAN, 600-dataset title-ordered sample: 567/600 records expose zero resources; 133/320 resources mislabelled BIN; 23 duplicate dataset pairs",
+      "status": "CONFIRMED",
+      "issue_class": "catalogue metadata defect",
+      "confidence": "MEDIUM",
+      "description": "600 of 36,438 CKAN datasets (3 pages of 200, title-sorted): 567 have no resources; the 320 resources all have null size; 133 of 320 are declared BIN/octet-stream while linking to HTML pages; CKAN 'modified' is null for all 600 (the date exists only in harvested extras). 23 normalised-title duplicate pairs, 21 of which are the same PDS data set harvested twice under two identifier spellings. Format-vs-extension conflicts: 0/320; future or pre-1990 dates: 0/600; missing organisation or licence field: 0/600.",
+      "source_url": "https://data.nasa.gov/api/3/action/package_search?rows=200&sort=title%20asc",
+      "doi_or_identifier": "data.nasa.gov CKAN, 36,438 datasets (2026-12-31)",
+      "publication_date": "",
+      "date_investigated": "2026-12-31",
+      "reproduction": "python3 team-work/team-c/fetch_catalog.py; python3 team-work/team-c/link_check.py",
+      "evidence_files": [
+        "team-work/team-c/report.md",
+        "team-work/team-c/resources_sample.csv",
+        "team-work/team-c/link_results.csv"
+      ],
+      "alternative_explanations": [
+        "Metadata-only harvest of PDS records rather than data loss: the underlying PDS collections exist. Sample is title-ordered and dominated by two harvest streams (DNG Legacy Data, Science Discovery Engine), so the rate is not a catalogue-wide estimate."
+      ],
+      "official_correction": "none located"
+    },
+    {
+      "id": "NASA-NUM-004",
+      "team": "C",
+      "title": "RapidScat companion table (revtime.csv) has no header, no column names and no units",
+      "status": "UNRESOLVED",
+      "issue_class": "documentation gap",
+      "confidence": "MEDIUM",
+      "description": "PODAAC file revtime.csv (911,908 bytes, sha256 5dd9727003aff0e5e2b19aaaa734059f33e6a0b6fbf856a8d5dacfaaede67698, 10,757 data lines) has five comma-separated columns and no header; the fourth column ranges -179.968 to 179.980 and steps about -23.6 per 91.8-minute orbit, consistent with orbital phase in degrees. The dataset notes and companion technical note do not define the columns.",
+      "source_url": "https://archive.podaac.earthdata.nasa.gov/podaac-ops-cumulus-docs/rapidscat/open/L2A/docs/revtime.csv",
+      "doi_or_identifier": "CKAN e3d25e6c-6511-4c2f-bf8d-9254671b9125",
+      "publication_date": "",
+      "date_investigated": "2026-12-31",
+      "reproduction": "download the CSV; sha256 as above; inspect first lines",
+      "evidence_files": [
+        "team-work/team-c/downloads/"
+      ],
+      "alternative_explanations": [
+        "Units may be documented elsewhere; the finding is a documentation gap, not a demonstrated unit error."
+      ],
+      "official_correction": "none located"
+    },
+    {
+      "id": "NASA-NUM-005",
+      "team": "C",
+      "title": "Link check of all 320 resource URLs in the 600-dataset sample: 237 resolve, 8 are gone (2.5 %), 43 access-restricted",
+      "status": "CONFIRMED",
+      "issue_class": "catalogue maintenance",
+      "confidence": "MEDIUM",
+      "description": "HEAD/GET checks with 20 s timeout and 1 req/s pacing: 237 HTTP 200, 43 HTTP 401/403 (access-restricted, re-tested with a browser user agent), 14 timeouts, 8 HTTP 404/410, 6 ftp/ftps not checked, 5 connection/TLS errors, 3 HTTP 5xx, 4 HTTP 444. A 404 today does not prove a deletion: it records a URL that did not resolve from one host at one instant.",
+      "source_url": "https://data.nasa.gov/api/3/action/package_search?rows=200&sort=title%20asc",
+      "doi_or_identifier": "data.nasa.gov CKAN sample",
+      "publication_date": "",
+      "date_investigated": "2026-12-31",
+      "reproduction": "python3 team-work/team-c/link_check.py; results in team-work/team-c/link_results.csv",
+      "evidence_files": [
+        "team-work/team-c/link_results.csv",
+        "team-work/team-c/link_summary.json"
+      ],
+      "alternative_explanations": [
+        "Dead download URLs are routine in harvested catalogues; no evidence of intentional removal was found."
+      ],
+      "official_correction": "none located"
+    },
+    {
+      "id": "NASA-HIS-001",
+      "team": "D",
+      "title": "2 of 16 sampled NASA research URLs return 404 today; both are pre-2025 data.nasa.gov slugs whose datasets are still published",
+      "status": "DISPROVEN",
+      "issue_class": "portal migration",
+      "confidence": "HIGH",
+      "description": "Sample of 16 primary URLs across data.nasa.gov, PDS nodes, NTRS and Earth Observatory/Earthdata: 10 HTTP 200, 2 HTTP 404, 1 timeout, 3 blocked (NTRS unreachable from this host). Both 404s are Socrata-era data.nasa.gov slugs; the same datasets exist under new CKAN slugs (DLG dataset metadata_modified 2025-04-01; stream-flow dataset HTTP 200 with 8 resources). CDX shows the old URLs were 200 in 2024/early 2025 and 404 by April/May 2025. The defect is missing redirects, not removal.",
+      "source_url": "https://data.nasa.gov/dataset/1-100-000-scale-Digital-Line-Graphs-DLG-from-the-U/u6ay-ycgm",
+      "doi_or_identifier": "CKAN migration 2025",
+      "publication_date": "",
+      "date_investigated": "2026-12-31",
+      "reproduction": "python3 team-work/team-d/live_check.py; python3 team-work/team-d/build_csv.py",
+      "evidence_files": [
+        "team-work/team-d/wayback_sample.csv",
+        "team-work/team-d/live_raw.json"
+      ],
+      "alternative_explanations": [
+        "Content removal was the hypothesis; the successor records on the live portal refute it. One 2000-ESI slug's successor was not returned by the CKAN search API and remains unresolved."
+      ],
+      "official_correction": "n/a"
+    },
+    {
+      "id": "NASA-HIS-002",
+      "team": "D",
+      "title": "Two legacy NASA URLs redirect to non-equivalent pages (Earth Observatory deep link to index; MODIS NRT to a VIIRS flood page)",
+      "status": "CONFIRMED",
+      "issue_class": "redirect defect",
+      "confidence": "MEDIUM",
+      "description": "earthobservatory.nasa.gov/global-maps/MY1DMM_CHLORA/MOD_LSTAD_M now 301s to the Global Maps index, not to the equivalent product page; topic-equivalent pages exist and return 200. A legacy MODIS near-real-time path resolves through two hops to a VIIRS global flood products page. Older Earth Observatory content is preserved in the archive (CDX captures 2025-05-26).",
+      "source_url": "https://earthobservatory.nasa.gov/global-maps/MY1DMM_CHLORA/MOD_LSTAD_M",
+      "doi_or_identifier": "",
+      "publication_date": "",
+      "date_investigated": "2026-12-31",
+      "reproduction": "see team-work/team-d/drift_raw.json and snapshots/",
+      "evidence_files": [
+        "team-work/team-d/drift_raw.json",
+        "team-work/team-d/snapshots/"
+      ],
+      "alternative_explanations": [
+        "CMS migration in progress; impact is broken deep links rather than lost data. Whether the MODIS NRT content was superseded or dropped is UNRESOLVED."
+      ],
+      "official_correction": "none located"
+    },
+    {
+      "id": "NASA-HIS-003",
+      "team": "D",
+      "title": "Dataset retirements observed are announced in dated notices with named successors",
+      "status": "NO ISSUE FOUND",
+      "issue_class": "documented retirement",
+      "confidence": "MEDIUM",
+      "description": "SWOT Version C retired 2026-12-01 with a Version D replacement time series (notice published 2026-11-17); GHRC DAAC maintains a retired-dataset list and states the DOI and landing page persist indefinitely; PDS Imaging Node announces Image Atlas 3 decommissioning on 2026-08-20 with redirection to Atlas v4. NASA Earthdata defines 'Deprecated' and 'Superseded' life-cycle terms.",
+      "source_url": "https://www.earthdata.nasa.gov/centers/ghrc-daac/retired-datasets",
+      "doi_or_identifier": "",
+      "publication_date": "2026-11-17",
+      "date_investigated": "2026-12-31",
+      "reproduction": "open the notices listed in team-work/team-d/report.md section 5",
+      "evidence_files": [
+        "team-work/team-d/report.md"
+      ],
+      "alternative_explanations": [
+        "Retirements are normal operational decisions and are documented. Note the GHRC caveat that older versions are retained case-by-case and some are restricted by provider request."
+      ],
+      "official_correction": "n/a"
+    },
+    {
+      "id": "NASA-HIS-004",
+      "team": "D",
+      "title": "SEDAC data moved to Harvard Dataverse after the CIESIN management contract ended (2025)",
+      "status": "NO ISSUE FOUND",
+      "issue_class": "custodian transition",
+      "confidence": "MEDIUM",
+      "description": "University of Washington CSDE news (2025-10-16) states SEDAC data are now available via a CIESIN subcollection on Harvard Dataverse and that SEDAC was managed by CIESIN from 1998 to 2025. The Dataverse page returned an HTTP 202 bot challenge to this client and has two archive captures.",
+      "source_url": "https://csde.washington.edu/news-events/new-finding-nasas-data-from-socioeconomic-data-and-applications-center-sedac-moved-to-harvard/",
+      "doi_or_identifier": "",
+      "publication_date": "2025-10-16",
+      "date_investigated": "2026-12-31",
+      "reproduction": "open the URL; check https://dataverse.harvard.edu/dataverse/CIESIN",
+      "evidence_files": [
+        "team-work/team-d/report.md"
+      ],
+      "alternative_explanations": [
+        "A contract transition, documented by the receiving institution. Not verified directly on Dataverse because of a bot challenge."
+      ],
+      "official_correction": "n/a"
+    },
+    {
+      "id": "NASA-PUB-011",
+      "team": "A2",
+      "title": "J. Chem. Phys. 1987/1989: same title and authors as a second pair, but different reference counts (50 vs 28)",
+      "status": "UNRESOLVED",
+      "issue_class": "duplicate title, different text",
+      "confidence": "LOW",
+      "description": "10.1063/1.452347 (JCP 86(12) 6992-6999, 1987-06-15, 50 references) and 10.1063/1.457413 (JCP 91(10) 5953-5959, 1989-11-15, 28 references), both 'Theoretical study of the dipole moment function of OH(X 2-Pi)', same three authors (Langhoff, Bauschlicher, Taylor) and affiliations (ELORET; NASA Ames). The reference counts (verified in Crossref by the lead agent) show the two papers are not the same text, so a revised or extended treatment reusing the title is a plausible benign explanation; no notice of any kind was located. Flagged for a reader with the full texts, not as a duplicate-publication finding.",
+      "source_url": "https://api.crossref.org/works/10.1063/1.452347",
+      "doi_or_identifier": "10.1063/1.452347; 10.1063/1.457413",
+      "publication_date": "1987-06-15",
+      "date_investigated": "2026-12-31",
+      "reproduction": "python3 scripts/validate_dois.py --doi 10.1063/1.452347",
+      "evidence_files": [
+        "team-work/team-a2/report.md",
+        "team-work/team-e/report.md"
+      ],
+      "alternative_explanations": [
+        "Revised/extended paper reusing the same title (consistent with 50 vs 28 references). Not resolvable without the full texts."
+      ],
+      "official_correction": "none located"
+    }
+  ]
+}

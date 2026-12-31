@@ -1,0 +1,220 @@
+[
+ {
+  "doi": "10.1016/0034-4257(79)90013-0",
+  "cited": 14767,
+  "year": 1979,
+  "title": "Red and photographic infrared linear combinations for monitoring vegetation",
+  "oa_pull": [],
+  "cr_upd": [],
+  "cr_rel": [],
+  "cr_upd_to": []
+ },
+ {
+  "doi": "10.1016/s0034-4257(98)00031-5",
+  "cited": 8672,
+  "year": 1998,
+  "title": "AERONET\u2014A Federated Instrument Network and Data Archive for Aerosol Characterization",
+  "oa_pull": [],
+  "cr_upd": [],
+  "cr_rel": [
+   "has-part",
+   "is-referenced-by"
+  ],
+  "cr_upd_to": []
+ },
+ {
+  "doi": "10.1175/jhm560.1",
+  "cited": 7256,
+  "year": 2007,
+  "title": "The TRMM Multisatellite Precipitation Analysis (TMPA): Quasi-Global, Multiyear, Combined-Sensor Precipitation Estimates at Fine Scales",
+  "oa_pull": [],
+  "cr_upd": [],
+  "cr_rel": [
+   "is-referenced-by",
+   "has-part"
+  ],
+  "cr_upd_to": []
+ },
+ {
+  "doi": "10.1088/0067-0049/182/2/543",
+  "cited": 6097,
+  "year": 2009,
+  "title": "THE SEVENTH DATA RELEASE OF THE SLOAN DIGITAL SKY SURVEY",
+  "oa_pull": [],
+  "cr_upd": [],
+  "cr_rel": [],
+  "cr_upd_to": []
+ },
+ {
+  "doi": "10.3847/2041-8213/aa91c9",
+  "cited": 5604,
+  "year": 2017,
+  "title": "Multi-messenger Observations of a Binary Neutron Star Merger",
+  "oa_pull": [],
+  "cr_upd": [],
+  "cr_rel": [],
+  "cr_upd_to": []
+ },
+ {
+  "doi": "10.1175/1525-7541(2003)004<1147:tvgpcp>2.0.co;2",
+  "cited": 5491,
+  "year": 2003,
+  "title": "The Version-2 Global Precipitation Climatology Project (GPCP) Monthly Precipitation Analysis (1979\u2013Present)",
+  "oa_pull": [],
+  "cr_upd": [],
+  "cr_rel": [
+   "references"
+  ],
+  "cr_upd_to": []
+ },
+ {
+  "doi": "10.1038/nature01333",
+  "cited": 5471,
+  "year": 2003,
+  "title": "Fingerprints of global warming on wild animals and plants",
+  "oa_pull": [],
+  "cr_upd": [],
+  "cr_rel": [],
+  "cr_upd_to": []
+ },
+ {
+  "doi": "10.1109/jproc.2010.2043918",
+  "cited": 4301,
+  "year": 2010,
+  "title": "The Soil Moisture Active Passive (SMAP) Mission",
+  "oa_pull": [],
+  "cr_upd": [],
+  "cr_rel": [],
+  "cr_upd_to": []
+ },
+ {
+  "doi": "10.1111/j.1466-8238.2010.00584.x",
+  "cited": 3984,
+  "year": 2010,
+  "title": "Status and distribution of mangrove forests of the world using earth observation satellite data",
+  "oa_pull": [],
+  "cr_upd": [],
+  "cr_rel": [
+   "is-referenced-by"
+  ],
+  "cr_upd_to": []
+ },
+ {
+  "doi": "10.1038/386698a0",
+  "cited": 3958,
+  "year": 1997,
+  "title": "Increased plant growth in the northern high latitudes from 1981 to 1991",
+  "oa_pull": [],
+  "cr_upd": [],
+  "cr_rel": [],
+  "cr_upd_to": []
+ },
+ {
+  "doi": "10.1016/j.rse.2009.01.007",
+  "cited": 3844,
+  "year": 2009,
+  "title": "Summary of current radiometric calibration coefficients for Landsat MSS, TM, ETM+, and EO-1 ALI sensors",
+  "oa_pull": [],
+  "cr_upd": [],
+  "cr_rel": [],
+  "cr_upd_to": []
+ },
+ {
+  "doi": "10.1016/s0065-3233(08)60640-3",
+  "cited": 3651,
+  "year": 1994,
+  "title": "Structure of Serum Albumin",
+  "oa_pull": [],
+  "cr_upd": [],
+  "cr_rel": [],
+  "cr_upd_to": []
+ },
+ {
+  "doi": "10.1007/s00134-026-08487-2",
+  "cited": 3497,
+  "year": 2012,
+  "title": "International evidence-based recommendations for point-of-care lung ultrasound",
+  "oa_pull": [],
+  "cr_upd": [],
+  "cr_rel": [],
+  "cr_upd_to": []
+ },
+ {
+  "doi": "10.1080/01431168608948945",
+  "cited": 3361,
+  "year": 1986,
+  "title": "Characteristics of maximum-value composite images from temporal AVHRR data",
+  "oa_pull": [],
+  "cr_upd": [],
+  "cr_rel": [],
+  "cr_upd_to": []
+ },
+ {
+  "doi": "10.1175/bams-d-13-00164.1",
+  "cited": 3040,
+  "year": 2013,
+  "title": "The Global Precipitation Measurement Mission",
+  "oa_pull": [],
+  "cr_upd": [],
+  "cr_rel": [],
+  "cr_upd_to": []
+ },
+ {
+  "doi": "10.1029/92jd01517",
+  "cited": 2959,
+  "year": 1992,
+  "title": "GPS meteorology: Remote sensing of atmospheric water vapor using the global positioning system",
+  "oa_pull": [],
+  "cr_upd": [],
+  "cr_rel": [],
+  "cr_upd_to": []
+ },
+ {
+  "doi": "10.1006/icar.1993.1010",
+  "cited": 2915,
+  "year": 1993,
+  "title": "Habitable Zones around Main Sequence Stars",
+  "oa_pull": [],
+  "cr_upd": [],
+  "cr_rel": [],
+  "cr_upd_to": []
+ },
+ {
+  "doi": "10.1641/0006-3568(2004)054[0547:acsmog]2.0.co;2",
+  "cited": 2899,
+  "year": 2004,
+  "title": "A Continuous Satellite-Derived Measure of Global Terrestrial Primary Production",
+  "oa_pull": [],
+  "cr_upd": [],
+  "cr_rel": [
+   "has-part"
+  ],
+  "cr_upd_to": []
+ },
+ {
+  "doi": "10.1111/j.1469-8986.1973.tb00801.x",
+  "cited": 2883,
+  "year": 1973,
+  "title": "Quantification of Sleepiness: A New Approach",
+  "oa_pull": [],
+  "cr_upd": [],
+  "cr_rel": [],
+  "cr_upd_to": []
+ },
+ {
+  "doi": "10.1073/pnas.1222463110",
+  "cited": 2849,
+  "year": 2013,
+  "title": "Assessing agricultural risks of climate change in the 21st century in a global gridded crop model intercomparison",
+  "oa_pull": [],
+  "cr_upd": [
+   [
+    "10.1073/pnas.1600146113",
+    "correction",
+    "publisher"
+   ]
+  ],
+  "cr_rel": [],
+  "cr_upd_to": []
+ }
+]

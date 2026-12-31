@@ -1,0 +1,127 @@
+{
+ "https://data.nasa.gov/dataset/nasa-shuttle-radar-topography-mission-united-states-1-arc-second": {
+  "status": 200,
+  "final": "https://data.nasa.gov/dataset/nasa-shuttle-radar-topography-mission-united-states-1-arc-second",
+  "chain": [],
+  "len": 60877,
+  "file": "snapshots/live_00.html"
+ },
+ "https://data.nasa.gov/dataset/1-100-000-scale-Digital-Line-Graphs-DLG-from-the-U/u6ay-ycgm": {
+  "status": 404,
+  "final": "https://data.nasa.gov/dataset/1-100-000-scale-Digital-Line-Graphs-DLG-from-the-U/u6ay-ycgm",
+  "chain": [],
+  "len": 21229,
+  "file": "snapshots/live_01.html"
+ },
+ "https://data.nasa.gov/dataset/2000-Pilot-Environmental-Sustainability-Index-ESI-/jrh2-c33b": {
+  "status": "ERR",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='data.nasa.gov', port=443): Max retries exceeded with url: /dataset/2000-Pilot-Environmental-Sustainability-Index-ESI-/jrh2-c"
+ },
+ "https://data.nasa.gov/dataset/15-Minute-Stream-Flow-Data-USGS-FIFE-/e7ip-zg6c": {
+  "status": "ERR",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='data.nasa.gov', port=443): Max retries exceeded with url: /dataset/15-Minute-Stream-Flow-Data-USGS-FIFE-/e7ip-zg6c (Caused b"
+ },
+ "https://data.nasa.gov/": {
+  "status": 200,
+  "final": "https://data.nasa.gov/",
+  "chain": [],
+  "len": 43360,
+  "file": "snapshots/live_04.html"
+ },
+ "https://pds.nasa.gov/": {
+  "status": 200,
+  "final": "https://pds.nasa.gov/",
+  "chain": [],
+  "len": 62987,
+  "file": "snapshots/live_05.html"
+ },
+ "https://pds-geosciences.wustl.edu/": {
+  "status": 200,
+  "final": "https://pds-geosciences.wustl.edu/",
+  "chain": [],
+  "len": 23037,
+  "file": "snapshots/live_06.html"
+ },
+ "https://pds-imaging.jpl.nasa.gov/": {
+  "status": 200,
+  "final": "https://pds-imaging.jpl.nasa.gov/",
+  "chain": [],
+  "len": 35054,
+  "file": "snapshots/live_07.html"
+ },
+ "https://ntrs.nasa.gov/citations/19760012056": {
+  "status": "BLOCKED",
+  "error": "host unreachable from this container (curl exit 28/000 timeout); per task instruction not retried live"
+ },
+ "https://ntrs.nasa.gov/citations/20150002092": {
+  "status": "BLOCKED",
+  "error": "host unreachable from this container (curl exit 28/000 timeout); per task instruction not retried live"
+ },
+ "https://ntrs.nasa.gov/": {
+  "status": "BLOCKED",
+  "error": "host unreachable from this container (curl exit 28/000 timeout); per task instruction not retried live"
+ },
+ "https://earthobservatory.nasa.gov/global-maps": {
+  "status": 200,
+  "final": "https://science.nasa.gov/earth/earth-observatory/global-maps/",
+  "chain": [
+   [
+    301,
+    "https://science.nasa.gov/earth/earth-observatory/global-maps"
+   ],
+   [
+    301,
+    "https://science.nasa.gov/earth/earth-observatory/global-maps/"
+   ]
+  ],
+  "len": 350692,
+  "file": "snapshots/live_11.html"
+ },
+ "https://earthobservatory.nasa.gov/global-maps/MY1DMM_CHLORA/MOD_LSTAD_M": {
+  "status": 200,
+  "final": "https://science.nasa.gov/earth/earth-observatory/",
+  "chain": [
+   [
+    301,
+    "https://science.nasa.gov/earth/earth-observatory/"
+   ]
+  ],
+  "len": 328076,
+  "file": "snapshots/live_12.html"
+ },
+ "https://science.nasa.gov/earth/earth-observatory/global-maps/": {
+  "status": 200,
+  "final": "https://science.nasa.gov/earth/earth-observatory/global-maps/",
+  "chain": [],
+  "len": 350692,
+  "file": "snapshots/live_13.html"
+ },
+ "https://earthdata.nasa.gov/": {
+  "status": 200,
+  "final": "https://www.earthdata.nasa.gov/",
+  "chain": [
+   [
+    302,
+    "https://www.earthdata.nasa.gov/"
+   ]
+  ],
+  "len": 183131,
+  "file": "snapshots/live_14.html"
+ },
+ "https://earthdata.nasa.gov/earth-observation-data/near-real-time/download-nrt-data/modis-nrt": {
+  "status": 200,
+  "final": "https://www.earthdata.nasa.gov/data/instruments/viirs/near-real-time-data/nrt-global-flood-products",
+  "chain": [
+   [
+    302,
+    "https://www.earthdata.nasa.gov/earth-observation-data/near-real-time/download-nrt-data/modis-nrt"
+   ],
+   [
+    301,
+    "/data/instruments/viirs/near-real-time-data/nrt-global-flood-products"
+   ]
+  ],
+  "len": 163953,
+  "file": "snapshots/live_15.html"
+ }
+}

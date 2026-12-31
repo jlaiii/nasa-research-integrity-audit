@@ -1,0 +1,317 @@
+NASA GUIDELINES FOR 
+PROMOTING SCIENTIFIC AND 
+RESEARCH INTEGRITY
+
+June 2018
+
+National Aeronautics and Space Administration          
+Office of the Chief Scientist
+
+---
+
+## TABLE OF CONTENTS
+
+**TABLE OF CONTENTS**
+**COMMONLY USED ABBREVIATIONS AND ACRONYMS**
+**INTRODUCTION**
+**PURPOSE AND SCOPE**
+**ROLES AND RESPONSIBILITIES**
+**NASA AS A RESEARCH INSTITUTION**
+**HIRING PRACTICES**
+**ETHICAL CONDUCT OF RESEARCH**
+HUMAN TEST SUBJECT PROTECTION
+ANIMAL WELFARE
+**SCIENTIFIC MISCONDUCT**
+**WHISTLEBLOWER PROTECTION**
+**CONFLICTS OF INTEREST**
+**PUBLICATION POLICIES AND PUBLIC ACCESSIBILITY**
+**NASA AS A FUNDER OF RESEARCH**
+**FUNDING AND PROPOSAL POLICIES**
+PEER REVIEW
+DIRECTED RESEARCH
+CONFLICTS OF INTEREST
+RESEARCH MISCONDUCT
+FRAUD, WASTE AND ABUSE
+**PUBLICATION POLICIES**
+**USE OF FEDERAL ADVISORY COMMITTEES**
+
+**1**
+**2**
+**2**
+**3**
+**3**
+**5**
+**5**
+**5**
+5
+6
+**6**
+**6**
+ERROR! BOOKMARK NOT DEFINED.
+**7**
+**7**
+**7**
+8
+8
+8
+9
+9
+**9**
+**9**
+
+**FAC MEMBERSHIP 10**
+**FEDERAL ADVISORY COMMITTEE REPORTS, RECOMMENDATIONS, AND PRODUCTS 10**
+
+**PUBLIC COMMUNICATION OF RESEARCH RESULTS**
+**PUBLICATION AND COMMUNICATION OF RESEARCH RESULTS**
+
+**11**
+**11**
+
+**RESOLUTION OF DISPUTES IN THE PUBLICATION DISSEMINATION PROCESS 12**
+
+**MEDIA POLICIES**
+**RESOLUTION OF DISPUTES RELATED TO MEDIA RELEASE**
+
+**12**
+**12**
+
+**PROFESSIONAL DEVELOPMENT OF NASA SCIENTISTS AND ENGINEERS 13**
+
+**RELEVANT DOCUMENTS, LINKS AND CONTACT POINTS**
+
+**13**
+
+---
+
+# NASA Guidelines for Promoting Scientific and Research Integrity
+
+**NATIONAL AERONAUTICS AND SPACE ADMINISTRATION**
+**OFFICE OF THE CHIEF SCIENTIST**
+
+## COMMONLY USED ABBREVIATIONS AND ACRONYMS
+
+AWA Animal Welfare Assurance
+
+CFR Code of Federal Regulations
+
+FAC Federal Advisory Committee
+
+FACA Federal Advisory Committee Act
+
+FAR Federal Acquisition Regulation
+
+GSA General Services Administration
+
+HRP Human Research Program
+
+IPA Intergovernmental Personnel Act
+
+IRB Institutional Review Board
+
+MDAA Mission Directorate Associate Administrator
+
+MSO Mission Support Office
+
+NASA National Aeronautics and Space Administration
+
+NIH National Institutes of Health
+
+NPD NASA Policy Directive
+
+NPR NASA Procedural Requirements
+
+OA Office of Audits (Office of the Inspector General)
+
+OC Office of Counsel (Office of the Inspector General)
+
+OCS Office of the Chief Scientist
+
+OI Office of Investigations (Office of the Inspector General)
+
+OIG Office of the Inspector General
+
+OLAW Office of Laboratory Animal Welfare
+
+OSTP Office of Science and Technology Policy
+
+P.L. Public Law
+
+SBIR Small Business Innovation Research
+
+SPD Science Mission Directorate Policy Document
+
+STI Scientific and Technical Information
+
+STTR Small Business Technology Transfer
+
+U.S.C. United States Code
+
+## INTRODUCTION
+
+The National Aeronautics and Space Administration (NASA) seeks to explore and expand human knowledge of 
+the Earth, solar system, and universe and to enable the development of aeronautical and space exploration 
+systems.  NASA’s ability to achieve these purposes depends on the integrity of the research and technology 
+activities the agency conducts and supports.  The NASA workforce—as well as all external entities who review proposals for or receive NASA funding—must maintain the highest standards of scientific integrity.  These 
+responsibilities include selecting the most meritorious research activities through open and fair competition, peer 
+review and other appropriate merit review processes, and avoidance of actual and perceived conflicts of 
+interest; avoiding fabrication, falsification, or plagiarism in proposing, performing, or reviewing research, or in 
+reporting research results; openly sharing results and methods not subject to classification or privacy standards; 
+disclosing assumptions and biases in sharing and applying scientific information and data; and acting honestly 
+and transparently in using and serving on advisory committees and in engaging in professional development 
+activities.
+
+### Purpose and Scope
+
+NASA has a long history of supporting scientific and research integrity across its technical disciplines and 
+programs.  Multiple NASA Policy Directives (NPDs) and NASA Procedural Requirements (NPRs) as well as 
+Federal laws, regulations, and directives address these various aspects of research integrity.  As technologies 
+change and relevant issues arise, policies are often revised or are added to complement and supplement 
+existing policies in order to foster honesty and transparency in professional and research conduct.  NASA is 
+committed to continuously evaluating, assessing, upholding and enhancing its policies to maintain the highest 
+standard of scientific integrity, now and in the future.
+
+This guidebook provides an overarching summary of existing policies, activities, and guiding principles for 
+scientific and research integrity with which NASA’s workforce and affiliates (such as grantees) must conform.  
+This document addresses NASA’s obligations as both a research institution, host laboratory in space, and 
+as a funder of research, NASA’s use of federal advisory committees, NASA’s public communication of 
+research results, and professional development of NASA’s workforce.  This guidebook is intended to provide 
+a single resource for NASA researchers, NASA research program administrators and project managers,
+external entities who use NASA research facilities, NASA’s present and future funding recipients under 
+research or technical projects, evaluators of NASA research proposals, NASA advisory committee members, 
+NASA communications specialists, and members of the general public so that they can understand NASA’s 
+commitment to and expectations for scientific and integrity.
+
+This document covers a variety of aspects of scientific integrity. While we have organized this document 
+into five key dimensions of scientific and research integrity, many of NASA’s scientific and research integrity 
+policies address more than one of the key areas identified above and thus appear in multiple sections of 
+the guidebook.
+
+### Roles and Responsibilities
+
+The **Office of the Chief Scientist (OCS)** holds the broad responsibility for ensuring the culture of scientific 
+and research integrity at NASA. The OCS compiles, coordinates, and codifies (in the case of <u>NASA Policy</u> 
+<u>Directive 1920, Scientific Integrity)</u> relevant NASA policy and guidance in regards to scientific integrity for 
+research conducted and used by NASA or research at NASA facilities. The OCS performs all research 
+integrity related duties not specifically delegated to non-OCS NASA agency officials. Non-OCS NASA 
+officials are delegated with research integrity functions through <u>NASA Policy Directive 1920</u> at NASA, or 
+other Federal or NASA laws, regulations and directives.
+
+The NASA Chief Scientist is responsible for leading an internal review, once every three years, to ensure 
+that NASA has appropriate research integrity standards in place.  The OCS also develops, maintains, and 
+makes publically available this reference handbook that explains: (1) NASA’s research integrity policies,
+
+---
+
+(2) protocols and processes used by NASA to ensure research integrity, and (3) relevant research integrity 
+resources to draw upon.
+
+The OCS also works with NASA’s Mission Directorate Associate Administrators, NASA Center Directors, the 
+Jet Propulsion Laboratory Director, and the heads of other NASA offices to ensure that the entire NASA 
+workforce—including civil servant employees, contractors, and affiliated agents (affiliated with grantee 
+institutions) who conduct research for and with NASA and in/on NASA facilities —are informed of NASA’s 
+research integrity policies and protocols.
+
+External researchers and external subject matter experts can serve as proposal reviewers for NASA, and 
+can also be recipients of NASA research funding.  The OCS is responsible for identifying any apparent 
+conflicts between the research integrity policies of these external institutions, and applicable Federal and 
+NASA laws, regulations and directives.  The OCS then must communicate these identified conflicts to the 
+Office of the General Counsel to ensure that they are properly addressed and actively managed by the 
+appropriate mission directorate official.
+
+**NASA's Mission Directorate Associate Administrators (MDAAs)** and **Center Directors (CD)** have
+
+responsibility for the technical, scientific, and programmatic accuracy of all information that is related to 
+their respective programs and released by NASA. Each MDAA and CD must also designate a point of 
+contact who handles—at least initially—issues related to research integrity within that Mission Directorate 
+or Center. This individual may then reach out to other research integrity-oriented resources either in that 
+Mission Directorate or Center, or elsewhere in NASA, to help resolve the issue.
+
+The MDAAs and CDs are responsible for developing and maintaining the processes that assure that the 
+
+[... middle omitted — see footer ...]
+
+https://energy.gov/sites/prod/files/2015/07/f25/faca41CFRParts101_6_102_3_0.pdf
+
+40) 14 CFR 1213, Release of Information to News and Information Media, 
+https://www.gpo.gov/fdsys/granule/CFR-1999-title14-vol5/CFR-1999-title14-vol5-part1213
+
+41) NPD 2230.1, Research Data and Publication Access, 
+https://nodis3.gsfc.nasa.gov/displayDir.cfm?Internal_ID=N_PD_2230_0001_&page_name=main
+
+42) NPD 1001.0, NASA Strategic Plan, 
+https://nodis3.gsfc.nasa.gov/displayDir.cfm?t=NPD&c=1001&s=0A
+
+43) NASA Publications Guide for Authors (NASA/SP-2015-7602/REV 2), 
+https://ntrs.nasa.gov/search.jsp?R=20150013303
+
+44) 18 U.S.C. § 208, Acts affecting a personal financial interest, 
+https://www.gpo.gov/fdsys/pkg/USCODE-2012-title18/html/USCODE-2012-title18-partI-chap11-
+<u>sec208.htm</u>
+
+45) Agency-wide memorandum dated July 26, 2011, Regarding Professional Service, 
+http://www.spaceref.com/news/viewsr.html?pid=38104
+
+46) 5 CFR 2635.204(d) Exceptions to the prohibition for acceptance of certain gifts, http://www.ecfr.gov/cgi-bin/text-idx?tpl=/ecfrbrowse/Title05/5cfr2635_main_02.tpl
+
+47) NASA Scientific and Technical Information (STI) Report Series, https://www.sti.nasa.gov/
+
+48) NASA Conflicts of Interest and Confidentiality Self Certification for NASA Peer Reviewers who are 
+Federal Government Employees Form, 
+https://www.nasa.gov/sites/default/files/atoms/files/ocs_website_-_self_certification_form_cs.pdf
+
+### USEFUL LINKS
+
+1) Review of Federal Agency Policies on Scientific Integrity, 
+https://www.ida.org/idamedia/Corporate/Files/Publications/STPIPubs/2016/D-8305.ashx
+
+2) Centers for Disease Control Guidance on Scientific Integrity, 
+https://www.cdc.gov/od/science/integrity/index.htm
+
+3) National Institute of Health Policies and Procedures for Promoting Research Integrity, 
+https://grants.nih.gov/policy/research_integrity/index.htm
+
+4) US Department of Agriculture Scientific Integrity and Research Misconduct Policies, 
+https://www.usda.gov/our-agency/staff-offices/office-chief-scientist-ocs/scientific-integrity-and-
+<u>research-misconduct</u>
+
+5) US Environmental Protection Agency Scientific Integrity Policy, https://www.epa.gov/osa/basic-
+<u>information-about-scientific-integrity</u>
+
+6) US Department of Health and Human Services, Policies and Principles for Assuring Scientific Integrity, 
+https://www.hhs.gov/sites/default/files/open/pres-actions/scientifc-integrity-principles-12-19-
+<u>11.pdf</u>
+
+### CONTACT POINTS
+
+Louis Barbier, Associate Chief Scientist
+
+Office of the Chief Scientist
+
+web:  https://www.nasa.gov/offices/ocs/index.html
+
+e-mail:  <u>Louis.M.Barbier@nasa.gov</u>
+
+phone: (202) 358-1421
+
+Office of the General Counsel, Ethics Program
+
+web:  https://www.nasa.gov/offices/ogc/general_law/ethics_resources_page.html,
+
+e-mail:  <u>ethicsteam@hq.nasa.gov</u>
+
+phone: (202) 358-0550
+
+Office of Inspector General
+
+Whistleblower Protection Ombudsman
+
+web:  https://oig.nasa.gov/whistleblower.html
+
+e-mail: <u>HQ-OIG-Counsel@mail.nasa.gov</u>
+
+──────── [TRUNCATED] ────────
+Showing 8,990 chars (head) + 2,977 chars (tail) of 50,368 total clean characters.
+Full text saved to: /root/.hermes/profiles/dossier/cache/web/science.nasa.gov-817d9bdbfb.md
+To read the omitted middle: read_file path="/root/.hermes/profiles/dossier/cache/web/science.nasa.gov-817d9bdbfb.md" offset=231 limit=200  (the file is the complete page; raise/lower offset to page through it).
+─────────────────────────────

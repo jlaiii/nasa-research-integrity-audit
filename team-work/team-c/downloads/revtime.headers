@@ -1,0 +1,45 @@
+HTTP/2 303 
+content-type: application/json
+content-length: 0
+location: https://deotb6e7tfubr.cloudfront.net/s3-edaf5da92e0ce48fb61175c28b67e95d/podaac-ops-cumulus-docs.s3.us-west-2.amazonaws.com/rapidscat/open/L2A/docs/revtime.csv?A-userid=None&Expires=1798736191&Signature=t69KSd62vgrFb-lE0eYgdsaKYk3v1-2pbcm4UFk87k2L16P4ki2GHU7nmB5hZzywahoAKZy5yJaUw1H6ao6JWzShur~uznCqsnIKDufNHzRa8zLbDFzMNtmGdLL9vw4cbX4vEbBjFmCVp-kBbmLNKYMmPm6YNE42bUvCkiAE3g6INu~dH1KMq4gECoTOkcrbxN1gcS5dkuIm969u5EexGR2fsUWVzIwVJLcSWb2lz17HEmSA5D0F3R5V3OOXKtPvocCjGWhY1dmSia6cetROCrREupogb0bRrfFuetkpYwoucW2sxu8BagZ7TGubw4e7vM0CysqS9gcOZmoU6miZvg__&Key-Pair-Id=K27G2HI09JKPW7
+date: Thu, 31 Dec 2026 15:56:31 GMT
+x-amzn-remapped-date: Thu, 31 Dec 2026 15:56:31 GMT
+x-amzn-requestid: a50581da-af98-4c80-93a7-f7472b609ce3
+x-amzn-remapped-x-amzn-requestid: 00684af9-390e-4524-bcb5-37b29480b9d7
+x-xss-protection: 1; mode=block
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-amzn-remapped-content-length: 0
+x-frame-options: SAMEORIGIN
+x-amzn-remapped-connection: keep-alive
+x-request-id: ae434a7a-b4d6-4a1d-b8c0-50a547e54132
+x-amz-apigw-id: JQgvcFJFvHcEYXQ=
+cache-control: private, max-age=3540
+x-amzn-remapped-server: Server
+x-content-type-options: nosniff
+x-amzn-trace-id: Root=1-6b367b2f-4f0112ca1e57aa475959f105;Parent=1224573de1b7daf8;Sampled=0;Lineage=1:5251b743:0
+x-amzn-remapped-x-forwarded-for: 65.75.202.18, 15.158.216.67
+x-cache: Miss from cloudfront
+via: 1.1 7cbc0a3bbd6fdffd951aba2405878348.cloudfront.net (CloudFront)
+x-amz-cf-pop: DFW59-P5
+x-amz-cf-id: pkfZCPEgN9l8PfNfmKbTtINdF4zdseYyF2MSX0c7jVR0Oj-iNzS8eQ==
+
+HTTP/2 200 
+content-type: text/csv
+content-length: 911908
+x-amz-request-id: BW93D78DQYVZ3XP6
+x-amz-id-2: bSMGeKt2g1jRTIFL+qYc03kOK2uoETdwdo52olQQCC2DInI8VF0Uigz5YAeNsA2VSous43BBx7s=
+accept-ranges: bytes
+date: Thu, 31 Dec 2026 15:56:31 GMT
+server: AmazonS3
+last-modified: Thu, 13 Apr 2023 03:23:42 GMT
+etag: "04362d407a13cb86d1aa80854a97dc1a"
+x-amz-server-side-encryption: AES256
+x-cache: Miss from cloudfront
+via: 1.1 d00a098a259b01a2877604066018afca.cloudfront.net (CloudFront)
+x-amz-cf-pop: DFW59-P5
+x-amz-cf-id: NPurq29UfQbpp6IKLrQODDGyts9S-f2p58lcqRtcjvIdXgVZSy95Ow==
+x-xss-protection: 1; mode=block
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+

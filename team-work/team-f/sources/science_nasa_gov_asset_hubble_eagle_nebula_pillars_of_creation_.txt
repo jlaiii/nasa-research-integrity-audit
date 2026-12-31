@@ -1,0 +1,40 @@
+1 min read
+
+# Eagle Nebula ‘Pillars of Creation’
+
+![Eagle Nebula 'Pillars of Creation'](https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/nebulae/emission/STScI-01EVT1KKAFJAP21ZQTE56GWAXS.png?w=2000&h=960&fit=clip)
+
+To kick off Hubble's 25th year in orbit, astronomers used the venerable telescope to revisit one of its most iconic subjects, the so-called "Pillars of Creation" in the Eagle Nebula (M16). Three towers of gas and dust, standing light-years tall, are giving birth to new stars, buried within their dusty spires.
+
+The pillars became famous after Hubble first imaged them in 1995 using the Wide-Field Planetary Camera 2. The features were observed again in late 2014 with that instrument' more advanced replacement, the Wide Field Camera 3. With its higher resolution, the new camera provides a sharper view of the pillars and also presents a wider vista, showing the base of the pillars and more of the region surrounding them.
+
+In addition, the new observations captured a portrait of the pillars in infrared light, as well as in visible light. The longer wavelengths of infrared light pass more easily through the dusty environs, allowing us to see more of the wispy details and the stars normally hidden inside or behind the pillars when viewed in visible light.
+
+By comparing Hubble's original image of the pillars to the new one, astronomers also noticed changes in a jet-like feature shooting away from one of the newborn stars within the pillars. The jet grew 60 billion miles longer in the time between observations, suggesting material in the jet was traveling at a speed of about 450,000 miles per hour.
+
+Such observations of the details and changes in the pillars of the Eagle Nebula, and of observations near and far throughout the universe, have been made possible by Hubble’s viewpoint beyond Earth's atmosphere, by its technical upgrades over the years, and the longevity of its career.
+
+**Constellation:** Serpens
+
+**Distance:** 6,500 light-years (2,000 parsecs)
+
+**Instrument:** WFC3/UVIS
+
+**Image Filters:** F502N ([O III]), F657N (Hα + [N II]), F673N ([S II])
+
+- Object Name
+  Object NameA name or catalog number that astronomers use to identify an astronomical object.
+
+  M16, Eagle Nebula, NGC 6611
+- Release Date
+
+  January 5, 2015
+- Credit
+
+## Details
+
+Last Updated
+
+Aug 17, 2025
+
+Contact

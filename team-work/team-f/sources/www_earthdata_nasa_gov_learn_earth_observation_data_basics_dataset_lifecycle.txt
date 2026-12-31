@@ -1,0 +1,29 @@
+# Dataset Lifecycle
+The Collection Progress element of the dataset lifecycle in the Common Metadata Repository ( [CMR](https://www.earthdata.nasa.gov/about/esdis/eosdis/cmr "Common Metadata Repository (CMR)") ) describes the production status of the dataset with a controlled vocabulary.
+
+...
+
+## Learn
+[Web Unification: Optimizing Your Access to NASA Earth Science Data](https://www.earthdata.nasa.gov/learn/webinars/web-unification-optimizing-your-access-nasa-earth-science-data)
+Learn about updates taking place on the public facing Earthdata website in October 2024, including a preview of the website prototype and a review of the project timeline.
+Webinar
+Aug. 29, 2024
+
+...
+
+[This map of NASA GES DISC user locations demonstrates the global usage of NASA's satellite remote-sensing data for earth science](https://www.earthdata.nasa.gov/learn/data-in-action/spanning-globe-bring-data-users-wide-variety-nasa-earth-science-data)
+[Spanning the Globe to Bring Data Users a Wide Variety of NASA Earth Science Data](https://www.earthdata.nasa.gov/learn/data-in-action/spanning-globe-bring-data-users-wide-variety-nasa-earth-science-data)
+
+...
+
+## News
+[The Metadata Mission: How the ARC Project's Legacy Enriches Earth Science Data](https://www.earthdata.nasa.gov/news/blog/metadata-mission-how-arc-projects-legacy-enriches-earth-science-data)
+
+...
+
+[The Future of NASA Earth Science Data Processing](https://www.earthdata.nasa.gov/news/feature-articles/future-nasa-earth-science-data-processing)
+
+...
+
+[Earthdata graphic identifier on top of satellite image of Earth](https://www.earthdata.nasa.gov/news/updated-guide-producers-earth-science-data)
+[Updated Guide for Producers of Earth Science Data](https://www.earthdata.nasa.gov/news/updated-guide-producers-earth-science-data)

@@ -1,0 +1,45 @@
+# Images and Media
+**The NASA Insignia, Logotype, identifiers, and imagery are not in the public domain. The use of the Insignia, Logotype and NASA identifiers is protected by law, and imagery is made available for use consistent with [Media Usage Guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/)** .
+
+## **NASA Images and Media Usage Guidelines**
+NASA content – images, audio, video, and media files used in the rendition of 3-dimensional models, such as texture maps and polygon data in any format – generally are not subject to copyright in the United States. You may use this material for educational or informational purposes, including photo collections, textbooks, public exhibits, computer graphical simulations and Internet Web pages.
+
+...
+
+### COMMERCIAL USE
+For commercial use of NASA’s images, intellectual property, emblems, or logos on merchandise or products refer to the [Merchandise Guidelines and Approvals](https://www.nasa.gov/nasa-brand-center/merchandise-approvals/) page.
+
+...
+
+### Non-Fungible Tokens (NFTs) and Cryptocurrency
+As a U.S. government agency, NASA makes its imagery and video publicly available for educational and information purposes, however, since NFTs are, in essence, digital tokens owned by someone as a “one of a kind” digital asset, NASA doesn’t wish for its materials to be used for these purposes.
+
+...
+
+### IMAGE ACCESS
+NASA has extensive [image](http://images.nasa.gov/) and [video](https://www.youtube.com/NASA) galleries online, including [historic images](http://images.nasa.gov/) , [current missions](http://images.nasa.gov/) , [astronomy pictures](http://photojournal.jpl.nasa.gov/) , [Earth images](https://visibleearth.nasa.gov/) and ways to [search for NASA images](http://nasasearch.nasa.gov/search/images?affiliate=nasa&query=) .
+
+...
+
+[](https://www.nasa.gov/wp-content/uploads/2019/07/108-ksc-69p-3253-copy.jpg) Engineers within the Launch Control Center’s Firing Room 1 monitor on overall test of the Apollo 11 space vehicle. JoAnn Morgan can be found near the center of the third row.
+NASA
+
+...
+
+## Image and Media Resources
+NASA’s multimedia resources can be found online [here](https://www.nasa.gov/multimedia/) .
+Below are a condensed list of image, video, audio, data and 3d asset resources.
+
+...
+
+### Data
+* [data.nasa.gov](http://data.nasa.gov/)
+* [Planetary Data System](https://pds.nasa.gov/)
+* [NASA’s Physical Oceanography Distributed Active Archive Center](https://www.earthdata.nasa.gov/eosdis/daacs/podaac)
+
+...
+
+## Additional Guidance
+### Brand Guidelines
+Guidance for use of NASA's Insignia (the "Meatball"), Logotype (the "Worm") and other supporting graphics.
+[Brand Guidelines](https://www.nasa.gov/nasa-brand-center/brand-guidelines/)

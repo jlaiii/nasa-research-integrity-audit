@@ -1,0 +1,35 @@
+# GISS Surface Temperature Analysis (GISTEMP)
+## Frequently Asked Questions (FAQ)
+### Basic Terminology
+For a more detailed discussion of that topic, please see ["The Elusive Absolute Temperature"](https://data.giss.nasa.gov/gistemp/faq/abs_temp.html) .
+
+...
+
+### The GISS Surface Temperature Analysis
+(Note: The NOAA analysis was formerly performed by the National Climatic Data Center, or NCDC.
+In spring 2015, NCDC was merged with two other data centers to form NCEI.)
+
+...
+
+**Q.** _How accurate are the GISS results (tables, graphs)?_
+**A.** The GISS results are estimates based on the available data. Hence it is important to determine the uncertainty of these results. A [**new uncertainty web site**](https://data.giss.nasa.gov/gistemp/uncertainty) has been created and a paper published that deals with that problem.
+
+...
+
+Rather, these differences are dominated by the inclusion of appropriate homogeneity corrections for non-climatic discontinuities made in GHCN v3.2 which span a range of negative and positive values depending on the regional analysis. The impact of all the adjustments can be substantial for some stations and regions, but is small in the global means. These changes occurred in 2011 and 2012 and were documented at that time.
+
+...
+
+### Temperature estimates derived from Satellite Data using AIRS
+**Q.** _What does the AIRS instrument suite do?_
+**A.** AIRS, the Atmospheric Infrared Sounder on NASA's Aqua satellite instrument suite measures infrared radiation from the atmosphere and turns these measurements into the quantities of temperature, humidity and cloudiness.
+
+...
+
+### Communication
+**Q.** _Can I re-use GISTEMP graphics elsewhere?_
+Graphics from these GISTEMP pages are subject to NASA [Image and Media guidance](https://www.nasa.gov/nasa-brand-center/images-and-media/) .
+Per those guidelines, graphics you may create using the website tools here do not require
+permission for you to use elsewhere, but acknowledgment of their source should be given.
+Please credit "NASA's Goddard Institute for Space Studies" or, if space is limited,
+"NASA GISS/GISTEMP".

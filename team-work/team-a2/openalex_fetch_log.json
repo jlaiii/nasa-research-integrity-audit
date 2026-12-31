@@ -1,0 +1,11 @@
+{
+ "ror": "027ka1x80",
+ "filter": "institutions.ror:027ka1x80",
+ "per_page": 200,
+ "sort": "cited_by_count:desc",
+ "meta_count": 30600,
+ "pages_this_run": 1,
+ "works_total": 200,
+ "next_cursor": "Ils2MDYsIDEwMC4wLCA2MDYsICdodHRwczovL29wZW5hbGV4Lm9yZy9XMTk3MjY2NDk1MyddICAjIGxlYW4gZm9sZGVkIg==",
+ "last_run_utc": "2026-12-31T15:53:49Z"
+}

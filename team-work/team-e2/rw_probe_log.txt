@@ -1,0 +1,30 @@
+TEAM E2 — external-source probe log (2026-12-31, UTC)
+Retraction Watch / Crossref / PubPeer / Cambridge Core / NODIS / OIG / eCFR reachability, with status codes.
+
+1. retractiondatabase.org/RetractionSearch.aspx   -> curl: (47) Maximum (50) redirects followed (302 loop);
+   extractor returned only the search-form shell. Search UI is JS/form-driven: NOT SCRIPTABLE.
+2. http://retractiondatabase.org/                  -> HTTP 200, 330 bytes (landing stub).
+3. retractionwatch.com/?s=NASA+Langley             -> curl 403; via extractor: HTTP 200, page text "Nothing Found".
+4. retractionwatch.com/?s=Langhoff|Davami|NASA+retraction -> extractor: HTTP 403 from origin (blocked, not empty).
+5. retractionwatch.com/retraction-watch-database-user-guide/ -> OK (updated 23 Oct 2024); states best use is the download,
+   "thanks to the acquisition of the database by Crossref".
+6. gitlab.com/crossref/retraction-watch-data/-/raw/main/retraction_watch.csv -> HTTP 200, 69,347,399 bytes, 75,108 records.
+   Saved outside the workspace at $SCRATCH/rw.csv (scratch copy, pruned after 24h idle).
+7. pubpeer.com/api/v1/publications?dois=...       -> Cloudflare "Attention Required!" HTML.
+   pubpeer.com/api/v3/publications (POST dois=...) -> {"errors":{"devkey":["The devkey field is required."]},"status":"bad"}.
+   extractor on pubpeer.com/search?q=...          -> HTTP 429 (Firecrawl keyless rate limit). PubPeer: NOT QUERYABLE.
+8. api.crossref.org/works/{DOI} for 10.1017/jfm.2025.10905, 10.1017/jfm.2026.12151, 10.1063/1.457895,
+   10.1063/1.458297, 10.1063/1.452347, 10.1063/1.457413 -> 200 OK, 1.2 s spacing (no 429 this session).
+9. cambridge.org retraction landing page + notice PDF (S002211202612151Xa.pdf) + retracted article PDF -> OK.
+10. nodis3.gsfc.nasa.gov/displayDir.cfm?t=NPD&c=1920&s=1 -> OK, 12,212 chars (NPD 1920.1A).
+    nodis3.gsfc.nasa.gov/OPD_Docs/NAII_1920_1_.pdf -> OK, 124,360 clean chars (full handbook cached).
+11. ecfr.gov/current/title-14/chapter-V/part-1275 -> OK (14 CFR 1275, source 69 FR 42103).
+12. oig.nasa.gov/investigation-reports/ -> OK, 12 investigative summaries listed (2010-2020 dates, 2008-2020 cases).
+13. ntrs.nasa.gov/citations/19900038996 -> OK (C2 paper, one NTRS record only).
+14. Google Scholar: not reachable/programmatically queried this session.
+
+Counts derived from the RW CSV (strict NASA-instruction filter, word-boundary):
+ 15 records | 12 RetractionNature=Retraction on 12 unique DOIs | 3 Expression of concern on 3 DOIs
+ (2 of the 3 EoCs are the pre-retraction notice stage of 10.1126/science.1197258 and 10.1038/s41586-021-04376-4).
+ Loose substring filter would give 22 records / 18 DOIs; false positives come from 'Manasagangotri', 'Nasahara',
+ 'Nasaud', 'School of Jet Propulsion (BUAA)'.

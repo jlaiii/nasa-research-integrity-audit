@@ -1,0 +1,21 @@
+date,kind,event,source_id
+1990-06-01,e,Second Langhoff C2 paper with identical title/authors published,S9
+2000-02-11,e,Science retraction of 1993 solid-H2 detection (NASA Ames authors),S8
+2011-10-06,e,NASA blog acknowledges repeated cloud features in the Blue Marble,S16
+2025-04-01,e,data.nasa.gov DLG successor CKAN record modified,NASA-HIS-001
+2025-07-24,e,Science retracts 2010 arsenic-life paper,S32
+2026-06-02,e,JFM retraction notice registered (Crossref updated-by),S4
+2026-11-17,e,SWOT Version C retirement notice published,S22
+2026-12-01,e,SWOT Version C retired,S22
+2026-12-31,t,"Six lanes dispatched (A, A2, B, C, D, F)",
+2026-12-31,o,706 image metadata records fetched from images-api.nasa.gov,S14
+2026-12-31,o,"706 thumbnails hashed; 248,865 pairs; 19 candidates",NASA-IMG-001
+2026-12-31,o,GISTEMP consistency check: J-D reproduces to <=0.01 degC,S10
+2026-12-31,o,"GISTEMP revision vs 2020-06-14 archive: 876/1,685 cells changed, max 0.05",S13
+2026-12-31,o,OpenAlex: ROR filter 1 vs centre union 15 retracted works,S1
+2026-12-31,o,Crossref: 15/15 retracted records carry a retraction relation,S2
+2026-12-31,o,data.nasa.gov: 600-dataset sample; 567 zero-resource; 320 link checks (8 gone),S19
+2026-12-31,o,"Wayback/live check of 16 URLs: 2 live 404s, both migrations",NASA-HIS-001
+2026-12-31,o,10 cited DOIs validated against Crossref: 10/10 resolve,
+2026-12-31,o,Teams E and E2 dispatched for adversarial re-verification,
+2026-12-31,o,Public repo created and initial commit pushed,

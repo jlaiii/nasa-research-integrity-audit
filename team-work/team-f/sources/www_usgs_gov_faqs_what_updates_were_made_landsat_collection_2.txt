@@ -1,0 +1,38 @@
+# What updates were made in Landsat Collection 2?
+Landsat Collection 2 marks the second major reprocessing event of the USGS Landsat archive.
+
+...
+
+* Improved per-pixel geodetic accuracy by incorporating updated Landsat 8 ground control points (GCP) harmonized with the Europe’s Copernicus Sentinel-2 Ground Reference Image (GRI). A global inventory of scene-based [Level-2 data products](https://www.usgs.gov/landsat-missions/landsat-collection-2-level-2-science-products) (surface reflectance and surface temperature).
+
+...
+
+## Related
+### [Example of the Landsat 7 ETM+ Collection 2 level-2 science products](https://www.usgs.gov/media/images/example-landsat-7-etm-collection-2-level-2-science-products)
+[Core Science Systems Mission Area](https://www.usgs.gov/mission-areas/core-science-systems) , [Earth Resources Observation and Science (EROS) Center](https://www.usgs.gov/centers/eros) , [Landsat Missions](https://www.usgs.gov/landsat-missions)
+
+...
+
+### [Landsat Data in the Cloud](https://www.usgs.gov/media/videos/landsat-data-cloud)
+By
+[Earth Resources Observation and Science (EROS) Center](https://www.usgs.gov/centers/eros) , [Landsat Legacy](https://www.usgs.gov/landsat-legacy) , [Landsat Missions](https://www.usgs.gov/landsat-missions)
+
+...
+
+### [Landsat 9 Landsat 9](https://www.usgs.gov/publications/landsat-9)
+Landsat 9 is a partnership between the National Aeronautics and Space Administration and the U.S. Geological Survey that will continue the Landsat program’s critical role of repeat global observations for monitoring, understanding, and managing Earth’s natural resources. Since 1972, Landsat data have provided a unique resource for those who work in agriculture, geology, forestry...
+
+...
+
+### [Landsat Collections Landsat Collections](https://www.usgs.gov/publications/landsat-collections)
+In 2016, the U.S. Geological Survey reorganized the Landsat archive into a tiered collection structure, which ensures that Landsat Level-1 products provide a consistent archive of known data quality to support time-series analyses and data “stacking” while controlling continuous improvement of the archive and access to all data as they are acquired. Landsat Collection 1 required the...
+
+...
+
+FAQ
+[Landsat Collection 2 Level-1 and Level-2 examples](https://www.usgs.gov/faqs/how-do-landsat-collection-2-level-2-products-compare-products-collection-1)
+
+...
+
+### [Landsat Collections Landsat Collections](https://www.usgs.gov/publications/landsat-collections)
+In 2016, the U.S. Geological Survey reorganized the Landsat archive into a tiered collection structure, which ensures that Landsat Level-1 products provide a consistent archive of known data quality to support time-series analyses and data “stacking” while controlling continuous improvement of the archive and access to all data as they are acquired. Landsat Collection 1 required the...

@@ -1,0 +1,37 @@
+id,url,publisher,date,what_it_evidences,accessed,status,doi
+S1,"https://api.openalex.org/works?filter=is_retracted:true,institutions.ror:027ka1x80",OpenAlex,2026-12-31,NASA ROR retracted-work count = 1 (meta.count); the naive query,2026-12-31,verified,
+S2,https://api.openalex.org/works,OpenAlex,2026-12-31,Centre-union retracted count = 15 over 13 NASA institution ids; resolution of every id logged,2026-12-31,verified,
+S3,https://api.crossref.org/works/10.1126/science.1197258,Crossref,2025-07-24,"Retracted-title record for the 2010 arsenic-life paper; retraction notice dated 2025-07-24, EoC 2011-06-03",2026-12-31,verified,10.1126/science.1197258
+S4,https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/instabilities-in-separation-and-reattachment-induced-by-a-hypersonic-shockwaveboundarylayer-interaction-retraction/847C7F3299B9CFF868E37C920080E58D,Cambridge University Press / J. Fluid Mech.,2026-10-05,Retraction notice text: cited sources 'do not correspond to identifiable published works'; authors agree,2026-12-31,verified,10.1017/jfm.2026.12151
+S5,https://api.crossref.org/works/10.1038/s41586-021-03503-5,Crossref,2022-02-24,Evapotranspiration paper retracted by note 10.1038/s41586-022-04525-3,2026-12-31,verified,10.1038/s41586-021-03503-5
+S6,https://api.crossref.org/works/10.1038/s41586-021-04376-4,Crossref,2023-09-18,"CO2 airborne-fraction paper: EoC 2022-12-19, retraction note 2023-09-18",2026-12-31,verified,10.1038/s41586-021-04376-4
+S7,https://arc.aiaa.org/doi/10.2514/6.2018-1694.c1,AIAA,2019-02-06,Retraction notice page for a NASA Langley conference paper; notice body quote supplied by Team A2 (PDF returned 403 to a re-fetch),2026-12-31,partial,10.2514/6.2018-1694.c1
+S8,https://www.science.org/doi/10.1126/science.287.5455.973h,Science,2000-02-11,Full retraction text of the 1993 solid-H2 detection by NASA Ames authors,2026-12-31,verified,10.1126/science.287.5455.973h
+S9,https://api.crossref.org/works/10.1063/1.457895,Crossref,1990-03-01,"Identical title/authors/affiliations across two JCP issues (with 10.1063/1.458297, 10.1063/1.452347, 10.1063/1.457413); no update relation",2026-12-31,verified,10.1063/1.457895
+S10,https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv,NASA GISS,2026-12-31,"GISTEMP v4 LOTI monthly table, 1880-2026",2026-12-31,verified,
+S11,https://data.giss.nasa.gov/gistemp/,NASA GISS,2026-12-28,'updated about the 10th of every month ... incorporate ... late reports and corrections for earlier months',2026-12-31,verified,
+S12,https://data.giss.nasa.gov/gistemp/updates_v4/,NASA GISS,2026-06-10,Dated log of analysis updates and station-report exclusions,2026-12-31,verified,
+S13,http://web.archive.org/web/20200614161802/https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv,Internet Archive,2020-06-14,Archived copy of the GISTEMP table used for the revision diff,2026-12-31,verified,
+S14,https://images-api.nasa.gov/search,NASA Image and Video Library,2026-12-31,706 image metadata records from 15 fixed queries; API exposes no checksum or instrument field,2026-12-31,verified,
+S15,https://images-assets.nasa.gov/image/PIA03606/PIA03606~thumb.jpg,NASA,2005-12-01,Crab Nebula Hubble image; identical hash to GSFC_20171208_Archive_e002159,2026-12-31,verified,
+S16,https://science.nasa.gov/blogs/earth-matters/2011/10/06/crafting-the-blue-marble/,NASA Earth Observatory,2011-10-06,Creator states repeating cloud features 'are' photoshopped and why,2026-12-31,verified,
+S17,https://www.nasa.gov/image-article/pluto-charon-natural-color/,NASA,2015-07-24,Caption discloses composite of LORRI + Ralph colour data,2026-12-31,verified,
+S18,https://planetarydata.jpl.nasa.gov/img/data/mro/ctx/mrox_0001/data/CRU_000001_9999_XN_99N999W.IMG,NASA PDS (Imaging Node),2005-08-30,"PDS3 label fields: instrument, millisecond start/stop, exposure, CHECKSUM",2026-12-31,partial (fetch by Team B; not re-fetched by lead),
+S19,https://data.nasa.gov/api/3/action/package_search?rows=200&sort=title%20asc,NASA / CKAN,2026-12-31,"36,438 datasets total; 600-dataset sample, 567 with zero resources",2026-12-31,partial (Team C; artifact saved),
+S20,https://archive.podaac.earthdata.nasa.gov/podaac-ops-cumulus-docs/rapidscat/open/L2A/docs/revtime.csv,NASA PO.DAAC,,"Headerless 5-column table, no units",2026-12-31,partial (Team C),
+S21,https://www.earthdata.nasa.gov/centers/ghrc-daac/retired-datasets,NASA Earthdata,,"Retirement policy: DOI persists, landing page permanent",2026-12-31,partial (Team D),
+S22,https://www.earthdata.nasa.gov/data/alerts-outages/swot-version-d-reprocessing-complete-version-c-retired-december-1-2026,NASA Earthdata,2026-11-17,Dated retirement notice with successor version,2026-12-31,partial (Team D),
+S23,https://www.nasa.gov/research-archives-tools-research-archives/,NASA,,'NASA archives all science mission data products to ensure long-term usability',2026-12-31,partial (Team D),
+S24,https://nodis3.gsfc.nasa.gov/displayDir.cfm?t=NPD&c=1920&s=1,NASA,2023-12-06,NPD 1920.1A Scientific and Research Integrity directive,2026-12-31,partial (Team F),
+S25,https://science.nasa.gov/wp-content/uploads/2023/04/2018_07_NASA_Guidelines_for_Promoting_Scientific_and_Research_Integrity.pdf,NASA,2018-06,Allegations handled by NASA OIG under 14 CFR 1275,2026-12-31,partial (Team A2),
+S26,https://oig.nasa.gov/wp-content/uploads/2023/12/sar-2023-spring.pdf,NASA OIG,2023-04-28,"Semiannual report: NPD 1920.1A oversight, Centre Research Integrity Officers",2026-12-31,partial (Team A2),
+S27,https://hirise.lpl.arizona.edu/faq/,HiRISE / University of Arizona,,'False' colour explained; data gaps are transmission interruptions,2026-12-31,partial (Team F),
+S28,https://www.usgs.gov/faqs/what-landsat-7-etm-slc-data,USGS,,Landsat 7 SLC-off gaps documented from 2003-05-31,2026-12-31,partial (Team F),
+S29,https://envirodatagov.org/public-environmental-data-partners/,EDGI,2024-11,Preservation coalition formed Nov 2024; not evidence of removal,2026-12-31,partial (Team D),
+S30,https://csde.washington.edu/news-events/new-finding-nasas-data-from-socioeconomic-data-and-applications-center-sedac-moved-to-harvard/,Univ. of Washington CSDE,2025-10-16,SEDAC data moved to Harvard Dataverse; managed by CIESIN 1998-2025,2026-12-31,partial (Team D),
+S31,https://www.earthdata.nasa.gov/learn/earth-observation-data-basics/dataset-lifecycle,NASA Earthdata,,'Deprecated' and 'Superseded' definitions,2026-12-31,partial (Team D),
+S32,https://www.science.org/doi/10.1126/science.adu5488,Science,2025-07-24,Retraction notice for 10.1126/science.1197258; states no deliberate fraud or misconduct,2026-12-31,partial (notice text quoted by Team A; Crossref record verified),10.1126/science.adu5488
+S33,https://www.nature.com/articles/s41586-022-04525-3,Nature,2022-02-24,Retraction Note: arithmetic vs area-weighted mean,2026-12-31,partial (Team A),10.1038/s41586-022-04525-3
+S34,https://pmc.ncbi.nlm.nih.gov/articles/PMC11051091/,Life (MDPI),2024-03-26,Retraction of NASA-grant-funded (80NSSC18K1140) paper for calculation error,2026-12-31,partial (Team A2),10.3390/life14040439
+S35,https://www.earthdata.nasa.gov/data/alerts-outages/decommissioning-ecostress-version-1-data-products,NASA Earthdata,2025-08-28,ECOSTRESS v1 decommissioning notice with versioned DOIs,2026-12-31,partial (Team F),
+S36,https://images-api.nasa.gov/asset/GSFC_20171208_Archive_e000732,NASA,2026-12-31,Asset endpoint returns orig/thumb/metadata.json only; no checksum field,2026-12-31,partial (Team F),

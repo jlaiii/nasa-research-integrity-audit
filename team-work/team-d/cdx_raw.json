@@ -1,0 +1,260 @@
+[
+ {
+  "url": "https://data.nasa.gov/dataset/nasa-shuttle-radar-topography-mission-united-states-1-arc-second",
+  "domain": "data.nasa.gov",
+  "why": "current CKAN-era dataset slug (live portal)",
+  "cdx_status": 200,
+  "rows": 1,
+  "truncated": false,
+  "first_ts": "20260608055220",
+  "last_ts": "20260608055220",
+  "statuses": {
+   "200": "1"
+  },
+  "distinct_digests": 1
+ },
+ {
+  "url": "https://data.nasa.gov/dataset/1-100-000-scale-Digital-Line-Graphs-DLG-from-the-U/u6ay-ycgm",
+  "domain": "data.nasa.gov",
+  "why": "Socrata-era dataset slug w/ 4x4 id (pre-migration)",
+  "cdx_status": 200,
+  "rows": 3,
+  "truncated": false,
+  "first_ts": "20241025035101",
+  "last_ts": "20250430140701",
+  "statuses": {
+   "200": "2",
+   "404": "1"
+  },
+  "distinct_digests": 3
+ },
+ {
+  "url": "https://data.nasa.gov/dataset/2000-Pilot-Environmental-Sustainability-Index-ESI-/jrh2-c33b",
+  "domain": "data.nasa.gov",
+  "why": "Socrata-era dataset slug, 2020-era",
+  "cdx_status": 200,
+  "rows": 2,
+  "truncated": false,
+  "first_ts": "20250219180906",
+  "last_ts": "20250502085303",
+  "statuses": {
+   "200": "1",
+   "404": "1"
+  },
+  "distinct_digests": 2
+ },
+ {
+  "url": "https://data.nasa.gov/dataset/15-Minute-Stream-Flow-Data-USGS-FIFE-/e7ip-zg6c",
+  "domain": "data.nasa.gov",
+  "why": "Socrata-era dataset slug, captured 2025-01",
+  "cdx_status": 200,
+  "rows": 3,
+  "truncated": false,
+  "first_ts": "20250117024447",
+  "last_ts": "20250430233616",
+  "statuses": {
+   "200": "2",
+   "404": "1"
+  },
+  "distinct_digests": 3
+ },
+ {
+  "url": "https://data.nasa.gov/",
+  "domain": "data.nasa.gov",
+  "why": "portal home",
+  "cdx_status": 200,
+  "rows": 2000,
+  "truncated": true,
+  "first_ts": "20110820085036",
+  "last_ts": "20211007182139",
+  "statuses": {
+   "302": "1",
+   "200": "995",
+   "301": "176",
+   "-": "825",
+   "403": "1",
+   "503": "2"
+  },
+  "distinct_digests": 867
+ },
+ {
+  "url": "https://pds.nasa.gov/",
+  "domain": "pds.nasa.gov",
+  "why": "PDS root node",
+  "cdx_status": 200,
+  "rows": 2000,
+  "truncated": true,
+  "first_ts": "20051121173203",
+  "last_ts": "20231123084707",
+  "statuses": {
+   "200": "750",
+   "404": "1",
+   "-": "228",
+   "302": "181",
+   "301": "840"
+  },
+  "distinct_digests": 316
+ },
+ {
+  "url": "https://pds-geosciences.wustl.edu/",
+  "domain": "pds.nasa.gov node",
+  "why": "PDS Geosciences node",
+  "cdx_status": 200,
+  "rows": 777,
+  "truncated": false,
+  "first_ts": "20040319003955",
+  "last_ts": "20261208153907",
+  "statuses": {
+   "200": "629",
+   "302": "2",
+   "-": "43",
+   "301": "95",
+   "403": "8"
+  },
+  "distinct_digests": 377
+ },
+ {
+  "url": "https://pds-imaging.jpl.nasa.gov/",
+  "domain": "pds.nasa.gov node",
+  "why": "PDS Imaging node",
+  "cdx_status": 200,
+  "rows": 2000,
+  "truncated": true,
+  "first_ts": "20030210190703",
+  "last_ts": "20241124202518",
+  "statuses": {
+   "200": "764",
+   "-": "45",
+   "302": "718",
+   "301": "465",
+   "403": "8"
+  },
+  "distinct_digests": 238
+ },
+ {
+  "url": "https://ntrs.nasa.gov/citations/19760012056",
+  "domain": "ntrs.nasa.gov",
+  "why": "1976 NTRS record (archived copy seen 2025)",
+  "cdx_status": 200,
+  "rows": 7,
+  "truncated": false,
+  "first_ts": "20210304005808",
+  "last_ts": "20261223142127",
+  "statuses": {
+   "200": "6",
+   "308": "1"
+  },
+  "distinct_digests": 7
+ },
+ {
+  "url": "https://ntrs.nasa.gov/citations/20150002092",
+  "domain": "ntrs.nasa.gov",
+  "why": "2015 NTRS record",
+  "cdx_status": 200,
+  "rows": 0,
+  "truncated": false
+ },
+ {
+  "url": "https://ntrs.nasa.gov/",
+  "domain": "ntrs.nasa.gov",
+  "why": "NTRS home (live host unreachable from this box)",
+  "cdx_status": 200,
+  "rows": 2000,
+  "truncated": true,
+  "first_ts": "20021120120358",
+  "last_ts": "20220117062230",
+  "statuses": {
+   "200": "1109",
+   "302": "191",
+   "-": "286",
+   "403": "49",
+   "503": "112",
+   "301": "213",
+   "308": "40"
+  },
+  "distinct_digests": 330
+ },
+ {
+  "url": "https://earthobservatory.nasa.gov/global-maps",
+  "domain": "earthobservatory",
+  "why": "Global Maps index",
+  "cdx_status": 200,
+  "rows": 647,
+  "truncated": false,
+  "first_ts": "20181025132903",
+  "last_ts": "20261202072137",
+  "statuses": {
+   "200": "457",
+   "301": "169",
+   "-": "18",
+   "500": "2",
+   "503": "1"
+  },
+  "distinct_digests": 439
+ },
+ {
+  "url": "https://earthobservatory.nasa.gov/global-maps/MY1DMM_CHLORA/MOD_LSTAD_M",
+  "domain": "earthobservatory",
+  "why": "specific Global Maps combo page",
+  "cdx_status": 200,
+  "rows": 8,
+  "truncated": false,
+  "first_ts": "20210913201229",
+  "last_ts": "20250526033942",
+  "statuses": {
+   "200": "8"
+  },
+  "distinct_digests": 8
+ },
+ {
+  "url": "https://science.nasa.gov/earth/earth-observatory/global-maps/",
+  "domain": "science.nasa.gov",
+  "why": "migrated Earth Observatory content on new CMS",
+  "cdx_status": 200,
+  "rows": 203,
+  "truncated": false,
+  "first_ts": "20251202180819",
+  "last_ts": "20261204065949",
+  "statuses": {
+   "200": "118",
+   "301": "84",
+   "-": "1"
+  },
+  "distinct_digests": 112
+ },
+ {
+  "url": "https://earthdata.nasa.gov/",
+  "domain": "earthdata",
+  "why": "pre-2024 Earthdata landing page (migrated to www.earthdata.nasa.gov)",
+  "cdx_status": 200,
+  "rows": 2000,
+  "truncated": true,
+  "first_ts": "20110905054511",
+  "last_ts": "20180224094502",
+  "statuses": {
+   "200": "1593",
+   "500": "2",
+   "302": "38",
+   "-": "59",
+   "301": "308"
+  },
+  "distinct_digests": 1594
+ },
+ {
+  "url": "https://earthdata.nasa.gov/earth-observation-data/near-real-time/download-nrt-data/modis-nrt",
+  "domain": "earthdata",
+  "why": "legacy NRT download landing page path",
+  "cdx_status": 200,
+  "rows": 2000,
+  "truncated": true,
+  "first_ts": "20160328090431",
+  "last_ts": "20210827210642",
+  "statuses": {
+   "200": "1383",
+   "500": "1",
+   "301": "12",
+   "-": "604"
+  },
+  "distinct_digests": 1385
+ }
+]

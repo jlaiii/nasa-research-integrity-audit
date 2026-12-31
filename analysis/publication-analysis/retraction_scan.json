@@ -1,0 +1,290 @@
+{
+  "generated_utc": "2026-12-31T16:06:25+00:00",
+  "hq": {
+    "id": "https://openalex.org/I4210124779",
+    "ror": "https://ror.org/027ka1x80",
+    "name": "National Aeronautics and Space Administration",
+    "works_count": 35022
+  },
+  "naive_ror_filter_count": 1,
+  "naive_records": [
+    {
+      "doi": "https://doi.org/10.1080/10106049.2013.826738",
+      "title": "RETRACTED ARTICLE: An intelligent approach towards automatic shape modelling and object extraction from satellite images using cellular automata based algorithm",
+      "year": 2013
+    }
+  ],
+  "resolved_centres": {
+    "NASA HQ": {
+      "id": "https://openalex.org/I4210124779",
+      "ror": "https://ror.org/027ka1x80",
+      "name": "National Aeronautics and Space Administration",
+      "works_count": 35022
+    },
+    "Goddard Space Flight Center": {
+      "id": "https://openalex.org/I1306266525",
+      "ror": "https://ror.org/0171mag52",
+      "name": "Goddard Space Flight Center",
+      "works_count": 105333
+    },
+    "Jet Propulsion Laboratory": {
+      "id": "https://openalex.org/I1334627681",
+      "ror": "https://ror.org/027k65916",
+      "name": "Jet Propulsion Laboratory",
+      "works_count": 106365
+    },
+    "Goddard Institute for Space Studies": {
+      "id": "https://openalex.org/I116578957",
+      "ror": "https://ror.org/01cyfxe35",
+      "name": "Goddard Institute for Space Studies",
+      "works_count": 6597
+    },
+    "Ames Research Center": {
+      "id": "https://openalex.org/I1280536761",
+      "ror": "https://ror.org/02acart68",
+      "name": "Ames Research Center",
+      "works_count": 58157
+    },
+    "Johnson Space Center": {
+      "id": "https://openalex.org/I4210149382",
+      "ror": "https://ror.org/04xx4z452",
+      "name": "Johnson Space Center",
+      "works_count": 29975
+    },
+    "Marshall Space Flight Center": {
+      "id": "https://openalex.org/I1294504835",
+      "ror": "https://ror.org/02epydz83",
+      "name": "Marshall Space Flight Center",
+      "works_count": 31533
+    },
+    "Langley Research Center": {
+      "id": "https://openalex.org/I1319063186",
+      "ror": "https://ror.org/0399mhs52",
+      "name": "Langley Research Center",
+      "works_count": 56033
+    },
+    "Glenn Research Center": {
+      "id": "https://openalex.org/I2799786008",
+      "ror": "https://ror.org/059fqnc42",
+      "name": "Glenn Research Center",
+      "works_count": 49450
+    },
+    "Kennedy Space Center": {
+      "id": "https://openalex.org/I2799863703",
+      "ror": "https://ror.org/03kjpzv42",
+      "name": "Kennedy Space Center",
+      "works_count": 6208
+    },
+    "Armstrong Flight Research Center": {
+      "id": "https://openalex.org/I175682507",
+      "ror": "https://ror.org/03em45j53",
+      "name": "Armstrong Flight Research Center",
+      "works_count": 3511
+    },
+    "Stennis Space Center": {
+      "id": "https://openalex.org/I2802384920",
+      "ror": "https://ror.org/03j9e2j92",
+      "name": "Stennis Space Center",
+      "works_count": 2014
+    },
+    "NASA Astrobiology Institute": {
+      "id": "https://openalex.org/I199361194",
+      "ror": "https://ror.org/01qxmdg18",
+      "name": "NASA Astrobiology Institute",
+      "works_count": 1129
+    }
+  },
+  "centre_union_count": 15,
+  "centre_union_records": [
+    {
+      "doi": "https://doi.org/10.1126/science.1197258",
+      "title": "RETRACTED: A Bacterium That Can Grow by Using Arsenic Instead of Phosphorus",
+      "year": 2010,
+      "venue": "Science",
+      "cited_by_count": 538,
+      "author_institutions": [
+        "United States Geological Survey",
+        "NASA Astrobiology Institute",
+        "Arizona State University",
+        "Lawrence Livermore National Laboratory",
+        "Duquesne University",
+        "Stanford Synchrotron Radiation Lightsource"
+      ]
+    },
+    {
+      "doi": "https://doi.org/10.1038/s41586-021-03503-5",
+      "title": "RETRACTED ARTICLE: A 10 per cent increase in global land evapotranspiration from 2003 to 2019",
+      "year": 2021,
+      "venue": "Nature",
+      "cited_by_count": 207,
+      "author_institutions": [
+        "California Institute of Technology",
+        "Jet Propulsion Laboratory",
+        "Goddard Space Flight Center"
+      ]
+    },
+    {
+      "doi": "https://doi.org/10.1093/mnras/sty1889",
+      "title": "Survey geometry and the internal consistency of recent cosmic shear measurements",
+      "year": 2018,
+      "venue": "Monthly Notices of the Royal Astronomical Society",
+      "cited_by_count": 111,
+      "author_institutions": [
+        "The Ohio State University",
+        "California Institute of Technology",
+        "Jet Propulsion Laboratory",
+        "University of Arizona",
+        "University of Chicago",
+        "Max Planck Institute for Extraterrestrial Physics"
+      ]
+    },
+    {
+      "doi": "https://doi.org/10.1038/s41586-021-04376-4",
+      "title": "RETRACTED ARTICLE: New land-use-change emissions indicate a declining CO2 airborne fraction",
+      "year": 2022,
+      "venue": "Nature",
+      "cited_by_count": 57,
+      "author_institutions": [
+        "Deltares",
+        "Vrije Universiteit Amsterdam",
+        "Woodwell Climate Research Center",
+        "Goddard Institute for Space Studies",
+        "Columbia University",
+        "Wageningen University & Research"
+      ]
+    },
+    {
+      "doi": "https://doi.org/10.1017/jfm.2025.10905",
+      "title": "RETRACTED - Instabilities in separation and reattachment induced by a hypersonic shock-wave/boundary-layer interaction",
+      "year": 2026,
+      "venue": "Journal of Fluid Mechanics",
+      "cited_by_count": 3,
+      "author_institutions": [
+        "University of Notre Dame",
+        "Langley Research Center",
+        "National Institute of Aerospace",
+        "The Ohio State University"
+      ]
+    },
+    {
+      "doi": "https://doi.org/10.1126/science.11542874",
+      "title": "Spectroscopic Detection of Molecular Hydrogen Frozen in Interstellar Ices",
+      "year": 1993,
+      "venue": "Science",
+      "cited_by_count": 79,
+      "author_institutions": [
+        "Ames Research Center"
+      ]
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.microrel.2015.12.013",
+      "title": "WITHDRAWN: Update on CGA packages for space applications",
+      "year": 2016,
+      "venue": "Microelectronics Reliability",
+      "cited_by_count": 11,
+      "author_institutions": [
+        "California Institute of Technology",
+        "Jet Propulsion Laboratory"
+      ]
+    },
+    {
+      "doi": "https://doi.org/10.2514/6.2018-1694",
+      "title": "Retracted: Design of Buckling-Critical Large-Scale Sandwich Composite Cylinder Test Articles",
+      "year": 2018,
+      "venue": "AIAA/ASME/ASCE/AHS/ASC Structures, Structural Dynamics, and Materials Conference (SDM)",
+      "cited_by_count": 8,
+      "author_institutions": [
+        "Langley Research Center"
+      ]
+    },
+    {
+      "doi": "https://doi.org/10.1002/2015jd024607",
+      "title": "Retracted: The impact of a boundary layer height formulation on the GEOS\u20105 model climate",
+      "year": 2016,
+      "venue": "Journal of Geophysical Research Atmospheres",
+      "cited_by_count": 6,
+      "author_institutions": [
+        "Goddard Space Flight Center",
+        "Universities Space Research Association"
+      ]
+    },
+    {
+      "doi": "https://doi.org/10.5808/gi.2012.10.4.249",
+      "title": "A Fosmid Cloning Strategy for Detecting the Widest Possible Spectrum of Microbes from the International Space Station Drinking Water System",
+      "year": 2012,
+      "venue": "Genomics & Informatics",
+      "cited_by_count": 2,
+      "author_institutions": [
+        "California Institute of Technology",
+        "Ajou University",
+        "Jet Propulsion Laboratory"
+      ]
+    },
+    {
+      "doi": "https://doi.org/10.1080/10106049.2013.826738",
+      "title": "RETRACTED ARTICLE: An intelligent approach towards automatic shape modelling and object extraction from satellite images using cellular automata based algorithm",
+      "year": 2013,
+      "venue": "Geocarto International",
+      "cited_by_count": 1,
+      "author_institutions": [
+        "National Aeronautics and Space Administration"
+      ]
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.egypro.2018.07.025",
+      "title": "RETRACTED: Origin and transformation of organic carbon from the Hiawatha meteorite crater, North-West Greenland: a preliminary study",
+      "year": 2018,
+      "venue": "Energy Procedia",
+      "cited_by_count": 1,
+      "author_institutions": [
+        "Geological Survey of Denmark and Greenland",
+        "Alfred-Wegener-Institut Helmholtz-Zentrum f\u00fcr Polar- und Meeresforschung",
+        "University of Bremen",
+        "University of Alaska Fairbanks",
+        "University of Copenhagen",
+        "Natural History Museum of Denmark"
+      ]
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.nima.2010.11.136",
+      "title": "RETRACTED: Observation of ultra-high-energy cosmic rays with the ANITA balloon-borne radio interferometer",
+      "year": 2010,
+      "venue": "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment",
+      "cited_by_count": 0,
+      "author_institutions": [
+        "University of Hawai\u02bbi at M\u0101noa",
+        "University of California, Los Angeles",
+        "Ewha Womans University",
+        "The Ohio State University",
+        "University of California, Irvine",
+        "University of Kansas"
+      ]
+    },
+    {
+      "doi": "https://doi.org/10.3847/2515-5172/ad74d9",
+      "title": "RETRACTED: Exoplanet Harmony: Confirming Kepler\u2019s Third Law with Kepler and TESS Discoveries",
+      "year": 2024,
+      "venue": "Research Notes of the AAS",
+      "cited_by_count": 0,
+      "author_institutions": [
+        "California Institute of Technology",
+        "Jet Propulsion Laboratory"
+      ]
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.tecto.2026.231099",
+      "title": "WITHDRAWN: Paul Tapponnier, deciphering the Earth's crust deformation history in the rocks and landscapes",
+      "year": 2026,
+      "venue": "Tectonophysics",
+      "cited_by_count": 0,
+      "author_institutions": [
+        "Centre National de la Recherche Scientifique",
+        "Institut des Sciences de la Terre",
+        "Institut de Recherche pour le D\u00e9veloppement",
+        "Universit\u00e9 Grenoble Alpes",
+        "California Institute of Technology",
+        "Chinese Academy of Geological Sciences"
+      ]
+    }
+  ]
+}
