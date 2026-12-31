@@ -4,7 +4,7 @@
   "report_date": "2026-12-31",
   "generated_utc": "2026-12-31T16:25:00Z",
   "scope": "Publicly available NASA publications, images, datasets and historical records",
-  "sources_count": 36,
+  "sources_count": 40,
   "sources": [
     {
       "id": "S1",
@@ -365,6 +365,46 @@
       "accessed": "2026-12-31",
       "verification": "partial (Team F)",
       "doi": ""
+    },
+    {
+      "id": "S37",
+      "url": "https://gitlab.com/crossref/retraction-watch-data",
+      "publisher": "Crossref / Retraction Watch",
+      "date": "2026-12-31",
+      "evidences": "Retraction Watch database CSV, 75,108 records; 12 NASA retraction DOIs + 3 EoCs at strict filtering; reason codes",
+      "accessed": "2026-12-31",
+      "verification": "partial (downloaded by Team E2; file in team-work/team-e2)",
+      "doi": ""
+    },
+    {
+      "id": "S38",
+      "url": "https://pubs.acs.org/doi/10.1021/jp306088h",
+      "publisher": "American Chemical Society",
+      "date": "2012-08-20",
+      "evidences": "Retraction notice for 10.1021/jp0740346 (NASA Kennedy co-author per RWDB institution string); page read, reason text not exposed",
+      "accessed": "2026-12-31",
+      "verification": "partial",
+      "doi": "10.1021/jp306088h"
+    },
+    {
+      "id": "S39",
+      "url": "https://gao.gov/products/gao-19-265",
+      "publisher": "US GAO",
+      "date": "2019-04-04",
+      "evidences": "GAO-19-265: NASA (with FE) lacked documented procedures for identifying and addressing alleged scientific-integrity violations as of 2019",
+      "accessed": "2026-12-31",
+      "verification": "partial (Team E2)",
+      "doi": ""
+    },
+    {
+      "id": "S40",
+      "url": "https://nodis3.gsfc.nasa.gov/OPD_Docs/NAII_1920_1_.pdf",
+      "publisher": "NASA",
+      "date": "2023 (post NPD 1920.1A)",
+      "evidences": "NAII 1920.1 handbook: intramural allegations to OIG; annual public summary of complaint counts and adjudication outcomes promised",
+      "accessed": "2026-12-31",
+      "verification": "partial (Team E2)",
+      "doi": ""
     }
   ],
   "counts": {
@@ -377,7 +417,7 @@
     "automated_candidates": 61,
     "candidates_explained": 59,
     "candidates_unresolved": 2,
-    "findings_total": 27,
+    "findings_total": 31,
     "confirmed_fabrication_or_misconduct": 0
   },
   "verification_vocabulary": [
